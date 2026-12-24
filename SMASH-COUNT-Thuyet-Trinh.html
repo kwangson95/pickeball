@@ -1,0 +1,1374 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMASH COUNT – Đặt sân Pickleball Đà Nẵng</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231f7a4d'/%3E%3Ccircle cx='11' cy='10' r='2' fill='%23fff'/%3E%3Ccircle cx='19' cy='12' r='2' fill='%23fff'/%3E%3Ccircle cx='14' cy='18' r='2' fill='%23fff'/%3E%3Ccircle cx='21' cy='20' r='2' fill='%23fff'/%3E%3Ccircle cx='16' cy='24' r='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1f7a4d;--gd:#17592f;--gl:#e6f0e9;--tx:#1b1b1b;--mut:#5f6368;--bd:#e2e2de;--bg:#f3f3f1;--amber:#8a5a00;--amberbg:#fbeed6;--red:#b3261e;--redbg:#fbe3e0;--ora:#d95324;--pur:#6a3fd1;--max:1200px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Manrope","Segoe UI",system-ui,sans-serif;color:var(--tx);background:#fff;font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column}
+#app{display:flex;flex-direction:column;min-height:100vh}
+main{flex:1}
+a{color:var(--g);text-decoration:none}a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--bd);height:72px}
+header.top .wrap{display:flex;align-items:center;height:72px;gap:48px;position:relative}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--gd);letter-spacing:.2px;text-decoration:none!important}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--g);position:relative;display:inline-block;flex:none}
+.logo i:before{content:"";position:absolute;left:9px;top:8px;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:8px 2px 0 #fff,3px 8px 0 #fff,10px 10px 0 #fff,5px 14px 0 #fff}
+nav.menu{display:flex;gap:32px;height:100%}
+nav.menu>a,nav.menu>button{display:flex;align-items:center;gap:6px;height:100%;color:var(--tx);font-weight:600;border:0;background:none;border-bottom:2px solid transparent;padding:0;text-decoration:none}
+nav.menu .on{color:var(--g);border-bottom-color:var(--g)}
+.user{margin-left:auto;display:flex;align-items:center;gap:10px;font-weight:600;color:var(--tx);text-decoration:none!important}
+.av{width:34px;height:34px;border-radius:50%;background:var(--gl);color:var(--g);font-weight:800;font-size:11px;display:grid;place-items:center}
+.fat{position:absolute;top:72px;left:24px;right:24px;background:#fff;border:1px solid var(--bd);box-shadow:0 12px 28px rgba(0,0,0,.12);padding:28px 33px 20px;display:none;z-index:60}
+.fat.open{display:block}
+.fat .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.fat h4{font-size:11px;letter-spacing:.8px;color:var(--g);margin-bottom:10px}
+.fat a.it{display:flex;justify-content:space-between;padding:9px 0;color:var(--tx);font-weight:600;font-size:13px;border-bottom:1px solid #f4f4f1}
+.fat a.it:last-child{border:0}
+.fat a.it span{color:var(--mut);font-weight:500}
+.fat .all{border-top:1px solid var(--bd);margin-top:14px;padding-top:14px;font-weight:700;display:block}
+.crumbs{background:var(--bg);height:48px;display:flex;align-items:center;font-size:13px;color:var(--tx)}
+.crumbs .wrap{width:100%}
+.crumbs a{color:var(--g)}.crumbs span.sep{margin:0 10px;color:var(--mut)}
+
+/* pattern summary bar */
+#pbar{display:none;background:#fff8f5;border-bottom:1px solid #f3cfc1;padding:10px 0;position:sticky;top:72px;z-index:45}
+body.pm #pbar{display:block}
+#pbar .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+#pbar .lbl{font-weight:800;color:var(--ora);margin-right:4px}
+.pchip{border:1px solid #f0b69f;background:#fff;color:#9e330e;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:700;line-height:1.4}
+.pchip:hover{background:#fdebe3}
+.pchip.ext{border-color:#c8b6f5;color:#4f28ab}
+.pchip.ext:hover{background:#f1ebff}
+.pbar-tip{margin-left:auto;font-size:11px;color:var(--mut)}
+
+/* footer */
+footer.foot{background:var(--gd);color:#fff;padding:36px 0 82px;margin-top:64px}
+footer.foot .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+footer.foot b{font-size:15px}footer.foot p{margin:6px 0 0;color:#cfe3d5;font-size:12px}
+footer.foot nav{display:flex;gap:24px;font-size:12px;margin-top:13px}footer.foot nav a{color:#dcece1}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 18px;height:40px;border-radius:6px;background:var(--g);color:#fff!important;border:1px solid var(--g);font-weight:700;font-size:13px;text-decoration:none!important;transition:background .15s}
+.btn:hover{background:#196a42}
+.btn.lg{height:52px;padding:0 28px;font-size:14px}
+.btn.sm{height:32px;padding:0 14px;font-size:12px}
+.btn.ghost{background:#fff;color:var(--tx)!important;border-color:var(--bd)}
+.btn.ghost:hover{background:var(--bg)}
+.btn.out{background:#fff;color:var(--g)!important}
+.btn.block{width:100%}
+.btn[disabled]{opacity:.5;pointer-events:none}
+.chip{border:1px solid var(--bd);background:#fff;border-radius:4px;padding:7px 12px;font-weight:600;font-size:12px;color:var(--tx)}
+.chip:hover{border-color:#bbb}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.tag{display:inline-block;background:#ececea;color:#4a4a4a;font-size:11px;padding:2px 8px;border-radius:3px;margin-right:6px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 616px;gap:64px;align-items:center;padding:64px 0 72px}
+.eyebrow{font-size:11px;font-weight:800;color:var(--g);letter-spacing:.7px;text-transform:uppercase}
+.hero h1{font-size:44px;line-height:1.16;margin:16px 0;font-weight:800;letter-spacing:-.5px}
+.hero p{font-size:16px;color:#4a4a4a;margin:0 0 28px;max-width:480px}
+.hero-art{height:400px;overflow:hidden;border-radius:2px}
+.hero-art svg{width:100%;height:100%;display:block}
+.sec-gray{background:var(--bg);padding:56px 0 64px}
+.sec-gray h2,.sec h2{font-size:24px;font-weight:800;margin-bottom:24px}
+.entry{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:6px}
+.entry .card{padding:26px 28px;min-height:176px;display:flex;flex-direction:column}
+.entry small{font-size:10px;letter-spacing:.7px;color:var(--mut);text-transform:uppercase;font-weight:700}
+.entry h3{font-size:19px;margin:12px 0 8px}.entry p{margin:0 0 18px;color:var(--mut);font-size:13px}.entry a{font-weight:700;font-size:13px;margin-top:auto}
+.sec{padding:56px 0 0}
+.sec .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:28px}.sec .head h2{margin:0}.sec .head a{font-weight:700;font-size:13px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cc{position:relative;display:block;color:var(--tx);text-decoration:none!important}
+.cc .img{position:relative;height:232px;overflow:hidden}
+.cc .img svg{width:100%;height:100%;display:block;transition:transform .35s}
+.cc:hover .img svg{transform:scale(1.06)}
+.cc h3{font-size:15px;margin:12px 0 2px;font-weight:700}.cc .sub{font-size:12px;color:var(--mut)}.cc .pr{font-size:12px;color:var(--g);font-weight:700;margin-top:2px}
+.heart{position:absolute;left:14px;top:14px;width:36px;height:36px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;z-index:3;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.heart svg{width:18px;height:18px;fill:none;stroke:#333;stroke-width:1.8}
+.heart.on svg{fill:#d93a3a;stroke:#d93a3a}
+
+/* find */
+.find{display:grid;grid-template-columns:280px 1fr;gap:40px;padding-top:24px}
+.filter h3{font-size:16px;margin-bottom:6px}
+.fg{padding:16px 0;border-bottom:1px solid var(--bd)}
+.fg h4{font-size:12px;margin-bottom:12px}
+.fg label{display:flex;align-items:center;gap:8px;font-size:12px;margin-bottom:8px;cursor:pointer}.fg label em{margin-left:auto;font-style:normal;color:var(--mut)}
+.fg input[type=checkbox]{accent-color:var(--g)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.fg input[type=text],.fg select,.inp{width:100%;height:36px;border:1px solid var(--bd);border-radius:4px;padding:0 10px;font:inherit;background:#fff}
+.clear{font-size:12px;display:inline-block;margin-top:14px;font-weight:700;cursor:pointer;background:none;border:0;color:var(--g);padding:0;text-decoration:underline}
+.rhead{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;gap:16px;flex-wrap:wrap}
+.rhead h1{font-size:24px}.rhead p{margin:4px 0 0;color:var(--mut);font-size:12px}
+.rtools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sort{display:flex;align-items:center;gap:8px;font-size:12px}.sort select{height:32px;border:1px solid var(--bd);border-radius:4px;padding:0 8px;font:inherit;background:#fff}
+.vsw{display:inline-flex;border:1px solid var(--bd);border-radius:4px}
+.vsw button:not(.pbadge){border:0;background:#fff;padding:5px 10px;font-size:12px;font-weight:600;color:var(--mut)}
+.vsw button:not(.pbadge):first-child{border-radius:3px 0 0 3px}
+.vsw button:not(.pbadge):last-of-type{border-radius:0 3px 3px 0}
+.vsw button:not(.pbadge).on{background:var(--g);color:#fff}
+.search{position:relative;margin-bottom:16px}
+.search input{width:100%;height:40px;border:1px solid var(--bd);border-radius:6px;padding:0 12px 0 36px;font:inherit}
+.search:before{content:"";position:absolute;left:13px;top:50%;transform:translateY(-50%);width:10px;height:10px;border:2px solid #888;border-radius:50%;pointer-events:none}
+.sug{position:absolute;top:42px;left:0;right:0;background:#fff;border:1px solid var(--bd);border-radius:6px;box-shadow:0 8px 20px rgba(0,0,0,.12);z-index:20;display:none;overflow:hidden}
+.sug.open{display:block}.sug div{padding:9px 12px;cursor:pointer;font-size:13px;display:flex;justify-content:space-between}
+.sug div.act,.sug div:hover{background:var(--gl)}.sug div span{color:var(--mut);font-size:12px}.sug mark{background:none;color:var(--g);font-weight:800}
+.row{display:grid;grid-template-columns:220px 1fr auto;gap:18px;border:1px solid var(--bd);border-radius:4px;padding:10px;margin-bottom:16px;position:relative;align-items:center;background:#fff;transition:box-shadow .2s}
+.row:hover{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.row.flash{box-shadow:0 0 0 3px var(--g)}
+.row .img{position:relative;height:132px;overflow:hidden}.row .img svg{width:100%;height:100%;display:block;transition:transform .3s}
+.row:hover .img svg{transform:scale(1.05)}
+.row h3{font-size:16px}.row .ad{font-size:12px;color:var(--mut);margin:4px 0 8px}.row .rt{font-size:12px;margin-top:8px}
+.row .free{font-size:12px;font-weight:700;color:var(--g);margin-top:6px;display:inline-block;border-bottom:1px dotted var(--g);cursor:help}.row .free.out{color:var(--amber);border-color:var(--amber)}
+.row .pr{text-align:right;padding-right:10px;min-width:130px}.row .pr small{display:block;font-size:10px;color:var(--mut)}.row .pr b{font-size:21px}.row .pr em{font-style:normal;font-size:11px;color:var(--mut)}.row .pr .btn{margin-top:10px}
+.empty{padding:48px;text-align:center;color:var(--mut);border:1px solid var(--bd);border-radius:6px}
+
+/* detail */
+.dh{padding:24px 0 20px}.dh h1{font-size:32px;margin-bottom:8px}.dh .meta{display:flex;gap:16px;font-size:13px;color:var(--mut);flex-wrap:wrap}
+.dgrid{display:grid;grid-template-columns:1fr 356px;gap:28px;align-items:start}
+.gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:336px}
+.gal>div{overflow:hidden;cursor:pointer;position:relative}.gal>div:first-child{grid-row:1/3}.gal svg{width:100%;height:100%;display:block;transition:transform .3s}.gal>div:hover svg{transform:scale(1.06)}
+.gal>div.cur{outline:3px solid var(--g);outline-offset:-3px}
+.info h3,.cal h3{font-size:18px;margin:28px 0 12px}
+.info dl{margin:0}.info .ir{display:grid;grid-template-columns:130px 1fr;border-top:1px solid var(--bd);padding:11px 0;font-size:13px}.info .ir:last-child{border-bottom:1px solid var(--bd)}.info dt{color:var(--mut)}.info dd{margin:0}
+.days{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+.day{width:46px;height:46px;border:1px solid var(--bd);background:#fff;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;color:var(--mut);line-height:1.15}
+.day b{font-size:16px;color:var(--tx)}.day.on{background:var(--g);border-color:var(--g);color:#cfe3d5}.day.on b{color:#fff}
+.day.lg{width:54px;height:52px;font-size:11px}
+.legend{display:flex;gap:18px;font-size:12px;color:var(--mut);margin:12px 0;flex-wrap:wrap}.legend i{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:6px;border-radius:2px}
+.lg-f{background:#dcebe1}.lg-s{background:var(--g)}.lg-b{background:#e4e4e2}.lg-m{border:1px dashed #aaa}
+.sg{display:grid;grid-template-columns:60px repeat(6,1fr);gap:8px;align-items:center;font-size:12px}
+.sg .hh{text-align:center;color:var(--mut);padding:4px 0;font-weight:600}.sg .rl{font-weight:800}
+.slot{height:36px;border-radius:4px;border:1px solid transparent;font-size:12px;font-weight:700;font-family:inherit;transition:filter .15s,opacity .15s}
+.slot.free{background:#e0efe5;color:var(--g);border-color:#c5dccd}.slot.sel{background:var(--g);color:#fff}.slot.booked{background:#e9e9e7;color:#8a8a8a;cursor:not-allowed}.slot.maint{background:#fff;border:1px dashed #b5b5b5;color:#8a8a8a;cursor:not-allowed}
+.slot.free:hover{filter:brightness(.94)}
+.sg.spot .slot.dim,.sg.spot .rl.dim,.sg.spot .hh.dim{opacity:.3}
+.seq{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--bd);margin-top:28px;padding-top:18px;font-size:12px;color:var(--mut);gap:12px}
+.seq small{display:block}.seq b{color:var(--g)}
+.panel{border:1px solid var(--bd);border-radius:6px;padding:24px;background:#fff;position:sticky;top:92px}
+.panel .from{font-size:11px;color:var(--mut)}.panel .big{font-size:28px;font-weight:800}.panel .big em{font-size:13px;font-style:normal;color:var(--mut);font-weight:500}
+.panel .pl{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;color:#444}.panel .pl b{color:var(--tx)}
+.panel hr{border:0;border-top:1px solid var(--bd);margin:14px 0}
+.mychoice{background:var(--gl);border-radius:4px;padding:12px 14px;font-size:13px;margin:8px 0 14px}.mychoice b{display:block;margin-bottom:2px}
+.panel .note{font-size:11px;color:var(--mut);text-align:center;margin-top:10px}
+
+/* booking */
+.bhead{display:flex;justify-content:space-between;align-items:flex-start;padding:28px 0 20px;border-bottom:1px solid var(--bd);gap:16px;flex-wrap:wrap}
+.bhead h1{font-size:30px}.bhead p{margin:4px 0 0;color:var(--mut);font-size:13px}
+.steps{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700}
+.steps .s{display:flex;align-items:center;gap:8px;color:#8a8a8a}.steps .s i{font-style:normal;width:24px;height:24px;border-radius:50%;border:1px solid #bbb;display:grid;place-items:center;font-size:12px;background:#fff}
+.steps .s.cur{color:var(--tx)}.steps .s.cur i{background:var(--g);border-color:var(--g);color:#fff}.steps .s.done{color:var(--g)}.steps .s.done i{background:var(--g);border-color:var(--g);color:#fff}
+.steps .ln{width:48px;height:1px;background:#ccc}.steps .ln.done{background:var(--g)}
+.bgrid{display:grid;grid-template-columns:1fr 356px;gap:32px;padding-top:0;align-items:start}
+.bgrid>div:first-child .blk{padding:22px 0;border-bottom:1px solid var(--bd)}
+.blk h3{font-size:17px;margin-bottom:12px}
+.big-slots{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.bs{height:52px;border:1px solid #c5dccd;background:#e6f0e9;color:var(--g);border-radius:4px;font-weight:800;font-size:14px;line-height:1.25}.bs small{display:block;font-size:11px;font-weight:600}.bs.sel{background:var(--g);color:#fff;border-color:var(--g)}.bs.booked{background:#ececea;color:#999;border-color:#ddd;cursor:not-allowed}.bs.maint{background:#fff;border:1px dashed #bbb;color:#999;cursor:not-allowed}
+.sbtn{border:1px solid var(--bd);background:#fff;border-radius:4px;padding:9px 18px;font-weight:600;font-size:13px}.sbtn.on{background:var(--g);color:#fff;border-color:var(--g)}
+.hint{font-size:12px;color:var(--mut);margin-top:6px}
+.summ{border:1px solid var(--bd);border-radius:6px;padding:22px;background:#fff;position:sticky;top:92px;margin-top:22px}
+.summ h3{font-size:16px;margin-bottom:12px}.summ .nm{font-weight:700;font-size:13px}.summ .ad{font-size:12px;color:var(--mut)}
+.summ .l{display:flex;justify-content:space-between;font-size:13px;padding:6px 0;color:#444}.summ .l b{color:var(--tx)}
+.summ .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--bd);margin:14px 0 18px;padding-top:14px;font-weight:800;font-size:13px}.summ .tot b{font-size:22px;color:var(--g)}
+.summ .btn{margin-bottom:10px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}.f2 .full{grid-column:1/3}
+.fl label{display:block;font-size:12px;font-weight:700;margin-bottom:6px}.fl .inp,.fl textarea{width:100%;border:1px solid var(--bd);border-radius:4px;padding:0 12px;height:42px;font:inherit;background:#fff}
+.fl textarea{height:82px;padding:10px 12px;resize:none}
+.fl .hint{margin-top:4px;font-size:11px}
+.fl.bad .inp,.fl.bad textarea{border-color:var(--red);background:#fff5f4}.fl .em{display:none;color:var(--red);font-size:12px;font-weight:600;margin-top:4px}.fl.bad .em{display:block}
+.errbox{background:var(--redbg);border:1px solid #f1b9b3;border-radius:6px;padding:14px 16px;margin-bottom:16px;color:var(--red);font-size:13px}.errbox ul{margin:6px 0 0 18px;padding:0}.errbox a{color:var(--red);text-decoration:underline;cursor:pointer}
+.pay{display:flex;gap:12px;border:1px solid var(--bd);border-radius:6px;padding:14px 16px;margin-bottom:10px;align-items:flex-start;background:#fff;cursor:pointer}
+.pay.on{background:var(--gl);border-color:#8cb79c}.pay.off{background:#ececea;color:#888;cursor:not-allowed}.pay b{display:block;font-size:13px}.pay small{font-size:12px;color:var(--mut)}
+.pay .rd{width:16px;height:16px;border-radius:50%;border:1.5px solid #aaa;margin-top:2px;background:#fff;flex:none;position:relative}.pay.on .rd{border-color:var(--g)}.pay.on .rd:after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--g)}
+.chk{display:flex;gap:10px;align-items:center;font-size:13px;padding-top:16px}.chk input{accent-color:var(--g);width:16px;height:16px}
+.fib{background:var(--bg);border-radius:6px;padding:14px 16px;font-size:14px;line-height:2.4;margin-bottom:4px}.fib select{height:32px;border:1px solid var(--bd);border-radius:4px;padding:0 8px;font:inherit;font-weight:700;color:var(--g);background:#fff;margin:0 3px}
+.demobar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px;font-size:12px}
+.demobar button{border:1px dashed var(--pur);background:#f7f4ff;color:#4f28ab;border-radius:4px;padding:4px 10px;font-size:11px;font-weight:700}
+.demobar button:hover{background:#ede6ff}
+.alert{border-radius:6px;padding:16px 18px;margin:20px 0;font-size:13px;display:flex;gap:12px;align-items:flex-start}.alert b{display:block;font-size:14px;margin-bottom:2px}
+.alert.warn{background:var(--amberbg);color:#6e4a00}.alert.warn b{color:var(--amber)}.alert.ok{background:var(--gl);color:#2f5a3f}.alert.ok b{color:var(--g)}.alert.bad{background:var(--redbg);color:#7a2a24}.alert.bad b{color:var(--red)}
+.qrbox{border:1px solid var(--bd);border-radius:6px;padding:20px;display:flex;gap:24px;background:#fff;align-items:center}.qrbox .qr{width:190px;height:190px;border:1px solid var(--bd);padding:12px;flex:none;border-radius:4px}.qr.exp{background:#e9e9e7;display:grid;place-items:center;text-align:center;color:#666;font-weight:700;font-size:13px}
+.qrbox dl{margin:0;flex:1}.qrbox h3{font-size:15px;margin-bottom:8px}.qrbox .kv{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid var(--bd);padding:9px 0;font-size:13px}.qrbox .kv:last-child{border:0}.qrbox .kv span{color:var(--mut)}.qrbox .kv b.am{color:var(--g);font-size:15px}
+.tl{margin-top:24px}.tl h3{font-size:15px;margin-bottom:14px}.tl .it{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-size:13px;font-weight:600}.tl .it i{width:20px;height:20px;border-radius:50%;border:2px solid #bbb;flex:none;display:grid;place-items:center;font-size:11px;font-style:normal;color:#fff}.tl .it.d i{background:var(--g);border-color:var(--g)}.tl .it.w i{border-color:var(--amber);background:#fff;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 8px var(--amber)}.tl .it.x i{background:var(--red);border-color:var(--red)}.tl .it span{margin-left:auto;font-weight:500;color:var(--mut);font-size:12px}.tl .it.x span{color:var(--red)}.tl .it.n{color:#999}
+.sim{color:var(--red);font-size:12px;text-align:center;cursor:pointer;background:none;border:0;width:100%;font-weight:600;padding:4px 0}
+
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;place-items:center;z-index:200;padding:16px}.ov.open{display:grid}
+.modal{background:#fff;border-radius:10px;width:min(460px,100%);padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative}
+.modal h2{font-size:20px;margin-bottom:10px}.modal p{font-size:13px;color:#444;margin:0 0 16px;line-height:1.5}.modal .x{position:absolute;right:18px;top:22px;background:none;border:0;font-size:18px;color:var(--mut)}
+.modal .box{background:var(--gl);border-radius:6px;padding:14px 16px;font-size:13px;margin-bottom:18px}.modal .box div{display:flex;justify-content:space-between;padding:4px 0;color:#555}.modal .box .t{font-weight:800;color:var(--tx);padding-top:8px}.modal .box .t b{font-size:18px;color:var(--g)}
+.modal .acts{display:flex;gap:10px}.modal .acts .btn{flex:1;height:40px;font-size:13px;padding:0 10px}
+.modal .ic{width:46px;height:46px;background:var(--g);border-radius:50%;margin:0 auto 14px;color:#fff;display:grid;place-items:center;font-size:22px}
+.modal.c{text-align:center}.modal.c h2{font-size:22px}
+
+/* lists */
+.ptitle{padding:28px 0 8px}.ptitle h1{font-size:30px}.ptitle p{color:var(--mut);margin:10px 0 0;font-size:13px}
+.big-card{border:1px solid var(--bd);border-radius:6px;padding:20px 24px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:16px;background:#fff}
+.big-card small{font-size:10px;font-weight:800;letter-spacing:.7px;color:var(--g)}.big-card small.am{color:var(--amber)}.big-card h3{font-size:18px;margin:6px 0 4px}.big-card .l2{font-size:13px;font-weight:700}.big-card .l3{font-size:12px;color:var(--mut);margin-top:4px}
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tbl{width:100%;border-collapse:collapse;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:13px;background:#fff}
+.tbl th{background:var(--bg);text-align:left;padding:11px 14px;font-weight:700;color:#555;font-size:12px;border-bottom:1px solid var(--bd);user-select:none}
+.tbl th.s{cursor:pointer}.tbl th.s:hover{color:var(--g)}
+.tbl td{padding:12px 14px;border-bottom:1px solid var(--bd);vertical-align:middle}.tbl td small{display:block;color:var(--mut);font-size:11px}
+.tbl.stripe tbody tr:nth-child(even) td{background:#fafaf8}
+.tbl tbody tr:hover td{background:#f1f6f2}.tbl tr.flash td{background:#d5eddc!important;transition:background .3s}
+.pill{display:inline-block;padding:4px 9px;border-radius:4px;font-size:11px;font-weight:800}.pill.w{background:var(--amberbg);color:var(--amber)}.pill.o{background:var(--gl);color:var(--g)}.pill.c{background:#e9e9e7;color:#666}
+.menu2{display:grid;grid-template-columns:1fr 1fr;gap:24px 32px;margin-top:20px}
+.menu1{max-width:600px;margin-top:20px}
+.menu2 h5,.menu1 h5{margin:0 0 8px;font-size:11px;letter-spacing:.7px;color:var(--mut);font-weight:700}
+.menu2 a.m,.menu1 a.m{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--bd);border-top:0;padding:14px 18px;color:var(--tx);background:#fff;text-decoration:none!important}
+.menu2 a.m:hover,.menu1 a.m:hover{background:#f9fbf9}
+.menu2 a.m:first-of-type,.menu1 a.m:first-of-type{border-top:1px solid var(--bd);border-radius:6px 6px 0 0}
+.menu2 a.m:last-child,.menu1 a.m:last-child{border-radius:0 0 6px 6px}
+.menu2 a.m:only-of-type,.menu1 a.m:only-of-type{border-radius:6px}
+.menu2 a.m b,.menu1 a.m b{display:block;font-size:14px;margin-bottom:2px}.menu2 a.m small,.menu1 a.m small{color:var(--mut);font-size:12px}
+.policy{max-width:620px;margin:16px 0 0}.policy .it{padding:12px 0;border-top:1px solid var(--bd);font-size:13px}.policy .it b{display:block;font-size:14px;margin-bottom:3px}.policy .it span{color:var(--mut)}
+
+/* dock + pattern mode */
+.dock{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:94vw}
+.dock a,.dock button{background:#1b1b1b;color:#fff!important;border:0;border-radius:999px;padding:10px 16px;font-weight:700;font-size:12px;box-shadow:0 6px 18px rgba(0,0,0,.3);text-decoration:none!important}
+.dock a:hover,.dock button:hover{background:#333}
+.dock button.on{background:var(--ora)}
+.pm [data-p]{outline:2px dashed var(--ora);outline-offset:2px;position:relative}
+.pm [data-p]:hover{outline-style:solid}
+.pm [data-ext]{outline-color:var(--pur)}
+.pbadge{display:none;position:absolute;left:4px;top:-12px;background:var(--ora);color:#fff;border:0;font-size:10px;font-weight:800;padding:2px 7px;border-radius:4px;z-index:35;white-space:nowrap;line-height:14px;box-shadow:0 2px 6px rgba(0,0,0,.22);cursor:pointer}
+.pbadge:hover{filter:brightness(1.1);z-index:42}
+.pbadge.ext{background:var(--pur)}
+body.pm .pbadge{display:inline-block}
+.img .pbadge,.hero-art .pbadge,.gal .pbadge{top:8px;right:8px;left:auto}
+.free .pbadge{position:static;margin-left:6px;vertical-align:middle}
+header.top .pbadge{top:4px;left:auto;right:155px}
+.crumbs .pbadge{top:13px;left:auto;right:24px}
+@keyframes ppulse{0%{box-shadow:0 0 0 0 rgba(217,83,36,.7)}70%{box-shadow:0 0 0 12px rgba(217,83,36,0)}100%{box-shadow:0 0 0 0 rgba(217,83,36,0)}}
+.pfocus{animation:ppulse 1.1s ease-out 2}
+
+#ppanel{position:fixed;top:0;right:0;bottom:0;width:min(400px,94vw);background:#fff;z-index:180;box-shadow:-10px 0 30px rgba(0,0,0,.2);transform:translateX(105%);transition:transform .25s;padding:26px 24px 80px;overflow:auto}
+#ppanel.open{transform:none}
+#ppanel .x{position:absolute;right:14px;top:12px;background:none;border:0;font-size:22px;color:var(--mut)}
+#ppanel h2{font-size:21px;margin:4px 0 4px}#ppanel .grp{font-size:10px;font-weight:800;letter-spacing:.7px;color:var(--ora);text-transform:uppercase}
+#ppanel .grp.ext{color:var(--pur)}
+#ppanel h5{margin:16px 0 4px;font-size:11px;color:var(--g);letter-spacing:.6px;text-transform:uppercase}#ppanel p{margin:0;font-size:13px;line-height:1.55}
+#ppanel .src{font-size:11px;color:var(--mut);margin-top:16px;padding:8px 10px;background:var(--bg);border-radius:4px}#ppanel hr{border:0;border-top:1px solid var(--bd);margin:18px 0}
+#tip{position:fixed;pointer-events:none;background:#1b1b1b;color:#fff;font-size:12px;padding:7px 10px;border-radius:5px;z-index:300;display:none;max-width:280px;line-height:1.4;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+
+/* dev page */
+.dv h2.sh{font-size:22px;margin:44px 0 6px}.dv .lead{color:var(--mut);margin:0 0 18px;max-width:780px}
+.demo{border:1px solid var(--bd);border-radius:8px;padding:22px;margin-bottom:22px;background:#fff}
+.demo h3{font-size:17px;margin-bottom:4px}.demo .badge{display:inline-block;font-size:10px;font-weight:800;color:#fff;background:var(--pur);padding:2px 8px;border-radius:999px;letter-spacing:.5px;margin-bottom:8px}
+.demo .how{font-size:13px;color:var(--mut);margin:0 0 14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.ov-strip{display:grid;grid-template-columns:repeat(28,1fr);gap:3px;margin-bottom:14px}
+.ov-strip div{height:28px;border-radius:3px;cursor:pointer;position:relative}
+.ov-win{outline:3px solid #1b1b1b;outline-offset:1px;z-index:2}
+.det{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end;height:176px}
+.det .col{display:flex;flex-direction:column;justify-content:flex-end;height:100%;align-items:center;font-size:12px}.det .col i{display:block;width:100%;background:var(--g);border-radius:4px 4px 0 0;min-height:2px}.det .col b{margin-bottom:4px}
+.barchart{display:flex;align-items:flex-end;gap:10px;height:170px;border-bottom:1px solid #999;padding:0 6px}
+.barchart .b{flex:1;background:#b9d7c5;cursor:pointer;position:relative;border-radius:4px 4px 0 0;transition:background .15s}.barchart .b:hover{background:#8bc2a1}.barchart .b.sel{background:var(--g)}.barchart .b span{position:absolute;bottom:-22px;left:0;right:0;text-align:center;font-size:11px;color:var(--mut);font-weight:700}
+.tbl tr.brush td{background:#cfe8d8!important;font-weight:600}
+.treemap{display:flex;height:260px;gap:4px}.treemap .col{display:flex;flex-direction:column;gap:4px;min-width:0}.treemap .t{color:#fff;padding:10px;font-size:12px;font-weight:700;overflow:hidden;cursor:help;flex:1;min-height:0;border-radius:3px;transition:filter .15s}.treemap .t:hover{filter:brightness(1.12)}.treemap .t small{display:block;font-weight:500;opacity:.92;margin-top:2px}
+.casc{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--bd);border-radius:6px;height:230px;font-size:13px;overflow:hidden}
+.casc .c{border-right:1px solid var(--bd);overflow:auto}.casc .c:last-child{border:0}.casc .c h6{margin:0;padding:8px 10px;background:var(--bg);font-size:10px;letter-spacing:.6px;color:#666;text-transform:uppercase;position:sticky;top:0}.casc .c div.i{padding:9px 10px;cursor:pointer;display:flex;justify-content:space-between}.casc .c div.i:hover{background:#f1f6f2}.casc .c div.i.on{background:var(--g);color:#fff}
+.tt .ex{display:inline-block;width:20px;text-align:center;cursor:pointer;font-weight:800;color:var(--g)}
+.mapbox{position:relative;border:1px solid var(--bd);border-radius:6px;overflow:hidden;background:#cfe3f0;cursor:crosshair}.mapbox>svg{display:block;width:100%}
+.pin{cursor:pointer}.pin circle{transition:r .15s}.pin:hover circle{r:4}
+.lens{position:absolute;width:168px;height:168px;border-radius:50%;border:4px solid #1b1b1b;overflow:hidden;pointer-events:none;display:none;background:#cfe3f0;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:10}.lens svg{position:absolute;max-width:none;transform-origin:0 0}
+.dob{display:flex;gap:8px;align-items:center}.dob input{width:68px;text-align:center}
+.illu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.illu-card{border:2px solid var(--bd);border-radius:6px;padding:10px;background:#fff;text-align:left;transition:border-color .15s,background .15s}
+.illu-card:hover{border-color:#9cc4ae}.illu-card.on{border-color:var(--g);background:var(--gl)}
+.illu-card svg{width:100%;height:78px;border-radius:4px;display:block;margin-bottom:8px}
+.illu-card b{display:block;font-size:13px}.illu-card small{color:var(--mut);font-size:11px}
+.vis{display:flex;gap:22px;flex-wrap:wrap;margin:14px 0}.vis>div{text-align:center;font-size:11px;color:var(--mut)}.vis .g4{display:grid;grid-template-columns:repeat(4,20px);gap:4px;margin-bottom:6px}.vis .g4 i{width:20px;height:20px;background:#9bbbe0;display:block;border-radius:2px}
+.qa{width:100%;border-collapse:collapse}.qa td,.qa th{border:1px solid var(--bd);padding:10px 12px;font-size:13px;text-align:left;vertical-align:top;line-height:1.5}.qa th{background:var(--bg);font-weight:700}
+
+/* slides */
+.deck{background:#0f2a1b;min-height:calc(100vh - 72px);padding:28px 24px 88px;display:grid;place-items:center}
+.slide{width:min(1100px,100%);min-height:560px;background:#fff;border-radius:12px;padding:48px 60px 64px;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.slide .grp{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--ora);text-transform:uppercase}
+.slide h1{font-size:38px;margin:10px 0 24px;letter-spacing:-.5px;line-height:1.2}
+.slide ul{font-size:19px;line-height:1.75;padding-left:24px;margin:0}.slide li small{color:var(--mut);font-size:15px}
+.slide .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.slide .box{background:var(--gl);border-radius:8px;padding:18px 20px}.slide .box h4{font-size:11px;letter-spacing:.8px;color:var(--g);text-transform:uppercase;margin-bottom:6px}.slide .box p{margin:0;font-size:16px;line-height:1.55}
+.slide .foot{position:absolute;left:60px;right:60px;bottom:22px;display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.deckbar{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:16px;flex-wrap:wrap}
+.deckbar button{background:#fff;border:0;border-radius:6px;padding:9px 18px;font-weight:700;font-size:13px}
+.deckbar select{height:36px;border-radius:6px;border:0;padding:0 10px;font:inherit;font-size:12px;font-weight:600;max-width:340px}
+.deckbar span{color:#cfe3d5;font-size:13px;font-weight:600}
+.slide table{border-collapse:collapse;font-size:14px;width:100%}.slide td,.slide th{border:1px solid var(--bd);padding:9px 12px;text-align:left}.slide th{background:var(--bg)}
+
+@media(max-width:960px){.hero,.find,.dgrid,.bgrid,.two{grid-template-columns:1fr}.grid3,.entry,.illu-grid,.big-slots{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}.menu2{grid-template-columns:1fr}nav.menu{gap:16px}.steps{display:none}header.top .wrap{gap:16px}.slide{padding:28px 24px 60px}.fat .cols{grid-template-columns:1fr}.casc{grid-template-columns:1fr 1fr;height:auto}.hero-art{height:260px}}
+@media(max-width:560px){.grid3,.entry,.illu-grid{grid-template-columns:1fr}.f2{grid-template-columns:1fr}.f2 .full{grid-column:1}}
+
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="ov" id="ov"><div class="modal" id="modal"></div></div>
+<aside id="ppanel"></aside>
+<div id="tip"></div>
+<div class="dock">
+  <button id="pmBtn" title="Phím tắt: P">Chế độ Mẫu thiết kế</button>
+  <a href="#/ly-thuyet">Slide lý thuyết</a>
+  <a href="#/mau-thiet-ke">Tra cứu mẫu</a>
+  <a href="#/phat-trien">Phát triển thêm</a>
+</div>
+<script>
+/* ====== DỮ LIỆU 10 CỤM SÂN ĐÀ NẴNG (theo thiết kế Figma SMASH COUNT) ====== */
+const PAL=[["#3f7f5a","#4a7fa8"],["#b98a5e","#3f7aa0"],["#2d5e45","#4a8c68"],["#44557a","#5f82b0"]];
+const COURTS=[
+{id:"my-khe",name:"Mỹ Khê Pickleball Club",area:"Sơn Trà",addr:"112 Võ Nguyên Giáp",tags:["Ngoài trời","6 sân","Có bãi xe"],type:"Ngoài trời",n:6,rate:4.8,rv:126,price:120000,free:9,pal:0,x:76,y:44,rev:92},
+{id:"hai-chau",name:"Hải Châu Dink Arena",area:"Hải Châu",addr:"48 Lê Duẩn",tags:["Trong nhà","4 sân","Máy lạnh"],type:"Trong nhà",n:4,rate:4.7,rv:94,price:180000,free:4,pal:1,x:56,y:46,rev:130},
+{id:"ngu-hanh-son",name:"Ngũ Hành Sơn Pickle Park",area:"Ngũ Hành Sơn",addr:"90 Lê Văn Hiến",tags:["Ngoài trời","8 sân","Có đèn"],type:"Ngoài trời",n:8,rate:4.6,rv:73,price:100000,free:14,pal:2,x:70,y:68,rev:110},
+{id:"thanh-khe",name:"Thanh Khê Court Club",area:"Thanh Khê",addr:"210 Điện Biên Phủ",tags:["Có mái che","3 sân"],type:"Có mái che",n:3,rate:4.5,rv:58,price:140000,free:2,pal:3,x:44,y:40,rev:70},
+{id:"cam-le",name:"Cẩm Lệ Pickle House",area:"Cẩm Lệ",addr:"56 Nguyễn Hữu Thọ",tags:["Ngoài trời","4 sân"],type:"Ngoài trời",n:4,rate:4.4,rv:41,price:90000,free:7,pal:0,x:48,y:64,rev:58},
+{id:"bach-dang",name:"Bạch Đằng Riverside Pickleball",area:"Hải Châu",addr:"86 Bạch Đằng",tags:["Ngoài trời","5 sân","Có đèn"],type:"Ngoài trời",n:5,rate:4.6,rv:52,price:150000,free:6,pal:0,x:60,y:38,rev:84},
+{id:"man-thai",name:"Mân Thái Sunset Court",area:"Sơn Trà",addr:"37 Hoàng Sa",tags:["Có mái che","4 sân","Có bãi xe"],type:"Có mái che",n:4,rate:4.5,rv:67,price:130000,free:5,pal:2,x:80,y:30,rev:78},
+{id:"hoa-xuan",name:"Hòa Xuân Pickle Garden",area:"Cẩm Lệ",addr:"24 Nguyễn Phước Lan",tags:["Ngoài trời","6 sân"],type:"Ngoài trời",n:6,rate:4.7,rv:88,price:110000,free:11,pal:0,x:42,y:76,rev:96},
+{id:"hoa-khanh",name:"Hòa Khánh Smash House",area:"Liên Chiểu",addr:"102 Nguyễn Lương Bằng",tags:["Trong nhà","3 sân","Máy lạnh"],type:"Trong nhà",n:3,rate:4.4,rv:31,price:170000,free:3,pal:1,x:28,y:30,rev:62},
+{id:"lien-chieu",name:"Liên Chiểu Smash Zone",area:"Liên Chiểu",addr:"15 Tôn Đức Thắng",tags:["Có mái che","2 sân"],type:"Có mái che",n:2,rate:4.3,rv:27,price:90000,free:0,pal:2,x:22,y:20,rev:36}
+];
+const AREAS=["Hải Châu","Sơn Trà","Ngũ Hành Sơn","Thanh Khê","Cẩm Lệ","Liên Chiểu"];
+const DAYS=[["T7",21],["CN",22],["T2",23],["T3",24],["T4",25],["T5",26],["T6",27]];
+const HOURS=[16,17,18,19,20,21];
+/* Lịch mẫu theo đúng Figma cho Mỹ Khê ngày CN 22/11: T=Trống, B=Đã đặt, M=Bảo trì */
+const MYKHE22={1:"TBBBTT",2:"TTTTTT",3:"MMTBTT",4:"TTBBTM"};
+function hsh(s){let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
+function slotState(cid,day,san,hr){
+  if(cid==="lien-chieu"&&day===22)return "B";
+  if(cid==="my-khe"&&day===22&&hr>=16&&hr<=21)return MYKHE22[san]?.[hr-16]||"B";
+  const v=hsh(cid+day+san+hr)%10;
+  return v<5?"T":v<9?"B":(san>2?"M":"B");
+}
+/* Giá từ 17:00 cao hơn giá chuẩn đúng 40.000đ trên toàn bộ 10 cụm sân trong Figma */
+function priceAt(c,hr){return hr>=17?c.price+40000:c.price}
+const vnd=n=>n.toLocaleString("vi-VN").replace(/,/g,".")+"đ";
+
+const OFFERS=[
+{k:"GIỜ VÀNG",f:"Giờ vàng 06:00–08:00",t:"Giảm 20% khung 06:00–08:00",m:"Mỹ Khê, Hòa Xuân, Ngũ Hành Sơn · đến 30/11/2026",d:"Áp dụng cho đặt sân ngày thường, tự động trừ khi thanh toán.",b:"Tìm sân áp dụng",v:"-20%"},
+{k:"GÓI NHIỀU LƯỢT",f:"Mua gói 5 lượt",t:"Mua 5 lượt, giảm 10%",m:"Dùng trong 60 ngày · mọi cụm sân tham gia",d:"Dùng cho một sân hoặc nhiều sân, không giới hạn khung giờ.",b:"Đặt sân",v:"-10%"},
+{k:"NGƯỜI CHƠI MỚI",f:"Người chơi mới",t:"Giảm 30.000đ lượt đặt đầu tiên",m:"Mã MOI30 · đến 31/12/2026",d:"Áp dụng cho đơn từ 120.000đ.",b:"Tìm sân",v:"-30.000đ"},
+{k:"CUỐI TUẦN",f:"Cuối tuần sân trong nhà",t:"Giảm 15.000đ mỗi giờ sân trong nhà",m:"Hải Châu Dink Arena, Hòa Khánh Smash House · Thứ bảy, Chủ nhật",d:"Áp dụng khi đặt từ 2 giờ liên tục.",b:"Xem sân",v:"-15.000đ"}];
+const CLUBS=[
+{k:"SƠN TRÀ",f:"Mỹ Khê Sunrise",t:"CLB Mỹ Khê Sunrise",m:"48 thành viên · Mọi trình độ",d:"Sinh hoạt thứ ba và thứ năm, 18:00–20:00 tại Mỹ Khê Pickleball Club.",n:"48 người"},
+{k:"HẢI CHÂU",f:"Hải Châu Dinkers",t:"CLB Hải Châu Dinkers",m:"36 thành viên · Trung cấp",d:"Sinh hoạt thứ hai và thứ tư, 19:00–21:00 tại Hải Châu Dink Arena.",n:"36 người"},
+{k:"NGŨ HÀNH SƠN",f:"Ngũ Hành Sơn Weekend",t:"CLB Ngũ Hành Sơn Weekend",m:"62 thành viên · Người mới",d:"Sinh hoạt thứ bảy và Chủ nhật, 06:00–08:00 tại Ngũ Hành Sơn Pickle Park.",n:"62 người"},
+{k:"CẨM LỆ",f:"Cẩm Lệ Family",t:"CLB Cẩm Lệ Family",m:"28 thành viên · Chơi cùng gia đình",d:"Sinh hoạt Chủ nhật, 16:00–18:00 tại Cẩm Lệ Pickle House.",n:"28 người"}];
+const TOURS=[
+{k:"ĐANG MỞ ĐĂNG KÝ",f:"Smash Open Đà Nẵng 2026",t:"Giải Smash Open Đà Nẵng 2026",m:"06–07/12/2026 · Hải Châu Dink Arena",d:"Đôi nam nữ · Lệ phí 200.000đ mỗi vận động viên · Còn 12 suất.",dt:"06/12"},
+{k:"ĐANG MỞ ĐĂNG KÝ",f:"Giao hữu Mỹ Khê",t:"Giải Giao hữu Mỹ Khê",m:"20/12/2026 · Mỹ Khê Pickleball Club",d:"Dành cho người mới chơi · Lệ phí 100.000đ · Còn 20 suất.",dt:"20/12"},
+{k:"SẮP MỞ ĐĂNG KÝ",f:"Cuối năm Ngũ Hành Sơn",t:"Giải Cuối năm Ngũ Hành Sơn",m:"28/12/2026 · Ngũ Hành Sơn Pickle Park",d:"Đôi nam · Lệ phí 250.000đ · Mở đăng ký từ 01/12/2026.",dt:"28/12",am:1}];
+const ORDERS=[
+{id:"SC-2611-0042",c:"Mỹ Khê Pickleball Club",cid:"my-khe",s:"Sân 2 · Sơn Trà",t:"CN 22/11/2026 · 18:00–20:00",ts:20261122,p:320000,st:"Chờ thanh toán",a:"Thanh toán ngay"},
+{id:"SC-2611-0031",c:"Hải Châu Dink Arena",cid:"hai-chau",s:"Sân 1 · Hải Châu",t:"CN 15/11/2026 · 19:00–20:00",ts:20261115,p:180000,st:"Đã thanh toán",a:"Xem chi tiết"},
+{id:"SC-2610-0118",c:"Ngũ Hành Sơn Pickle Park",cid:"ngu-hanh-son",s:"Sân 5 · Ngũ Hành Sơn",t:"CN 25/10/2026 · 06:00–07:00",ts:20261025,p:100000,st:"Đã thanh toán",a:"Xem chi tiết"},
+{id:"SC-2610-0094",c:"Thanh Khê Court Club",cid:"thanh-khe",s:"Sân 3 · Thanh Khê",t:"CN 18/10/2026 · 17:00–18:00",ts:20261018,p:140000,st:"Đã hủy",a:"Đặt lại"},
+{id:"SC-2609-0210",c:"Mỹ Khê Pickleball Club",cid:"my-khe",s:"Sân 1 · Sơn Trà",t:"CN 27/09/2026 · 15:00–17:00",ts:20260927,p:240000,st:"Đã thanh toán",a:"Xem chi tiết"}];
+
+/* ====== DANH MỤC ĐẦY ĐỦ MẪU THIẾT KẾ (PDF 1 + PDF 2 + FIGMA) ====== */
+const PAT={
+/* --- PDF 1: NHẬP LIỆU & FORM --- */
+"good-defaults":{n:"Good Defaults",g:"Form · Tổng quát",src:"PDF 1 – tr.3–4",
+ d:"Điền trước các giá trị mặc định hợp lý vào biểu mẫu và bộ chọn.",
+ u:"Bất cứ khi nào có thể đoán trước lựa chọn phổ biến nhất của người dùng.",
+ y:"Giảm công sức gõ và bấm (nguyên tắc 'Tránh yêu cầu nhập dữ liệu'), thao tác nhanh hơn và ít sai hơn.",
+ w:"#/dat-san/1",
+ place:"Bước 1: chọn sẵn CN 22/11, Sân 2, 18:00–20:00; Bước 2: điền sẵn Họ tên, SĐT, Email từ tài khoản, chọn sẵn VietQR; Tìm sân: sẵn ngày CN 22/11/2026 và 'Mọi mức giá'."},
+"forgiving-format":{n:"Forgiving Format",g:"Form · Text field",src:"PDF 1 – tr.5–6",
+ d:"Cho phép người dùng nhập văn bản ở nhiều định dạng khác nhau; lập trình phía sau để tự hiểu và chuẩn hóa.",
+ u:"Muốn giữ cho form đơn giản, thân thiện, tránh bắt bẻ cú pháp như kiểu 'Not Forgiving' (PayPal báo lỗi dấu cách số thẻ).",
+ y:"Máy tính đủ khả năng xử lý các định dạng khác nhau, còn người dùng chỉ muốn nhập nhanh và tự nhiên.",
+ w:"#/dat-san/2",
+ place:"Ô Số điện thoại (Bước 2) nhận 0905000123, 0905.000.123, +84-905-000-123 rồi tự chuẩn hóa thành 0905 000 123. Ngoài ra có demo nhập ngày tự do ('mai', 't6', '25/11') ở Phát triển thêm."},
+"structured-format":{n:"Structured Format",g:"Form · Text field",src:"PDF 1 – tr.3",
+ d:"Chia ô nhập thành các phần cố định theo cấu trúc dữ liệu (ví dụ dd / mm / yyyy hoặc mã thẻ 4-4-4-4).",
+ u:"Khi dữ liệu có định dạng cố định, chặt chẽ, ít biến thể và cần kiểm soát độ dài từng phần.",
+ y:"Người dùng nhìn vào thấy ngay khuôn mẫu cần nhập, tự động nhảy ô giúp giảm sai định dạng.",
+ w:"#/phat-trien",
+ place:"Demo Ngày sinh (dd / mm / yyyy) tự động chuyển ô và lọc ký tự số ở trang Phát triển thêm.",ext:1},
+"fill-in-the-blanks":{n:"Fill-in-the-Blanks",g:"Form · Text field",src:"PDF 1 – tr.13–15",
+ d:"Sắp xếp các trường nhập liệu và nhãn thành một câu văn hoàn chỉnh có nghĩa tự nhiên.",
+ u:"Khi dữ liệu nhập vào gồm nhiều cặp label/control liên quan mà xếp dọc kiểu label/control thông thường không đủ rõ ngữ cảnh.",
+ y:"Đọc thành câu giúp người dùng hiểu ngay mối quan hệ giữa sân, ngày, giờ bắt đầu và thời lượng.",
+ w:"#/dat-san/2",
+ place:"Khối câu 'Tôi muốn đặt [Sân 2] ngày [CN 22/11] từ [18:00] trong [2] giờ' ngay đầu Bước 2 (phát triển thêm).",ext:1},
+"input-hints":{n:"Input Hints",g:"Form · Text field",src:"PDF 1 – tr.9–11",
+ d:"Đặt một câu hướng dẫn ngắn hoặc ví dụ dữ liệu ngay bên cạnh/bên dưới text field (luôn hiển thị kể cả khi đã nhập).",
+ u:"Khi nhãn (label) không đủ rõ ràng hoặc cần giải thích thêm mục đích sử dụng dữ liệu (như Twitter/Gmail registration).",
+ y:"Giải thích ngay tại chỗ, không biến mất khi người dùng gõ như placeholder nên giảm bỡ ngỡ và sai sót.",
+ w:"#/dat-san/2",
+ place:"Dòng gợi ý dưới ô SĐT ('Nhập kiểu nào cũng được...'), dưới Email ('Chúng tôi gửi xác nhận...'), và ghi chú dưới khung giờ Bước 1."},
+"input-prompt":{n:"Input Prompt",g:"Form · Text field",src:"PDF 1 – tr.11–13",
+ d:"Điền sẵn dòng chữ nhắc mờ (placeholder) ngay bên trong text field để gợi ý người dùng cần nhập gì.",
+ u:"Nhãn chưa đủ rõ, cần tiết kiệm không gian và không thể dùng giá trị mặc định (Good Defaults).",
+ y:"Tiết kiệm diện tích form và hướng dẫn trực tiếp vào vị trí nhập liệu.",
+ w:"#/tim-san",
+ place:"Ô tìm kiếm 'Tìm tên sân, khu vực, đường...' ở Tìm sân; ô 'Ghi chú cho sân' ở Bước 2; ô 'Nhảy tới đơn...' ở Lịch sử."},
+"autocompletion":{n:"Autocompletion",g:"Form · Text field",src:"PDF 1 – tr.7–9",
+ d:"Dự đoán và liệt kê danh sách các dữ liệu người dùng có khả năng nhập ngay trong lúc đang gõ.",
+ u:"Khi người dùng nhập dữ liệu thuộc tập hữu hạn hoặc có thể dự đoán được (tên sân, quận, địa chỉ).",
+ y:"Giảm số phím phải gõ, tránh lỗi chính tả, hỗ trợ chọn nhanh bằng phím ↑ ↓ Enter.",
+ w:"#/tim-san",
+ place:"Ô tìm sân ở trang Tìm sân gợi ý ngay cụm sân và khu vực Đà Nẵng (có tô đậm phần khớp, chọn bằng bàn phím).",ext:1},
+"dropdown-chooser":{n:"Dropdown Chooser",g:"Form · Control khác",src:"PDF 1 – tr.3",
+ d:"Dùng hộp thả xuống (dropdown) cho phép chọn một giá trị trong danh sách các lựa chọn định sẵn.",
+ u:"Khi có nhiều lựa chọn nhưng không gian hiển thị hạn chế và chỉ cần chọn 1 giá trị hợp lệ.",
+ y:"Giữ giao diện gọn gàng, ngăn người dùng nhập giá trị sai.",
+ w:"#/tim-san",
+ place:"Hộp 'Sắp xếp: Phù hợp nhất' ở góc phải Tìm sân; các ô chọn nhanh trong câu Fill-in-the-Blanks ở Bước 2."},
+"illustrated-choices":{n:"Illustrated Choices",g:"Form · Control khác",src:"PDF 1 – tr.15–16",
+ d:"Sử dụng hình ảnh minh họa trực quan thay thế hoặc đi kèm từ ngữ cho từng lựa chọn.",
+ u:"Khi lựa chọn bản chất là hình ảnh, dễ diễn đạt bằng hình, hoặc khó hình dung nếu chỉ đọc chữ.",
+ y:"Người dùng nhận diện màu sân, mặt sân, không gian trong nhà/ngoài trời nhanh hơn đọc mô tả dài.",
+ w:"#/tim-san",
+ place:"Ảnh minh họa mặt sân theo màu sắc thực tế trên Trang chủ, danh sách Tìm sân, thư viện Chi tiết sân và bộ chọn loại sân có hình ở Phát triển thêm."},
+"same-page-errors":{n:"Same-page Error Messages",g:"Form · Tổng quát",src:"PDF 1 – tr.17–18",
+ d:"Đặt hộp thông báo lỗi tổng hợp ở đầu form VÀ đánh dấu đỏ trực tiếp ngay tại từng trường nhập bị lỗi.",
+ u:"Khi người dùng gửi form có dữ liệu thiếu hoặc sai định dạng mà hệ thống yêu cầu.",
+ y:"Không chuyển sang trang lỗi riêng làm mất dữ liệu; bấm vào từng lỗi ở đầu form nhảy thẳng tới ô cần sửa.",
+ w:"#/dat-san/2",
+ place:"Ở Bước 2, bấm nút 'Thử báo lỗi' hoặc xóa trống Họ tên / nhập sai Email rồi bấm 'Xác nhận đặt sân'."},
+
+/* --- PDF 2: ĐỒ HỌA THÔNG TIN --- */
+"overview-detail":{n:"Overview Plus Detail",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.16–17",
+ d:"Đặt một khung nhìn tổng quan (overview) ngay cạnh khung nhìn chi tiết (detail) và đồng bộ giữa hai khung.",
+ u:"Khi thể hiện dữ liệu lớn như bản đồ, ảnh nhiều góc hoặc chuỗi lịch dài nhiều tuần.",
+ y:"Giúp người dùng xem kỹ từng phần mà không bị mất phương hướng trong toàn cảnh.",
+ w:"#/san/my-khe",
+ place:"Thư viện ảnh Chi tiết sân (ảnh lớn + 2 ảnh nhỏ chọn góc); và biểu đồ lấp đầy 28 ngày (tổng quan) + 7 ngày (chi tiết) ở Phát triển thêm."},
+"datatips":{n:"Datatips",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.18–19",
+ d:"Khi con trỏ chuột rê đến một thành phần dữ liệu, hiển thị hộp nổi chứa thông tin chi tiết ngay gần con trỏ.",
+ u:"Khi khung nhìn tổng quan gọn nhẹ nhưng từng điểm dữ liệu cần cung cấp thêm giá trị chi tiết khi người dùng quan tâm.",
+ y:"Không làm rối giao diện mặc định; chi tiết chỉ xuất hiện đúng lúc cần xem.",
+ w:"#/san/my-khe",
+ place:"Rê chuột lên từng ô giờ ở Lịch trống (hiện giá tiền & trạng thái), dòng 'Còn N khung giờ trống' ở Tìm sân, các điểm bản đồ và cột biểu đồ."},
+"data-spotlight":{n:"Data Spotlight",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.19–21",
+ d:"Khi rê chuột vào một phần tử dữ liệu, làm nổi bật nhóm dữ liệu liên quan và làm mờ các phần tử khác.",
+ u:"Khi bảng/biểu đồ chứa nhiều thông tin dày đặc khiến mắt dễ bị nhiễu.",
+ y:"Tập trung sự chú ý thị giác vào đúng hàng sân và cột khung giờ đang đối chiếu.",
+ w:"#/san/my-khe",
+ place:"Rê chuột vào bất kỳ ô nào trong Lịch trống ở Chi tiết sân: hàng sân & cột giờ tương ứng sáng rõ, các ô còn lại dịu xuống."},
+"dynamic-queries":{n:"Dynamic Queries",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.21–23",
+ d:"Cung cấp bộ điều khiển lọc tương tác giúp cập nhật kết quả ngay lập tức mỗi khi thay đổi tiêu chí (không cần nút Submit).",
+ u:"Khi hiển thị tập dữ liệu lớn và người dùng muốn thu hẹp dần theo nhu cầu cá nhân.",
+ y:"Dễ học, phản hồi tức thời khuyến khích người dùng khám phá nhiều tổ hợp điều kiện.",
+ w:"#/tim-san",
+ place:"Cột Bộ lọc bên trái trang Tìm sân (Khu vực, Giá, Khung giờ, Loại sân) cập nhật danh sách tức thì; các tab trạng thái ở Lịch sử."},
+"data-brushing":{n:"Data Brushing",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.23–25",
+ d:"Chọn dữ liệu ở một khung nhìn và hệ thống tự động tô sáng dữ liệu tương ứng ở các khung nhìn còn lại.",
+ u:"Khi hiển thị từ 2 khung nhìn trở lên cho cùng một tập dữ liệu (ví dụ biểu đồ + bảng).",
+ y:"Chọn dễ dàng bằng hình ở khung nhìn này, đọc thông tin chi tiết trong ngữ cảnh khác ở khung nhìn kia.",
+ w:"#/phat-trien",
+ place:"Biểu đồ cột số đơn theo giờ ↔ Bảng danh sách đơn đặt ở trang Phát triển thêm (bấm cột hoặc hàng đều đồng bộ sáng).",ext:1},
+"local-zooming":{n:"Local Zooming",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.25–27",
+ d:"Hiển thị toàn bộ dữ liệu trên một màn hình và phóng to cục bộ vùng quanh con trỏ khi rê chuột vào.",
+ u:"Khi tập dữ liệu rộng/dày đặc (bản đồ, lưới ảnh) cần phóng to chi tiết mà không tách rời khung cảnh xung quanh.",
+ y:"Giữ nguyên bối cảnh tổng thể (không mất định vị như zoom toàn trang).",
+ w:"#/phat-trien",
+ place:"Kính lúp 3x trên bản đồ 10 cụm sân Đà Nẵng (thấy rõ tên sân + giá khi rê vào) ở Phát triển thêm & chế độ Bản đồ trong Tìm sân.",ext:1},
+"row-striping":{n:"Row Striping",g:"Bảng & Danh sách",src:"PDF 2 – tr.27–28",
+ d:"Sử dụng 2 màu nền sáng/nhạt xen kẽ cho 2 hàng liên tiếp nhau trong bảng dữ liệu.",
+ u:"Khi bảng có nhiều cột trải rộng ngang và người dùng cần gióng mắt xuyên suốt một hàng. (Lưu ý: không nên dùng nếu bảng ít cột/ngắn vì sẽ tạo nhiễu thị giác — câu hỏi 'Tại sao không dùng?' PDF 2 tr.28).",
+ y:"Giúp mắt không bị nhảy nhầm dòng khi đọc từ cột Mã đơn sang cột Hành động.",
+ w:"#/lich-su",
+ place:"Bảng 6 cột ở Lịch sử đặt sân và bảng Tra cứu mẫu thiết kế."},
+"sortable-table":{n:"Sortable Table",g:"Bảng & Danh sách",src:"PDF 2 – tr.28–29",
+ d:"Cho phép người dùng bấm tiêu đề cột để sắp xếp tăng/giảm bảng dữ liệu theo cột đó (có mũi tên ▲ ▼ chỉ chiều).",
+ u:"Khi bảng có nhiều cột thuộc tính và mỗi người dùng muốn ưu tiên một tiêu chí khác nhau.",
+ y:"Đáp ứng linh hoạt các cách nhìn: xem đơn mới nhất, đơn đắt nhất, hoặc gom theo trạng thái.",
+ w:"#/lich-su",
+ place:"Tiêu đề các cột Mã đơn, Sân, Thời gian chơi, Tổng tiền, Trạng thái ở trang Lịch sử đặt sân."},
+"jump-to-item":{n:"Jump to Item",g:"Bảng & Danh sách",src:"PDF 2 – tr.29–31",
+ d:"Cuộn nhanh và nhảy thẳng đến dòng dữ liệu khớp ngay khi người dùng gõ tên hoặc mã.",
+ u:"Khi bảng/danh sách chứa nhiều mục, việc cuộn thủ công tốn thời gian.",
+ y:"Đưa người dùng đến đúng mục tiêu chỉ sau vài ký tự mà không làm mất ngữ cảnh danh sách xung quanh.",
+ w:"#/lich-su",
+ place:"Ô 'Nhảy tới đơn...' ở trang Lịch sử đặt sân: gõ '0094', 'Hải Châu', 'Hủy'... bảng tự cuộn và nháy xanh dòng khớp.",ext:1},
+"cascading-lists":{n:"Cascading Lists",g:"Dữ liệu phân cấp",src:"PDF 2 – tr.31–32",
+ d:"Dùng nhiều cột danh sách đặt cạnh nhau theo chiều ngang; chọn một mục ở cột trái sẽ mở danh sách con ở cột kế bên.",
+ u:"Dữ liệu cấu trúc cây có nhiều nhánh và độ sâu lớn (như Finder macOS / Font picker).",
+ y:"Người dùng luôn nhìn thấy toàn bộ đường đi từ gốc đến lá và dễ chuyển nhánh nhanh.",
+ w:"#/phat-trien",
+ place:"Bộ duyệt 4 cấp: Khu vực → Cụm sân → Sân → Khung giờ ngày 22/11 ở trang Phát triển thêm.",ext:1},
+"tree-table":{n:"Tree Table",g:"Dữ liệu phân cấp",src:"PDF 2 – tr.32–33",
+ d:"Kết hợp cấu trúc cây (mở/đóng ▸ ▾, thụt lề) bên trong một bảng nhiều cột thẳng hàng.",
+ u:"Khi vừa cần biểu diễn quan hệ cha–con vừa cần so sánh nhiều chỉ số (số sân, giá, đánh giá) trên cùng cột.",
+ y:"Gọn hơn danh sách phẳng mà vẫn so sánh định lượng trực tiếp giữa nhóm cha và các mục con.",
+ w:"#/phat-trien",
+ place:"Bảng phân cấp Khu vực ▸ Cụm sân (kèm tổng số sân, giá thấp nhất, điểm đánh giá) ở Phát triển thêm.",ext:1},
+"multi-y":{n:"Multi-Y Graph",g:"Dữ liệu nhiều chiều",src:"PDF 2 – tr.33–34",
+ d:"Xếp chồng hai hoặc nhiều biểu đồ có trục Y khác đơn vị nhưng dùng chung một trục X (thời gian).",
+ u:"Khi muốn người dùng thấy mối tương quan giữa nhiều chuỗi số liệu theo cùng mốc thời gian.",
+ y:"Đặt trên cùng trục X giúp đối chiếu đỉnh/đáy giữa Lượt đặt sân và Doanh thu ngay lập tức (kèm đường gióng dọc).",
+ w:"#/phat-trien",
+ place:"Biểu đồ Lượt đặt (đường) & Doanh thu triệu đồng (cột) chia sẻ trục 14 ngày ở Phát triển thêm.",ext:1},
+"treemap":{n:"Treemap",g:"Dữ liệu nhiều chiều",src:"PDF 2 – tr.15",
+ d:"Biểu diễn dữ liệu phân cấp nhiều chiều bằng các hình chữ nhật lồng nhau; diện tích tỷ lệ với độ lớn, màu sắc phân biệt nhóm.",
+ u:"Khi cần nhìn nhanh tỷ trọng của từng cụm sân trong tổng doanh thu theo từng quận.",
+ y:"Tận dụng 100% diện tích hiển thị để truyền đạt đồng thời cả cấu trúc cấp bậc lẫn giá trị định lượng.",
+ w:"#/phat-trien",
+ place:"Biểu đồ tỷ trọng doanh thu tuần của 6 quận và 10 cụm sân ở trang Phát triển thêm.",ext:1},
+
+/* --- MẪU ĐIỀU HƯỚNG & BỐ CỤC CÓ SẴN TRONG THIẾT KẾ FIGMA --- */
+"global-nav":{n:"Global & Utility Navigation",g:"Điều hướng (Figma)",src:"Thiết kế Figma · Mọi trang",
+ d:"Thanh điều hướng chính cố định ở đầu trang (Logo, Trang chủ, Tìm sân, Khám phá) cùng khu vực tiện ích (Tài khoản Minh Anh, chân trang Chính sách/Quyền riêng tư).",
+ u:"Giúp người dùng di chuyển giữa các phân khu chính từ bất kỳ trang nào.",
+ y:"Nhất quán vị trí, giảm tải trí nhớ (nguyên tắc 'Sự tương tự với các ứng dụng khác').",
+ w:"#/",
+ place:"Thanh Header cố định trên cùng và Footer xanh đậm trên toàn bộ website."},
+"clear-entry":{n:"Clear Entry Points",g:"Điều hướng (Figma)",src:"Thiết kế Figma · Trang 1",
+ d:"Cung cấp 2–3 lối vào rõ ràng cho các tác vụ phổ biến nhất ngay trên trang chủ.",
+ u:"Khi người dùng quay lại web với các mục đích khác nhau (đặt sân mới, xem đơn cũ, mở sân yêu thích).",
+ y:"Định hướng tức thì, tránh để người dùng phải mò tìm trong menu sâu.",
+ w:"#/",
+ place:"Khối 'Bạn muốn làm gì hôm nay?' gồm 2 thẻ lớn: Xem đơn đặt của tôi và Sân yêu thích."},
+"fat-menus":{n:"Fat Menus",g:"Điều hướng (Figma)",src:"Thiết kế Figma · Trang 3",
+ d:"Menu thả xuống cỡ lớn chia thành nhiều cột nhóm chủ đề, cho thấy ngay các mục con kèm thông tin phụ.",
+ u:"Khi một mục điều hướng chứa nhiều nhánh con (Ưu đãi, Câu lạc bộ, Giải đấu) muốn truy cập sau 1 lần bấm.",
+ y:"Giảm số tầng phải đi qua so với menu lồng nhiều cấp truyền thống.",
+ w:"#/tim-san",
+ place:"Bấm 'Khám phá ▾' trên thanh Header mở bảng 3 cột: Ưu đãi, Câu lạc bộ, Giải đấu."},
+"breadcrumbs":{n:"Breadcrumbs",g:"Điều hướng (Figma)",src:"Thiết kế Figma · Trang 2–20",
+ d:"Chuỗi liên kết phân cấp 'Trang chủ › Tìm sân › Mỹ Khê Pickleball Club › Đặt sân' ngay dưới Header.",
+ u:"Website có từ 2 cấp độ phân cấp trở lên.",
+ y:"Cho người dùng biết mình đang ở đâu trong cấu trúc web và quay nhanh về bất kỳ cấp cha nào.",
+ w:"#/san/my-khe",
+ place:"Thanh nền xám nhạt nằm ngay dưới Header trên mọi trang con."},
+"sequence":{n:"Sequence Map (Trước / Sau)",g:"Điều hướng (Figma)",src:"Thiết kế Figma · Trang 4",
+ d:"Liên kết điều hướng tuần tự 'Sân trước' và 'Sân tiếp theo' cùng nút quay về danh sách gốc.",
+ u:"Khi người dùng đang duyệt chi tiết từng mục trong một tập kết quả.",
+ y:"Duyệt nhanh qua các cụm sân mà không cần quay đi quay lại trang danh sách.",
+ w:"#/san/my-khe",
+ place:"Thanh cuối trang Chi tiết sân: Sân trước · Về danh sách tìm sân · Sân tiếp theo."},
+"stepwise":{n:"Wizard / Stepwise Process",g:"Quy trình (Figma)",src:"Thiết kế Figma · Trang 5–10",
+ d:"Chia tác vụ phức tạp thành các bước tuần tự (1. Chọn ngày và giờ → 2. Xác nhận thông tin → 3. Thanh toán) kèm thanh tiến trình.",
+ u:"Quy trình đặt chỗ / thanh toán có nhiều thông tin cần xác nhận theo thứ tự.",
+ y:"Giảm quá tải nhận thức; người dùng luôn biết mình đã xong bước nào và sắp tới bước nào.",
+ w:"#/dat-san/1",
+ place:"Thanh tiến trình 1 – 2 – 3 ở đầu các trang Đặt sân Bước 1, Bước 2 và Thanh toán."},
+"modal":{n:"Modal Panel",g:"Hội thoại (Figma)",src:"Thiết kế Figma · Trang 7 & 9",
+ d:"Hộp thoại nổi lên trên lớp phủ tối, tạm khóa nền sau để buộc người dùng tập trung xác nhận hành động quan trọng.",
+ u:"Trước thao tác cam kết thanh toán hoặc để báo kết quả hoàn tất rõ ràng.",
+ y:"Ngăn bấm nhầm, tóm tắt lại số tiền/giờ chơi lần cuối trước khi khóa khung giờ 10 phút.",
+ w:"#/dat-san/2",
+ place:"Modal 'Xác nhận đặt sân?' ở Bước 2 và Modal 'Đặt sân thành công' ở Bước 3."},
+"menu-page":{n:"Menu Page",g:"Điều hướng (Figma)",src:"Thiết kế Figma · Trang 12 & 17",
+ d:"Trang chỉ tập trung liệt kê các liên kết điều hướng được phân nhóm kèm mô tả ngắn, không trộn nội dung nặng.",
+ u:"Trang trung tâm như Tài khoản hoặc Khám phá nơi người dùng cần chọn nhánh tác vụ tiếp theo.",
+ y:"Trực quan, thoáng, dễ quét bằng mắt trên cả máy tính lẫn di động.",
+ w:"#/tai-khoan",
+ place:"Trang Tài khoản của tôi (4 nhóm) và trang Khám phá (3 mục: Ưu đãi, Câu lạc bộ, Giải đấu)."}
+};
+
+const LESSON={
+principles:["Tránh việc yêu cầu người dùng nhập dữ liệu","Cung cấp mặc định (Good Defaults)","Cung cấp danh sách các lựa chọn khi có thể","Kiểm tra khả năng sử dụng (Usability Testing)"],
+control:["Sự tương tự với các ứng dụng khác","Người dùng — Kinh nghiệm phổ thông","Người dùng — Kinh nghiệm chuyên môn"],
+five:[
+ ["1. Chọn mô hình nào để thể hiện dữ liệu","Linear · Tabular · Hierarchical · Network (organic) · Geographic (spatial) · Other"],
+ ["2. Các dữ liệu liên quan với nhau như thế nào","8 biến thị giác: Color hue, Position & alignment, Color brightness, Orientation, Color saturation, Size, Texture, Shape"],
+ ["3. Người dùng sẽ tìm kiếm dữ liệu như thế nào","Xem tổng quan + xem chi tiết tại một điểm · Kỹ thuật: Scroll & pan, Zoom in/out, Mở & đóng thành phần dữ liệu · Liên kết tìm kiếm văn bản"],
+ ["4. Có thể sắp xếp lại dữ liệu để xem theo cách khác không","Alphabetically · Numerically · By date/time · By physical location · By category/tag · Popularity · User-designed · Completely random"],
+ ["5. Lọc dữ liệu","Loại bỏ nhiễu, chỉ hiển thị đúng tập con dữ liệu người dùng quan tâm"]
+],
+ex2Five:[
+ ["1. Chọn mô hình thể hiện dữ liệu","(1) Danh sách 10 cụm sân → Linear; (2) Bảng Lịch trống & Lịch sử → Tabular; (3) Bản đồ 10 cụm sân Đà Nẵng → Geographic (và Khu vực→Cụm→Sân → Hierarchical)."],
+ ["2. Các dữ liệu liên quan với nhau như thế nào","(1) Ô giờ Đã chọn đổi Color hue/brightness so với ô Trống; (2) Treemap dùng Size biểu diễn doanh thu & Hue phân biệt quận; (3) Biểu đồ Multi-Y dùng Position & alignment chung trục X."],
+ ["3. Người dùng tìm kiếm dữ liệu như thế nào","(1) Bản đồ cụm sân dùng Zoom (Local Zooming) + tìm văn bản ở Tìm sân; (2) Tree Table cho phép mở/đóng (▸/▾) từng quận; (3) Lịch sử đặt sân kết hợp thanh cuộn với Jump to Item."],
+ ["4. Sắp xếp lại dữ liệu để xem cách khác","(1) Tìm sân sắp xếp theo Giá tăng/giảm (Numerically) & Đánh giá (Popularity); (2) Lịch sử sắp xếp theo Ngày chơi (By date/time) & Mã đơn (Alphabetically); (3) Nhóm sân theo Khu vực (By physical location)."],
+ ["5. Lọc dữ liệu","(1) Bộ lọc 4 nhóm (Khu vực, Giá, Khung giờ, Loại sân) trên Tìm sân; (2) Tab lọc trạng thái (Chờ thanh toán / Đã thanh toán / Đã hủy) ở Lịch sử; (3) Bộ lọc nhóm mẫu trong bảng Tra cứu mẫu thiết kế."]
+],
+ex2Patterns:[
+ ["Row Striping","(1) Bảng Lịch sử đặt sân 6 cột trên SMASH COUNT (gióng mắt từ Mã đơn tới nút Thanh toán ngay); (2) Bảng Tra cứu mẫu thiết kế & iTunes / bảng sao kê ngân hàng nhiều cột."],
+ ["Overview Plus Detail","(1) Thư viện ảnh Chi tiết sân (2 ảnh nhỏ tổng quan chọn ảnh lớn chi tiết); (2) Dải lấp đầy 28 ngày phía trên biểu đồ chi tiết 7 ngày ở Phát triển thêm (giống mini-map bản đồ & Navigator Photoshop)."],
+ ["Datatips","(1) Rê chuột vào từng ô giờ trong Lịch trống hiện giá tiền + khung giờ chi tiết; (2) Rê chuột lên dòng 'Còn N khung giờ trống' ở Tìm sân hoặc chấm đỏ trên bản đồ cụm sân."],
+ ["Dynamic Queries","(1) Cột Bộ lọc bên trái trang Tìm sân (tick quận/chọn giá là danh sách đổi tức thì); (2) Các chip lọc trạng thái đơn ở Lịch sử và ô lọc nhanh ở Tra cứu mẫu thiết kế."],
+ ["Local Zooming","(1) Kính lúp 3x trên bản đồ cụm sân Đà Nẵng để đọc tên sân & giá mà không rời toàn cảnh thành phố; (2) Hiệu ứng phóng to cục bộ ảnh mặt sân khi rê chuột (giống Google Images / Cartifact map lens)."]
+]
+};
+
+/* ====== TIỆN ÍCH & TRẠNG THÁI ====== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const P=(ids,ext)=>` data-p="${ids}"${ext?' data-ext="1"':''}`;
+const hh=n=>String(n).padStart(2,"0")+":00";
+const cById=id=>COURTS.find(c=>c.id===id);
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();
+const S={
+ day:22,san:2,hours:[18,19],court:"my-khe",
+ fav:new Set((()=>{try{return JSON.parse(localStorage.getItem("sc_fav")||"[]")}catch{return []}})()),
+ b:{name:"Nguyễn Minh Anh",phone:"0905 000 123",email:"minhanh@example.com",note:"Thuê thêm 2 vợt Pickleball.",agree:true},
+ pay:{state:"wait",left:582},
+ F:{areas:new Set(),price:"all",time:"all",type:new Set(),q:"",sort:"fit",view:"list"},
+ H:{f:"all",col:"ts",dir:-1},
+ pm:false,errs:null,fibWarn:""
+};
+let timer=null;
+
+function courtSVG(c,pi){
+ const [bg,ct]=PAL[pi??c.pal];
+ return `<svg viewBox="0 0 384 232" preserveAspectRatio="xMidYMid slice" aria-label="Mặt sân ${esc(c.name)}"><rect width="384" height="232" fill="${bg}"/><g stroke="#fff" stroke-width="2" fill="none"><rect x="40" y="22" width="304" height="188" fill="${ct}"/><line x1="140" y1="22" x2="140" y2="210"/><line x1="244" y1="22" x2="244" y2="210"/><line x1="40" y1="116" x2="140" y2="116"/><line x1="244" y1="116" x2="344" y2="116"/><line x1="192" y1="8" x2="192" y2="224"/></g></svg>`;
+}
+const heartBtn=c=>`<button class="heart ${S.fav.has(c.id)?"on":""}" data-act="fav" data-id="${c.id}" aria-label="Lưu sân yêu thích"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.7 2.9 5 6.4 5c2 0 3.6 1.1 4.6 2.6h2C14 6.1 15.6 5 17.6 5c3.5 0 5.3 3.7 3.7 6.9C19 16.4 12 21 12 21z"/></svg></button>`;
+
+function freeInfo(c){
+ const hrs=new Set();
+ for(let s=1;s<=Math.min(c.n,4);s++)for(const h of [6,7,...HOURS])if(slotState(c.id,22,s,h)==="T")hrs.add(h);
+ return {n:c.free,tip:c.free?("Khung giờ còn trống ngày 22/11: "+[...hrs].sort((a,b)=>a-b).map(hh).join(", ")):"Hết khung giờ trống ngày 22/11 — bấm để xem ngày khác"};
+}
+function defaultSel(cid,day){
+ if(cid==="my-khe"&&day===22)return {san:2,hours:[18,19]};
+ const c=cById(cid);
+ for(const st of [18,16,19,17,20])for(let s=1;s<=Math.min(c.n,4);s++){
+  if(st+1<=21&&slotState(cid,day,s,st)==="T"&&slotState(cid,day,s,st+1)==="T")return {san:s,hours:[st,st+1]};
+ }
+ for(const st of HOURS)for(let s=1;s<=Math.min(c.n,4);s++){
+  if(slotState(cid,day,s,st)==="T")return {san:s,hours:[st]};
+ }
+ return {san:1,hours:[]};
+}
+function dayLabel(d){const dt=new Date(2026,10,d);const n=["Chủ nhật","Thứ hai","Thứ ba","Thứ tư","Thứ năm","Thứ sáu","Thứ bảy"][dt.getDay()];return n+" "+String(d).padStart(2,"0")+"/11/2026"}
+function dayComma(d){const dt=new Date(2026,10,d);const n=["Chủ nhật","Thứ hai","Thứ ba","Thứ tư","Thứ năm","Thứ sáu","Thứ bảy"][dt.getDay()];return n+", "+String(d).padStart(2,"0")+"/11/2026"}
+function dayShort(d){return (["CN","T2","T3","T4","T5","T6","T7"])[new Date(2026,10,d).getDay()]}
+function sum(){
+ const c=cById(S.court),hs=[...S.hours].sort((a,b)=>a-b);
+ const tot=hs.reduce((a,h)=>a+priceAt(c,h),0);
+ const ps=[...new Set(hs.map(h=>priceAt(c,h)))];
+ return {c,hs,tot,rng:hs.length?`${hh(hs[0])} – ${hh(hs[hs.length-1]+1)} (${hs.length} giờ)`:"Chưa chọn",
+  calc:hs.length?(ps.length===1?`${hs.length} × ${vnd(ps[0])}`:`${hs.length} giờ`):"–"};
+}
+
+/* ====== KHUNG TRANG ====== */
+function page(inner,o={}){
+ const nav=o.nav||"";
+ const cr=(o.crumbs||[]).map((x,i,a)=>i===a.length-1?`<span>${x[0]}</span>`:`<a href="${x[1]}">${x[0]}</a><span class="sep">›</span>`).join("");
+ return `<header class="top"${P("global-nav")}><div class="wrap">
+ <a class="logo" href="#/"><i></i>SMASH COUNT</a>
+ <nav class="menu"><a href="#/" class="${nav==="home"?"on":""}">Trang chủ</a><a href="#/tim-san" class="${nav==="find"?"on":""}">Tìm sân</a>
+ <button class="${nav==="explore"?"on":""}" data-act="fat" aria-haspopup="true">Khám phá <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></nav>
+ <a class="user" href="#/tai-khoan"><span class="av">MA</span>Minh Anh</a>
+ <div class="fat" id="fat"${P("fat-menus")}><div class="cols">
+  <div><h4>ƯU ĐÃI</h4>${OFFERS.map(x=>`<a class="it" href="#/uu-dai">${x.f}<span>${x.v}</span></a>`).join("")}</div>
+  <div><h4>CÂU LẠC BỘ</h4>${CLUBS.map(x=>`<a class="it" href="#/clb">${x.f}<span>${x.n}</span></a>`).join("")}</div>
+  <div><h4>GIẢI ĐẤU</h4>${TOURS.map(x=>`<a class="it" href="#/giai-dau">${x.f}<span>${x.dt}</span></a>`).join("")}</div>
+ </div><a class="all" href="#/kham-pha">Xem tất cả mục Khám phá →</a></div>
+ </div></header>
+ <div id="pbar"><div class="wrap" id="pbarIn"></div></div>
+ ${cr?`<div class="crumbs"${P("breadcrumbs")}><div class="wrap">${cr}</div></div>`:""}
+ <main>${inner}</main>
+ <footer class="foot"><div class="wrap"><div><b>SMASH COUNT</b><p>Đặt sân Pickleball tại Đà Nẵng · Hotline 0236 000 0000</p></div><nav><a href="#/chinh-sach">Chính sách và hỗ trợ</a><a href="#/rieng-tu">Quyền riêng tư</a></nav></div></footer>`;
+}
+const stepper=n=>{const t=["Chọn ngày và giờ","Xác nhận thông tin","Thanh toán"];
+ return `<div class="steps"${P("stepwise")}>${t.map((x,i)=>`${i?`<span class="ln ${i<n?"done":""}"></span>`:""}<span class="s ${i+1<n?"done":i+1===n?"cur":""}"><i>${i+1<n?"✓":i+1}</i>${x}</span>`).join("")}</div>`};
+function summaryBox(step){
+ const s=sum();
+ const rows=step===3
+  ?`<div class="l"><span>Sân</span><b>Sân ${S.san}</b></div><div class="l"><span>Ngày</span><b>${dayComma(S.day)}</b></div><div class="l"><span>Giờ chơi</span><b>${s.rng}</b></div>`
+  :`<div class="l"><span>Sân</span><b>Sân ${S.san}</b></div><div class="l"><span>Ngày</span><b>${dayComma(S.day)}</b></div><div class="l"><span>Giờ chơi</span><b>${s.rng}</b></div><div class="l"><span>Đơn giá</span><b>${s.hs.length?vnd(priceAt(s.c,s.hs[0]))+"/giờ":"–"}</b></div>`;
+ return `<aside class="summ"><h3>Tóm tắt đơn đặt</h3><div class="nm">${s.c.name}</div><div class="ad">${step===3?"Mã đơn SC-2611-0042":s.c.addr+", "+s.c.area}</div><div style="border-top:1px solid var(--bd);margin:12px 0 6px"></div>${rows}<div class="tot"><span>Tổng cộng</span><b>${s.hs.length?vnd(s.tot):"0đ"}</b></div>`;
+}
+
+/* ====== 1. TRANG CHỦ ====== */
+function pgHome(){
+ const top=["my-khe","hai-chau","ngu-hanh-son"].map(cById);
+ return page(`<div class="wrap hero"><div><div class="eyebrow">Đà Nẵng · 10 cụm sân · Đặt theo giờ</div><h1>Đặt sân Pickleball ở Đà Nẵng, chọn giờ là có sân</h1><p>Chọn sân, chọn giờ, thanh toán bằng VietQR. Giá hiển thị rõ ràng, lịch trống cập nhật theo từng giờ.</p><a class="btn lg" href="#/tim-san">Tìm sân ngay</a></div>
+ <div class="hero-art"${P("illustrated-choices")}>${courtSVG(COURTS[0],0)}</div></div>
+ <section class="sec-gray"><div class="wrap"><h2>Bạn muốn làm gì hôm nay?</h2><div class="entry"${P("clear-entry")}>
+  <div class="card"><small>Dành cho đơn đã đặt</small><h3>Xem đơn đặt của tôi</h3><p>Kiểm tra trạng thái thanh toán và lịch chơi sắp tới.</p><a href="#/lich-su">Mở lịch sử đặt sân →</a></div>
+  <div class="card"><small>Sân bạn đã lưu</small><h3>Sân yêu thích</h3><p>Xem lại những sân bạn đã thả tim và đặt nhanh hơn.</p><a href="#/yeu-thich">Mở sân yêu thích →</a></div></div></div></section>
+ <section class="sec"><div class="wrap"><div class="head"><h2>Sân được đặt nhiều tuần này</h2><a href="#/tim-san">Xem tất cả 10 cụm sân →</a></div><div class="grid3">
+ ${top.map(c=>`<div class="cc"><div class="img"${P("illustrated-choices local-zooming")}><a href="#/san/${c.id}">${courtSVG(c)}</a>${heartBtn(c)}</div><a href="#/san/${c.id}"><h3>${c.name}</h3></a><div class="sub">${c.area} · ${c.n} sân ${c.type.toLowerCase()}</div><div class="pr">Từ ${vnd(c.price)}/giờ</div></div>`).join("")}</div></div></section>`,{nav:"home"});
+}
+
+/* ====== 2–3. TÌM SÂN ====== */
+function filtered(){
+ const F=S.F;
+ let L=COURTS.filter(c=>{
+  if(F.areas.size&&!F.areas.has(c.area))return false;
+  if(F.price==="lt100"&&!(c.price<100000))return false;
+  if(F.price==="100-150"&&!(c.price>=100000&&c.price<=150000))return false;
+  if(F.price==="gt150"&&!(c.price>150000))return false;
+  if(F.type.size&&!F.type.has(c.type))return false;
+  if(F.time!=="all"){
+   const [a,b]=F.time.split("-").map(Number);let ok=false;
+   for(let h=a;h<b&&!ok;h++)for(let s=1;s<=Math.min(c.n,4);s++)if(slotState(c.id,22,s,h)==="T"){ok=true;break}
+   if(!ok)return false;
+  }
+  if(F.q&&!norm(c.name+" "+c.area+" "+c.addr).includes(norm(F.q)))return false;
+  return true;
+ });
+ const k={fit:()=>0,asc:(a,b)=>a.price-b.price,desc:(a,b)=>b.price-a.price,rate:(a,b)=>b.rate-a.rate,free:(a,b)=>b.free-a.free}[F.sort];
+ return [...L].sort(k);
+}
+function resultsHTML(){
+ const L=filtered();
+ if(!L.length)return `<div class="empty"><b>Không có sân phù hợp bộ lọc</b><p>Thử bỏ bớt bộ lọc hoặc <button class="clear" data-act="clear">xóa tất cả bộ lọc</button>.</p></div>`;
+ if(S.F.view==="map"){
+  return `<div class="demo" style="padding:16px"${P("local-zooming datatips",1)}><p class="how" style="margin-bottom:10px">Đang hiện <b>${L.length} cụm sân</b> khớp bộ lọc. Rê chuột để phóng to 3× bằng kính lúp; bấm vào chấm sân để mở chi tiết.</p><div class="mapbox" id="fmap">${mapSVG(L)}<div class="lens" id="flens"></div></div></div>`;
+ }
+ return L.map(c=>{const f=freeInfo(c);return `<div class="row" data-id="${c.id}"><div class="img"${P("illustrated-choices")}><a href="#/san/${c.id}">${courtSVG(c)}</a>${heartBtn(c)}</div>
+ <div><a href="#/san/${c.id}" style="color:inherit"><h3>${c.name}</h3></a><div class="ad">${c.addr}, ${c.area}</div><div>${c.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+ <div class="rt">☆ ${String(c.rate).replace(".",",")} · ${c.rv} đánh giá</div>
+ <span class="free ${f.n?"":"out"}" data-tip="${esc(f.tip)}"${P("datatips")}>${f.n?`Còn ${f.n} khung giờ trống ngày 22/11`:"Hết khung giờ trống ngày 22/11"}</span></div>
+ <div class="pr"><small>Từ</small><b>${vnd(c.price)}</b> <em>/giờ</em><br><a class="btn ${f.n?"":"ghost"} sm" href="#/san/${c.id}">${f.n?"Xem sân":"Xem lịch khác"}</a></div></div>`}).join("");
+}
+function pgFind(){
+ const F=S.F,cnt=a=>COURTS.filter(c=>c.area===a).length;
+ const prices=[["all","Mọi mức giá"],["lt100","Dưới 100.000đ"],["100-150","100–150.000đ"],["gt150","Trên 150.000đ"]];
+ const times=[["all","Tất cả"],["6-8","06–08"],["16-18","16–18"],["18-20","18–20"],["20-22","20–22"]];
+ return page(`<div class="wrap find"><aside class="filter"${P("dynamic-queries")}><h3>Bộ lọc</h3>
+ <div class="fg"><h4>Khu vực</h4>${AREAS.map(a=>`<label><input type="checkbox" data-act="area" value="${a}" ${F.areas.has(a)?"checked":""}> ${a}<em>${cnt(a)} cụm</em></label>`).join("")}</div>
+ <div class="fg"><h4>Giá thuê mỗi giờ</h4><div class="chips">${prices.map(p=>`<button class="chip ${F.price===p[0]?"on":""}" data-act="price" data-v="${p[0]}">${p[1]}</button>`).join("")}</div></div>
+ <div class="fg"><h4>Thời gian chơi</h4><div style="margin-bottom:10px"${P("good-defaults")}><input type="text" value="Chủ nhật, 22/11/2026" readonly></div><div class="chips">${times.map(p=>`<button class="chip ${F.time===p[0]?"on":""}" data-act="time" data-v="${p[0]}">${p[1]}</button>`).join("")}</div></div>
+ <div class="fg"><h4>Loại sân</h4><div class="chips">${["Ngoài trời","Trong nhà","Có mái che"].map(t=>`<button class="chip ${F.type.has(t)?"on":""}" data-act="type" data-v="${t}">${t}</button>`).join("")}</div></div>
+ <button class="clear" data-act="clear">Xóa tất cả bộ lọc</button></aside>
+ <section><div class="rhead"><div><h1>Tìm sân Pickleball tại Đà Nẵng</h1><p id="rcount"></p></div>
+ <div class="rtools">
+  <div class="vsw" title="Chuyển chế độ xem danh sách / bản đồ"${P("local-zooming",1)}><button class="${F.view==="list"?"on":""}" data-act="fview" data-v="list">Danh sách</button><button class="${F.view==="map"?"on":""}" data-act="fview" data-v="map">Bản đồ</button></div>
+  <label class="sort"${P("dropdown-chooser sortable-table")}>Sắp xếp: <select id="sortSel">${[["fit","Phù hợp nhất"],["asc","Giá thấp → cao"],["desc","Giá cao → thấp"],["rate","Đánh giá cao nhất"],["free","Nhiều giờ trống nhất"]].map(o=>`<option value="${o[0]}" ${F.sort===o[0]?"selected":""}>${o[1]}</option>`).join("")}</select></label>
+ </div></div>
+ <div class="search"${P("autocompletion input-prompt",1)}><input id="q" autocomplete="off" placeholder="Tìm tên sân, khu vực, đường… (ví dụ: Mỹ Khê, Cẩm Lệ)" value="${esc(F.q)}"><div class="sug" id="sug"></div></div>
+ <div id="results">${resultsHTML()}</div></section></div>`,{nav:"find",crumbs:[["Trang chủ","#/"],["Tìm sân"]]});
+}
+function updResults(){
+ $("#results").innerHTML=resultsHTML();
+ $("#rcount").textContent=`${filtered().length} cụm sân · Danh sách tự cập nhật khi bạn chọn bộ lọc · Chủ nhật, 22/11/2026`;
+ if(S.F.view==="map")bindLens("#fmap","#flens");
+ decorate();
+}
+
+/* ====== 4. CHI TIẾT SÂN ====== */
+function gridHTML(c){
+ const n=Math.min(c.n,4);
+ let h=`<div></div>${HOURS.map(x=>`<div class="hh" data-col="${x}">${hh(x)}</div>`).join("")}`;
+ for(let s=1;s<=n;s++){h+=`<div class="rl" data-row="${s}">Sân ${s}</div>`;
+  for(const x of HOURS){const st=slotState(c.id,S.day,s,x);const sel=S.court===c.id&&S.san===s&&S.hours.includes(x);
+   const cl=sel?"sel":st==="T"?"free":st==="B"?"booked":"maint";
+   const lb=sel?"Đã chọn":st==="T"?"Trống":st==="B"?"Đã đặt":"Bảo trì";
+   const tip=st==="T"||sel?`Sân ${s} · ${hh(x)}–${hh(x+1)} · ${vnd(priceAt(c,x))}/giờ${sel?" (đang chọn)":" · bấm để chọn"}`:st==="B"?`Sân ${s} · ${hh(x)} đã có người đặt`:`Sân ${s} đang bảo trì khung ${hh(x)}`;
+   h+=`<button class="slot ${cl}" data-act="slot" data-san="${s}" data-hr="${x}" data-row="${s}" data-col="${x}" data-tip="${esc(tip)}"${cl==="booked"||cl==="maint"?" tabindex='-1'":""}>${lb}</button>`}}
+ return h;
+}
+function pgDetail(id){
+ const c=cById(id);if(!c)return pgHome();
+ if(S.court!==id){S.court=id;Object.assign(S,defaultSel(id,S.day))}
+ const i=COURTS.indexOf(c),pv=COURTS[i-1],nx=COURTS[i+1];
+ const pal=[c.pal,(c.pal+2)%4,(c.pal+3)%4];
+ return page(`<div class="wrap"><div class="dh"><h1>${c.name}</h1><div class="meta"><span>☆ <b>${String(c.rate).replace(".",",")}</b> · ${c.rv} đánh giá</span><span>${c.addr}, ${c.area}, Đà Nẵng</span><span>Mở cửa 05:30 – 22:00</span></div></div>
+ <div class="dgrid"><div>
+ <div class="gal" id="gal" data-pal="${pal.join(",")}" data-id="${c.id}"${P("overview-detail illustrated-choices")}>${galHTML(c,pal)}</div>
+ <div class="info"><h3>Thông tin sân</h3><dl>
+ <div class="ir"><dt>Giờ mở cửa</dt><dd>05:30 – 22:00 hằng ngày</dd></div>
+ <div class="ir"><dt>Loại sân</dt><dd>${c.n} sân ${c.type.toLowerCase()}, mặt acrylic, có đèn chiếu sáng</dd></div>
+ <div class="ir"><dt>Tiện ích</dt><dd>Bãi giữ xe, nước uống, thuê vợt 30.000đ/giờ</dd></div>
+ <div class="ir"><dt>Chính sách hủy</dt><dd>Miễn phí hủy trước giờ chơi 4 tiếng</dd></div></dl></div>
+ <div class="cal"><h3>Lịch trống ngày ${dayLabel(S.day)}</h3>
+ <div class="days"${P("good-defaults")}>${DAYS.map(d=>`<button class="day ${S.day===d[1]?"on":""}" data-act="day" data-d="${d[1]}">${d[0]}<b>${d[1]}</b></button>`).join("")}</div>
+ <div class="legend"><span><i class="lg-f"></i>Còn trống</span><span><i class="lg-s"></i>Đang chọn</span><span><i class="lg-b"></i>Đã đặt</span><span><i class="lg-m"></i>Không khả dụng</span></div>
+ <div class="sg spot" id="sg"${P("data-spotlight datatips")}>${gridHTML(c)}</div>
+ <div class="seq"${P("sequence")}><span>${pv?`<a href="#/san/${pv.id}">← <small>Sân trước</small><b>${pv.name}</b></a>`:`← <small>Sân trước</small>Đầu danh sách`}</span><a class="btn ghost sm" href="#/tim-san">Về danh sách tìm sân</a><span style="text-align:right">${nx?`<a href="#/san/${nx.id}"><small>Sân tiếp theo</small><b>${nx.name} →</b></a>`:`<small>Sân tiếp theo</small>Cuối danh sách`}</span></div></div>
+ </div>
+ <aside class="panel" id="dpanel">${panelHTML(c)}</aside></div></div>`,{nav:"find",crumbs:[["Trang chủ","#/"],["Tìm sân","#/tim-san"],[c.name]]});
+}
+function galHTML(c,pal){return `<div data-act="gal" data-i="0" class="cur" data-tip="Góc nhìn chính (đang phóng to)">${courtSVG(c,pal[0])}</div><div data-act="gal" data-i="1" data-tip="Bấm để xem lớn góc nhìn này">${courtSVG(c,pal[1])}</div><div data-act="gal" data-i="2" data-tip="Bấm để xem lớn góc nhìn này">${courtSVG(c,pal[2])}</div>`}
+function panelHTML(c){
+ const s=sum(),lo=c.price,hi=c.price+40000;
+ return `<div class="from">Từ</div><div class="big">${vnd(c.price)} <em>/giờ</em></div><hr><div class="pl"><span>Trước 17:00</span><b>${vnd(lo)}</b></div><div class="pl"><span>Từ 17:00</span><b>${vnd(hi)}</b></div><hr>
+ <div style="font-size:12px;font-weight:700;margin-bottom:6px">Lựa chọn của bạn</div>
+ <div class="mychoice">${s.hs.length?`<b>Sân ${S.san} · ${dayLabel(S.day)}</b>${s.rng}`:"Chọn khung giờ trong lịch bên trái"}</div>
+ <div class="pl"><span>Tạm tính (${s.calc})</span><b>${s.hs.length?vnd(s.tot):"0đ"}</b></div>
+ <div style="height:14px"></div>${s.hs.length?`<a class="btn block" href="#/dat-san/1">Tiếp tục đặt sân</a>`:`<button class="btn block" disabled>Tiếp tục đặt sân</button>`}<div class="note">Chưa thu tiền cho đến khi bạn thanh toán ở bước 3.</div>`;
+}
+function refreshDetail(){const c=cById(S.court);$("#sg").innerHTML=gridHTML(c);$("#dpanel").innerHTML=panelHTML(c);decorate()}
+
+/* ====== 5–6. ĐẶT SÂN BƯỚC 1 & 2 ====== */
+function dayChips(act){return DAYS.map(d=>`<button class="day lg ${S.day===d[1]?"on":""}" data-act="${act}" data-d="${d[1]}">${d[0]}<b style="font-size:17px">${d[1]}</b></button>`).join("")}
+function pgBook1(){
+ const c=cById(S.court),n=Math.min(c.n,4);
+ const slots=HOURS.map(x=>{const st=slotState(c.id,S.day,S.san,x),sel=S.hours.includes(x);
+  const tip=st==="T"||sel?`Sân ${S.san} · ${hh(x)}–${hh(x+1)} · ${vnd(priceAt(c,x))}/giờ`:st==="B"?"Khung giờ đã có người đặt":"Sân đang bảo trì";
+  return `<button class="bs ${sel?"sel":st==="T"?"":st==="B"?"booked":"maint"}" data-act="slot" data-san="${S.san}" data-hr="${x}" data-tip="${esc(tip)}">${hh(x)}<small>${sel?"Đã chọn":st==="T"?"Trống":st==="B"?"Đã đặt":"Bảo trì"}</small></button>`}).join("");
+ const s=sum();
+ return page(`<div class="wrap"><div class="bhead"><div><h1>Đặt sân</h1><p>Bước 1 · Chọn ngày, sân và khung giờ</p></div>${stepper(1)}</div>
+ <div class="bgrid"><div>
+ <div class="blk"${P("good-defaults")}><h3>Chọn ngày</h3><div class="days" style="margin:0">${dayChips("day1")}</div></div>
+ <div class="blk"><h3>Chọn sân</h3><div class="chips">${Array.from({length:n},(_,i)=>`<button class="sbtn ${S.san===i+1?"on":""}" data-act="san1" data-s="${i+1}">Sân ${i+1}</button>`).join("")}</div></div>
+ <div class="blk" style="border:0"><h3>Chọn khung giờ · Sân ${S.san}</h3><div class="big-slots"${P("datatips")}>${slots}</div>
+ <div class="legend"><span><i class="lg-f"></i>Còn trống</span><span><i class="lg-s"></i>Đang chọn</span><span><i class="lg-b"></i>Đã đặt</span><span><i class="lg-m"></i>Không khả dụng</span></div>
+ <div class="hint"${P("input-hints")}>Chọn các khung giờ liền nhau. Giá từ 17:00 là ${vnd(priceAt(c,17))}/giờ.</div></div></div>
+ <div>${summaryBox(1)}${s.hs.length?`<a class="btn block" href="#/dat-san/2">Tiếp tục</a>`:`<button class="btn block" disabled>Tiếp tục</button>`}<a class="btn ghost block" href="#/san/${c.id}">Quay lại chi tiết sân</a></aside></div></div></div>`,
+ {nav:"find",crumbs:[["Trang chủ","#/"],["Tìm sân","#/tim-san"],[c.name,"#/san/"+c.id],["Đặt sân"]]});
+}
+function pgBook2(){
+ const c=cById(S.court),b=S.b,e=S.errs||{},n=Math.min(c.n,4);
+ const errList=Object.keys(e);
+ const F=(k,label,inner,hint,pat)=>`<div class="fl ${e[k]?"bad":""} ${k==="note"||k==="email"?"full":""}" id="f_${k}"${pat||""}><label>${label}</label>${inner}${hint?`<div class="hint">${hint}</div>`:""}<div class="em">${e[k]||""}</div></div>`;
+ return page(`<div class="wrap"><div class="bhead"><div><h1>Xác nhận</h1><p>Bước 2 · Kiểm tra thông tin trước khi thanh toán</p></div>${stepper(2)}</div>
+ <div class="bgrid"><div>
+ ${errList.length?`<div class="errbox"${P("same-page-errors")} style="margin-top:18px"><b>Vui lòng kiểm tra ${errList.length} mục dưới đây:</b><ul>${errList.map(k=>`<li><a data-act="focusf" data-k="${k}">${e[k]}</a></li>`).join("")}</ul></div>`:""}
+ <div class="blk"><div class="fib"${P("fill-in-the-blanks dropdown-chooser",1)}>Tôi muốn đặt <select data-act="fibSan">${Array.from({length:n},(_,i)=>`<option value="${i+1}" ${S.san===i+1?"selected":""}>Sân ${i+1}</option>`).join("")}</select> ngày <select data-act="fibDay">${DAYS.map(d=>`<option value="${d[1]}" ${S.day===d[1]?"selected":""}>${dayShort(d[1])} ${d[1]}/11</option>`).join("")}</select> từ <select data-act="fibHr">${[16,17,18,19,20].map(x=>`<option value="${x}" ${S.hours[0]===x?"selected":""}>${hh(x)}</option>`).join("")}</select> trong <select data-act="fibLen">${[1,2,3].map(x=>`<option ${S.hours.length===x?"selected":""}>${x}</option>`).join("")}</select> giờ.${S.fibWarn?`<div style="font-size:12px;color:var(--red);line-height:1.4;margin-top:4px">${S.fibWarn}</div>`:""}</div></div>
+ <div class="blk"><h3>Thông tin người đặt</h3>
+ <div class="demobar"><span style="color:var(--mut)">Demo nhanh khi thuyết trình:</span><button type="button" data-act="demoPhone">Thử Forgiving SĐT (+84.905-000-123)</button><button type="button" data-act="demoErr">Thử báo lỗi (Same-page Error)</button><button type="button" data-act="demoReset">Điền lại mặc định</button></div>
+ <div class="f2">
+ ${F("name","Họ và tên",`<input class="inp" data-f="name" value="${esc(b.name)}" placeholder="Ví dụ: Nguyễn Văn A">`,"",P("good-defaults"))}
+ ${F("phone","Số điện thoại",`<input class="inp" data-f="phone" value="${esc(b.phone)}" placeholder="0905 000 123">`,"Nhập kiểu nào cũng được: 0905000123, 0905.000.123 hoặc +84 905 000 123 (tự chuẩn hóa khi rời ô).",P("forgiving-format input-hints"))}
+ ${F("email","Email",`<input class="inp" data-f="email" value="${esc(b.email)}" placeholder="ten@example.com">`,"Chúng tôi gửi xác nhận đặt sân về địa chỉ này.",P("input-hints"))}
+ ${F("note","Ghi chú cho sân (không bắt buộc)",`<textarea data-f="note" placeholder="Ví dụ: Thuê thêm 2 vợt, cần hóa đơn…">${esc(b.note)}</textarea>`,"",P("input-prompt"))}
+ </div></div>
+ <div class="blk"><h3>Phương thức thanh toán</h3><div class="pay on"${P("good-defaults")}><span class="rd"></span><div><b>VietQR</b><small>Quét mã bằng ứng dụng ngân hàng, xác nhận trong vài giây</small></div></div><div class="pay off"><span class="rd"></span><div><b>Thẻ ATM nội địa</b><small>Chưa hỗ trợ trong phiên bản này</small></div></div></div>
+ <div class="fl ${e.agree?"bad":""}" id="f_agree"><label class="chk" style="font-weight:500;font-size:13px"><input type="checkbox" data-f="agree" ${b.agree?"checked":""}> Tôi đã đọc chính sách hủy sân: miễn phí hủy trước giờ chơi 4 tiếng.</label><div class="em">${e.agree||""}</div></div></div>
+ <div>${summaryBox(2)}<button class="btn block" data-act="confirm"${P("modal")}>Xác nhận đặt sân</button><a class="btn ghost block" href="#/dat-san/1">Quay lại bước 1</a></aside></div></div></div>`,
+ {nav:"find",crumbs:[["Trang chủ","#/"],["Tìm sân","#/tim-san"],[c.name,"#/san/"+c.id],["Đặt sân"]]});
+}
+
+/* ====== 8–10. THANH TOÁN ====== */
+function qrSVG(){
+ let r="",seed=42;const rnd=()=>(seed=(seed*1664525+1013904223)>>>0)/4294967296;const N=25;
+ const box=(x,y,bx,by)=>{const X=x-bx,Y=y-by;return X>=0&&X<7&&Y>=0&&Y<7&&(X===0||X===6||Y===0||Y===6||(X>=2&&X<=4&&Y>=2&&Y<=4))};
+ const inQuiet=(x,y)=>(x<8&&y<8)||(x>=N-8&&y<8)||(x<8&&y>=N-8);
+ for(let y=0;y<N;y++)for(let x=0;x<N;x++){
+  const on=inQuiet(x,y)?(box(x,y,0,0)||box(x,y,N-7,0)||box(x,y,0,N-7)):rnd()>.5;
+  if(on)r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="#1b1b1b"/>`;
+ }
+ return `<svg viewBox="0 0 25 25" width="100%" shape-rendering="crispEdges">${r}</svg>`;
+}
+function fmtTime(t){return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")}
+function pgPay(){
+ const c=cById(S.court),st=S.pay.state,s=sum();
+ const alert=st==="wait"?`<div class="alert warn"><span>🕒</span><div><b>Đang chờ thanh toán</b>Vui lòng chuyển khoản trong <span id="cd">${fmtTime(S.pay.left)}</span>. Sau thời gian này khung giờ sẽ được mở lại.</div></div>`
+ :st==="expired"?`<div class="alert bad"${P("same-page-errors")}><span>⚠</span><div><b>Giao dịch đã hết hạn</b>Chưa nhận được tiền trong 10 phút nên khung giờ đã được mở lại. Bạn có thể tạo mã mới.</div></div>`
+ :`<div class="alert ok"><span>✓</span><div><b>Đã nhận thanh toán</b>Chúng tôi đã nhận ${vnd(s.tot)} lúc 11:14. Đơn SC-2611-0042 đã được xác nhận.</div></div>`;
+ const tl=st==="wait"?[["d","Đã tạo đơn đặt sân","11:04"],["w","Chờ nhận tiền","Đang chờ…"],["n","Đặt sân được xác nhận","Chưa thực hiện"]]
+ :st==="expired"?[["d","Đã tạo đơn đặt sân","11:04"],["x","Chờ nhận tiền","Hết hạn 11:14"],["n","Đặt sân được xác nhận","Chưa thực hiện"]]
+ :[["d","Đã tạo đơn đặt sân","11:04"],["d","Đã nhận thanh toán","11:14"],["d","Đặt sân được xác nhận","11:14"]];
+ const acts=st==="wait"?`<button class="btn block" data-act="paid"${P("modal")}>Tôi đã chuyển khoản</button><a class="btn ghost block" href="#/dat-san/2">Quay lại bước 2</a><button class="sim" data-act="expire">Mô phỏng: giao dịch hết hạn</button>`
+ :st==="expired"?`<button class="btn block" data-act="renew">Tạo lại mã thanh toán</button><a class="btn ghost block" href="#/san/${c.id}">Chọn giờ khác</a>`
+ :`<a class="btn block" href="#/lich-su">Xem lịch sử đặt sân</a><a class="btn ghost block" href="#/">Về trang chủ</a>`;
+ return page(`<div class="wrap"><div class="bhead"><div><h1>Thanh toán</h1><p>Bước 3 · Quét mã VietQR bằng ứng dụng ngân hàng</p></div>${stepper(st==="paid"?4:3)}</div>
+ <div class="bgrid"><div>${alert}
+ <div class="qrbox"><div class="qr ${st==="expired"?"exp":""}">${st==="expired"?"Mã QR<br>đã hết hạn":qrSVG()}</div><dl><h3>Thông tin chuyển khoản</h3>
+ <div class="kv"><span>Ngân hàng</span><b>Vietcombank (minh họa)</b></div><div class="kv"><span>Số tài khoản</span><b>0011 0000 1234</b></div><div class="kv"><span>Chủ tài khoản</span><b>CTY TNHH SMASH COUNT</b></div><div class="kv"><span>Số tiền</span><b class="am">${vnd(s.tot)}</b></div><div class="kv"><span>Nội dung</span><b>SC2611 0042 MINHANH</b></div></dl></div>
+ <div class="tl"><h3>Trạng thái giao dịch</h3>${tl.map(t=>`<div class="it ${t[0]}"><i>${t[0]==="d"?"✓":t[0]==="x"?"×":""}</i>${t[1]}<span>${t[2]}</span></div>`).join("")}</div></div>
+ <div>${summaryBox(3)}${acts}</aside></div></div></div>`,
+ {nav:"find",crumbs:[["Trang chủ","#/"],["Tìm sân","#/tim-san"],[c.name,"#/san/"+c.id],["Đặt sân","#/dat-san/2"],["Thanh toán"]]});
+}
+
+/* ====== 11. LỊCH SỬ ĐẶT SÂN ====== */
+function histRows(){
+ const H=S.H,f={all:()=>true,pay:o=>o.st==="Chờ thanh toán",done:o=>o.st==="Đã thanh toán",cancel:o=>o.st==="Đã hủy"}[H.f];
+ const k={ts:"ts",p:"p",id:"id",st:"st",c:"c"}[H.col];
+ return ORDERS.filter(f).sort((a,b)=>(a[k]>b[k]?1:a[k]<b[k]?-1:0)*H.dir);
+}
+function histBody(){
+ const cl={"Chờ thanh toán":"w","Đã thanh toán":"o","Đã hủy":"c"};
+ return histRows().map(o=>`<tr data-oid="${o.id}"><td>${o.id}</td><td><b>${o.c}</b><small>${o.s}</small></td><td>${o.t}</td><td>${vnd(o.p)}</td><td><span class="pill ${cl[o.st]}">${o.st}</span></td><td>${o.a==="Thanh toán ngay"?`<a class="btn sm" href="#/thanh-toan">${o.a}</a>`:o.a==="Đặt lại"?`<a href="#/san/${o.cid}"><b>${o.a}</b></a>`:`<a data-act="odetail" data-id="${o.id}" style="cursor:pointer"><b>${o.a}</b></a>`}</td></tr>`).join("");
+}
+function pgHist(){
+ const n=f=>ORDERS.filter(o=>({all:1,pay:o.st==="Chờ thanh toán",done:o.st==="Đã thanh toán",cancel:o.st==="Đã hủy"})[f]).length;
+ const th=(k,l)=>`<th class="s" data-act="sort" data-k="${k}">${l} ${S.H.col===k?(S.H.dir>0?"▲":"▼"):""}</th>`;
+ return page(`<div class="wrap"><div class="ptitle" style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><div><h1>Lịch sử đặt sân</h1><p style="margin:4px 0 0">Minh Anh · ${ORDERS.length} đơn đặt trong 3 tháng gần đây</p></div><a class="btn" href="#/tim-san">Đặt sân mới</a></div>
+ <div class="tabs" style="justify-content:space-between;align-items:center"><div class="tabs" style="margin:0"${P("dynamic-queries")}>${[["all","Tất cả"],["pay","Chờ thanh toán"],["done","Đã thanh toán"],["cancel","Đã hủy"]].map(t=>`<button class="chip ${S.H.f===t[0]?"on":""}" data-act="hf" data-f="${t[0]}">${t[1]} (${n(t[0])})</button>`).join("")}</div>
+ <div class="search" style="margin:0;width:270px"${P("jump-to-item input-prompt",1)}><input id="jump" placeholder="Nhảy tới đơn… (mã hoặc tên sân)" style="height:36px"></div></div>
+ <table class="tbl stripe" id="htbl"${P("sortable-table row-striping")}><thead><tr>${th("id","Mã đơn")}${th("c","Sân")}${th("ts","Thời gian chơi")}${th("p","Tổng tiền")}${th("st","Trạng thái")}<th>Hành động</th></tr></thead><tbody>${histBody()}</tbody></table></div>`,
+ {nav:"",crumbs:[["Trang chủ","#/"],["Tài khoản","#/tai-khoan"],["Lịch sử đặt sân"]]});
+}
+
+/* ====== 12, 14, 15, 16, 17–20. TÀI KHOẢN · YÊU THÍCH · KHÁM PHÁ · CHÍNH SÁCH ====== */
+function pgAccount(){
+ const g=(t,items)=>`<div><h5>${t}</h5>${items.map(i=>`<a class="m" href="${i[2]}"${i[3]?` data-act="${i[3]}"`:""}><span><b>${i[0]}</b><small>${i[1]}</small></span><span style="color:var(--mut)">›</span></a>`).join("")}</div>`;
+ return page(`<div class="wrap"><div class="ptitle"><h1>Tài khoản của tôi</h1><p>Nguyễn Minh Anh · 0905 000 123 · Thành viên từ 09/2026</p></div><div class="menu2"${P("menu-page")}>
+ ${g("ĐẶT SÂN",[["Lịch sử đặt sân","Xem và thanh toán các đơn đã đặt","#/lich-su"],["Sân yêu thích","Các sân bạn đã thả tim","#/yeu-thich"]])}
+ ${g("CÁ NHÂN",[["Thông tin cá nhân","Họ tên, số điện thoại, email","#/tai-khoan","accInfo"],["Thông báo","Nhắc lịch chơi, trạng thái thanh toán","#/tai-khoan","accNoti"]])}
+ ${g("THANH TOÁN",[["Phương thức thanh toán","VietQR và tài khoản đã lưu","#/tai-khoan","accPay"]])}
+ ${g("PHIÊN ĐĂNG NHẬP",[["Đăng xuất","Thoát khỏi tài khoản trên thiết bị này","#/"]])}</div></div>`,{crumbs:[["Trang chủ","#/"],["Tài khoản"]]});
+}
+function pgExplore(){
+ return page(`<div class="wrap"><div class="ptitle"><h1>Khám phá</h1><p>Ưu đãi, câu lạc bộ và giải đấu quanh các cụm sân Pickleball ở Đà Nẵng.</p></div>
+ <div class="menu1"${P("menu-page")}><h5>KHÁM PHÁ</h5>
+ <a class="m" href="#/uu-dai"><span><b>Ưu đãi</b><small>Giảm giá theo giờ, theo gói và cho người chơi mới</small></span><span style="color:var(--mut)">›</span></a>
+ <a class="m" href="#/clb"><span><b>Câu lạc bộ</b><small>Nhóm chơi cố định theo khu vực và trình độ</small></span><span style="color:var(--mut)">›</span></a>
+ <a class="m" href="#/giai-dau"><span><b>Giải đấu</b><small>Giải phong trào, lệ phí và lịch thi đấu</small></span><span style="color:var(--g)">›</span></a>
+ </div></div>`,{nav:"explore",crumbs:[["Trang chủ","#/"],["Khám phá"]]});
+}
+function pgFav(){
+ const L=COURTS.filter(c=>S.fav.has(c.id));
+ return page(`<div class="wrap"><div class="ptitle"><h1>Sân yêu thích</h1><p style="margin-top:4px">Những sân bạn đã thả tim. Bấm tim lần nữa để bỏ khỏi danh sách.</p></div>
+ ${L.length?`<div id="results" style="margin-top:20px">${L.map(c=>{const f=freeInfo(c);return `<div class="row"><div class="img"${P("illustrated-choices")}><a href="#/san/${c.id}">${courtSVG(c)}</a>${heartBtn(c)}</div><div><a href="#/san/${c.id}" style="color:inherit"><h3>${c.name}</h3></a><div class="ad">${c.addr}, ${c.area}</div><span class="free ${f.n?"":"out"}" data-tip="${esc(f.tip)}"${P("datatips")}>${f.n?`Còn ${f.n} khung giờ trống ngày 22/11`:"Hết khung giờ trống ngày 22/11"}</span></div><div class="pr"><b>${vnd(c.price)}</b> <em>/giờ</em><br><a class="btn sm" href="#/san/${c.id}">${f.n?"Đặt sân":"Xem lịch khác"}</a></div></div>`}).join("")}</div>`
+ :`<div class="card" style="text-align:center;padding:44px;margin-top:16px"><h3 style="font-size:17px">Bạn chưa có sân yêu thích nào</h3><p style="color:var(--mut);font-size:13px;margin:8px 0 16px">Bấm biểu tượng tim ở trang Tìm sân để lưu những sân bạn thích.</p><a class="btn out sm" href="#/tim-san">Đi tới Tìm sân</a></div>`}</div>`,{crumbs:[["Trang chủ","#/"],["Tài khoản","#/tai-khoan"],["Sân yêu thích"]]});
+}
+function listPage(title,sub,items,btn,link){
+ return page(`<div class="wrap"><div class="ptitle"><h1>${title}</h1><p>${sub}</p></div>${items.map(x=>`<div class="big-card"><div><small class="${x.am?"am":""}">${x.k}</small><h3>${x.t}</h3><div class="l2">${x.m}</div><div class="l3">${x.d}</div></div><a class="btn" href="${x.l||link}">${x.b||btn}</a></div>`).join("")}</div>`,{nav:"explore",crumbs:[["Trang chủ","#/"],["Khám phá","#/kham-pha"],[title]]});
+}
+function pgText(t,items){
+ return page(`<div class="wrap"><div class="ptitle"><h1>${t}</h1></div><div class="card policy" style="padding:26px"><h3 style="font-size:18px;margin-bottom:12px">${t}</h3>${items.map(i=>`<div class="it"><b>${i[0]}</b><span>${i[1]}</span></div>`).join("")}<a class="btn ghost sm" style="margin-top:18px" href="#/">Về trang chủ</a></div></div>`,{crumbs:[["Trang chủ","#/"],[t]]});
+}
+
+/* ====== TRANG LÝ THUYẾT (SLIDE THEO 2 FILE PDF) ====== */
+let SL=0;
+function slides(){
+ const L=[];
+ L.push({t:"Mở đầu · SMASH COUNT",h:`<div class="grp">Môn Giao tiếp Người – Máy (HCI)</div><h1>Các mẫu thiết kế giao diện<br>áp dụng vào SMASH COUNT</h1><ul><li><b>PDF 1 – Form & Controls:</b> 4 nguyên tắc cơ bản, lựa chọn control & 10 mẫu thiết kế nhập liệu</li><li><b>PDF 2 – Đồ họa thông tin:</b> 5 vấn đề cốt lõi, 8 biến thị giác & 13 mẫu hiển thị dữ liệu</li><li><b>Website Demo:</b> Ứng dụng đặt sân Pickleball Đà Nẵng (dựng từ Figma + phần phát triển thêm)</li></ul><div class="foot"><span>Bấm ← → để chuyển slide · Phím P bật Chế độ Mẫu thiết kế</span><span>SMASH COUNT · Đà Nẵng</span></div>`});
+ L.push({t:"PDF 1 · Nguyên tắc cơ bản",h:`<div class="grp">PDF 1 · Trang 2</div><h1>Các nguyên tắc cơ bản khi thiết kế nhập liệu</h1><ul>${LESSON.principles.map(x=>`<li>${x}</li>`).join("")}</ul>`});
+ L.push({t:"PDF 1 · Lựa chọn Control",h:`<div class="grp">PDF 1 · Trang 2</div><h1>Lựa chọn Control</h1><ul><li>Những yếu tố cần xem xét khi lựa chọn control:<ul><li><b>Sự tương tự với các ứng dụng khác</b> (người dùng áp dụng thói quen sẵn có)</li><li><b>Người dùng:</b><ul><li>Kinh nghiệm phổ thông (người mới đặt sân lần đầu)</li><li>Kinh nghiệm chuyên môn (chủ sân / người đặt quen)</li></ul></li></ul></li></ul>`});
+
+ const pdf1Keys=["good-defaults","forgiving-format","structured-format","fill-in-the-blanks","input-hints","input-prompt","autocompletion","dropdown-chooser","illustrated-choices","same-page-errors"];
+ const pdf2Keys=["overview-detail","datatips","data-spotlight","dynamic-queries","data-brushing","local-zooming","row-striping","sortable-table","jump-to-item","cascading-lists","tree-table","multi-y","treemap"];
+
+ const patSlide=id=>{
+  const p=PAT[id];
+  const extra=id==="row-striping"?`<p style="margin-top:8px;font-size:14px;color:#555"><b>Trả lời câu hỏi PDF 2 tr.28 ("Tại sao không dùng?"):</b> Với danh sách ít cột / hàng ngắn (như Windows Explorer), khoảng cách giữa các cột hẹp nên mắt dễ bám dòng sẵn; thêm vạch kẻ sẽ gây rối mắt.</p>`:"";
+  return {t:`${p.n} (${p.src})`,h:`<div class="grp">${p.g} · ${p.src}</div><h1>${p.n}</h1><div class="cols"><div><div class="box"><h4>Mô tả</h4><p>${p.d}</p></div><div class="box" style="margin-top:14px"><h4>Sử dụng khi</h4><p>${p.u}</p>${extra}</div></div><div><div class="box"><h4>Tại sao?</h4><p>${p.y}</p></div><div class="box" style="margin-top:14px;background:#fdebe3"><h4 style="color:#d95324">Áp dụng trong SMASH COUNT</h4><p>${p.place}</p><p style="margin-top:10px"><a href="${p.w}" data-pm="1" style="font-weight:800">Mở trang minh họa (bật sẵn Mẫu thiết kế) →</a></p></div></div></div>`};
+ };
+
+ pdf1Keys.forEach(k=>L.push(patSlide(k)));
+ L.push({t:"PDF 1 · Bài tập kiểm thử",h:`<div class="grp">Bài tập (PDF 1 · Trang 19)</div><h1>Kiểm thử khả năng sử dụng (Usability Testing)</h1><ul><li>Mỗi nhóm 3 sinh viên, chọn 1 ứng dụng thực tế</li><li>Thực hiện kiểm thử khả năng sử dụng với <b>2 người dùng mới</b></li><li>Quay video lúc người dùng thao tác (ghi thời gian, điểm vướng, lỗi)</li><li>Đề xuất chỉnh sửa giao diện để dễ sử dụng hơn</li></ul><p style="margin-top:20px"><a href="#/phat-trien" style="font-weight:800">Xem kế hoạch kiểm thử & đề xuất cải tiến cho SMASH COUNT →</a></p>`});
+
+ L.push({t:"PDF 2 · 5 vấn đề Đồ họa thông tin",h:`<div class="grp">Đồ họa thông tin · PDF 2 (A Picture Is Worth A Thousand Words)</div><h1>Năm vấn đề cần xem xét</h1><ul>${LESSON.five.map(f=>`<li><b>${f[0]}</b><br><small>${f[1]}</small></li>`).join("")}</ul>`});
+ L.push({t:"PDF 2 · Chọn mô hình dữ liệu",h:`<div class="grp">Đồ họa thông tin · PDF 2 – Trang 4</div><h1>Chọn mô hình nào để thể hiện dữ liệu?</h1><table><tr><th>Mô hình (Model)</th><th>Đồ họa thường dùng</th><th>Áp dụng trong SMASH COUNT</th></tr><tr><td><b>Linear</b></td><td>List, single-variable plot</td><td>Danh sách 10 cụm sân Tìm sân</td></tr><tr><td><b>Tabular</b></td><td>Spreadsheet, Sortable Table, Multi-Y plot</td><td>Lịch trống, Lịch sử đặt sân, Multi-Y</td></tr><tr><td><b>Hierarchical</b></td><td>Tree, Cascading Lists, Tree Table, Treemap</td><td>Khu vực → Cụm sân → Sân → Giờ</td></tr><tr><td><b>Network (organic)</b></td><td>Directed graph, flowchart</td><td>Luồng đặt sân Bước 1 → Bước 2 → Thanh toán</td></tr><tr><td><b>Geographic (spatial)</b></td><td>Map, schematic</td><td>Bản đồ 10 cụm sân Đà Nẵng (Local Zooming)</td></tr></table>`});
+ L.push({t:"PDF 2 · 8 biến thị giác",h:`<div class="grp">Đồ họa thông tin · PDF 2 – Trang 8–9</div><h1>Các dữ liệu liên quan với nhau như thế nào?</h1><p style="font-size:16px;color:#555;margin-top:0">8 thuộc tính thị giác tiền chú ý (preattentive attributes) làm nổi bật dữ liệu:</p><div class="vis">${[
+  ["Color hue","background:#f4a282"],
+  ["Position & alignment","transform:translateY(-6px)"],
+  ["Color brightness","background:#2b4f75"],
+  ["Orientation","transform:rotate(28deg)"],
+  ["Color saturation","background:#0b5ed7"],
+  ["Size","transform:scale(.58)"],
+  ["Texture","background:repeating-linear-gradient(45deg,#1f7a4d 0 3px,#fff 3px 6px)"],
+  ["Shape","border-radius:50%"]
+ ].map(v=>`<div><div class="g4"><i></i><i></i><i style="${v[1]}"></i><i></i></div>${v[0]}</div>`).join("")}</div><p style="font-size:15px">Trong SMASH COUNT: ô <b>Đã chọn</b> nổi bật nhờ Color hue & brightness; trạng thái <b>Bảo trì</b> dùng viền đứt (Texture); Treemap dùng <b>Size</b> + <b>Color hue</b>.</p>`});
+ L.push({t:"PDF 2 · Tìm kiếm & Sắp xếp dữ liệu",h:`<div class="grp">Đồ họa thông tin · PDF 2 – Trang 10–14</div><h1>Tìm kiếm, Sắp xếp lại & Lọc dữ liệu</h1><div class="cols"><div class="box"><h4>Người dùng tìm kiếm như thế nào?</h4><p>• Xem tổng quan & xem chi tiết tại một điểm<br>• Kỹ thuật: <b>Scroll & pan</b>, <b>Zoom in/out</b>, <b>Mở và đóng</b> thành phần dữ liệu<br>• <b>Liên kết tìm kiếm bằng văn bản</b> với các khung nhìn dữ liệu</p></div><div class="box"><h4>8 cách sắp xếp lại dữ liệu</h4><p>Alphabetically · Numerically · By date or time · By physical location · By category or tag · Popularity (heavily vs lightly used) · User-designed arrangement · Completely random</p></div></div>`});
+
+ pdf2Keys.forEach(k=>L.push(patSlide(k)));
+ L.push({t:"PDF 2 · Bài tập đồ họa thông tin",h:`<div class="grp">Bài tập (PDF 2 · Trang 35)</div><h1>Bài tập đồ họa thông tin</h1><ul><li>1. Với mỗi vấn đề cần xem xét khi tạo sản phẩm đồ họa thông tin (5 vấn đề), cho <b>3 ví dụ</b></li><li>2. Cho <b>2 ví dụ</b> cho mỗi mẫu thiết kế: <i>Row Striping, Overview Plus Detail, Datatips, Dynamic Queries, Local Zooming</i></li></ul><p style="margin-top:20px"><a href="#/phat-trien" style="font-weight:800">Xem lời giải đầy đủ ngay trong trang Phát triển thêm →</a></p>`});
+ return L;
+}
+function pgSlides(){
+ const L=slides();SL=Math.max(0,Math.min(SL,L.length-1));
+ return page(`<div class="deck"><div><div class="slide">${L[SL].h}<div class="foot" style="${SL===0?"display:none":""}"><span>SMASH COUNT · Giao tiếp Người – Máy</span><span>${SL+1} / ${L.length}</span></div></div>
+ <div class="deckbar"><button data-act="slide" data-d="-1">← Trước</button><select id="slSel">${L.map((s,i)=>`<option value="${i}" ${i===SL?"selected":""}>${i+1}. ${s.t}</option>`).join("")}</select><span>${SL+1} / ${L.length}</span><button data-act="slide" data-d="1">Sau →</button></div></div></div>`,{});
+}
+
+/* ====== BẢNG TRA CỨU MẪU THIẾT KẾ ====== */
+const LK={q:"",g:"all",col:"n",dir:1};
+function lkRows(){
+ let L=Object.entries(PAT).map(([id,p])=>({id,...p}));
+ if(LK.g!=="all")L=L.filter(x=>x.g.startsWith(LK.g));
+ if(LK.q)L=L.filter(x=>norm(x.n+" "+x.d+" "+x.place+" "+x.g+" "+x.src).includes(norm(LK.q)));
+ return L.sort((a,b)=>String(a[LK.col]).localeCompare(String(b[LK.col]),"vi")*LK.dir);
+}
+function lkBody(){return lkRows().map(x=>`<tr><td><b>${x.n}</b>${x.ext?'<br><span style="font-size:10px;color:#6a3fd1;font-weight:700">Phát triển thêm</span>':""}</td><td>${x.g}</td><td>${x.d}</td><td>${x.place||""}</td><td>${x.src}</td><td><a href="${x.w}" data-pm="1"><b>Xem →</b></a></td></tr>`).join("")}
+function pgLookup(){
+ const g=["all","Form","Đồ họa","Bảng","Dữ liệu","Điều hướng","Quy trình","Hội thoại"];
+ return page(`<div class="wrap"><div class="ptitle"><h1>Tra cứu tất cả ${Object.keys(PAT).length} mẫu thiết kế</h1><p>Khi giảng viên chỉ vào bất kỳ trang nào và hỏi “có kiểu thiết kế gì?”, tìm nhanh tại đây hoặc bật <b>Chế độ Mẫu thiết kế (phím P)</b> ngay trên trang đang xem.</p></div>
+ <div class="tabs" style="align-items:center;justify-content:space-between"><div class="tabs" style="margin:0"${P("dynamic-queries")}>${g.map(x=>`<button class="chip ${LK.g===x?"on":""}" data-act="lkg" data-g="${x}">${x==="all"?"Tất cả":x}</button>`).join("")}</div><div class="search" style="margin:0;width:300px"${P("input-prompt")}><input id="lkq" placeholder="Lọc mẫu… (ví dụ: bảng, lọc, form, bản đồ)" value="${esc(LK.q)}" style="height:36px"></div></div>
+ <table class="tbl stripe"${P("sortable-table row-striping")}><thead><tr>${[["n","Mẫu thiết kế"],["g","Nhóm"],["d","Mô tả"],["place","Có ở đâu trong web"],["src","Nguồn"]].map(c=>`<th class="s" data-act="lks" data-k="${c[0]}">${c[1]} ${LK.col===c[0]?(LK.dir>0?"▲":"▼"):""}</th>`).join("")}<th>Demo</th></tr></thead><tbody id="lkb">${lkBody()}</tbody></table>
+ <p class="hint" style="margin-top:12px">Nhãn <b style="color:#d95324">màu cam</b> = mẫu có sẵn trong thiết kế Figma / áp dụng trực tiếp từ PDF; nhãn <b style="color:#6a3fd1">màu tím</b> = tính năng phát triển thêm để bao phủ 100% nội dung 2 file PDF.</p></div>`,{crumbs:[["Trang chủ","#/"],["Tra cứu mẫu thiết kế"]]});
+}
+
+/* ====== PHÁT TRIỂN THÊM & LỜI GIẢI BÀI TẬP ====== */
+function parseDay(v){
+ v=norm(v.trim());if(!v)return null;const base=new Date(2026,10,22);let d=null;
+ if(/^(hom nay|nay|today)$/.test(v))d=base;
+ else if(/^(ngay )?mai$/.test(v)){d=new Date(base);d.setDate(d.getDate()+1)}
+ else if(/^(cn|chu nhat)$/.test(v))d=base;
+ else{const t=v.match(/^t([2-7])$/)||(["hai","ba","tu","nam","sau","bay"].map((x,i)=>v==="thu "+x?[0,String(i+2)]:null).find(Boolean));
+  if(t){const dow=+t[1]%7;d=new Date(base);for(let i=0;i<7&&d.getDay()!==dow;i++)d.setDate(d.getDate()+1)}
+  else{const m=v.match(/^(\d{1,2})[\/\-. ](\d{1,2})(?:[\/\-. ](\d{2,4}))?$/);if(m){let y=m[3]?+m[3]:2026;if(y<100)y+=2000;d=new Date(y,+m[2]-1,+m[1]);if(d.getMonth()!==+m[2]-1)d=null}}}
+ return d;
+}
+const fmtD=d=>["Chủ nhật","Thứ hai","Thứ ba","Thứ tư","Thứ năm","Thứ sáu","Thứ bảy"][d.getDay()]+", "+String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+d.getFullYear();
+const AREAC={"Hải Châu":"#2f7d6a","Sơn Trà":"#3f6d9a","Ngũ Hành Sơn":"#8a6a3a","Thanh Khê":"#7a4f8c","Cẩm Lệ":"#b0643c","Liên Chiểu":"#4a7a3a"};
+
+function mapSVG(list){
+ const cs=list||COURTS;
+ return `<svg viewBox="0 0 100 70" class="mapsvg"><rect width="100" height="70" fill="#cfe3f0"/><path d="M0 0H62C70 8 78 12 86 18 92 28 96 40 92 52 84 60 74 66 66 70H0Z" fill="#eef0e6" stroke="#c9cdb8" stroke-width=".3"/><path d="M48 70C52 60 60 56 62 50 64 44 60 40 66 34" fill="none" stroke="#7fb3d6" stroke-width="1.5"/><text x="82" y="46" font-size="2.8" fill="#6a97b5" transform="rotate(70 82 46)">Biển Đông</text><text x="48" y="61" font-size="2" fill="#5e93b5">Sông Hàn</text><text x="12" y="14" font-size="2.1" fill="#8b927d">LIÊN CHIỂU</text><text x="34" y="34" font-size="2.1" fill="#8b927d">THANH KHÊ</text><text x="49" y="45" font-size="2.1" fill="#8b927d">HẢI CHÂU</text><text x="72" y="24" font-size="2.1" fill="#8b927d">SƠN TRÀ</text><text x="36" y="60" font-size="2.1" fill="#8b927d">CẨM LỆ</text><text x="58" y="65" font-size="2.1" fill="#8b927d">NGŨ HÀNH SƠN</text>${cs.map(c=>{const px=(c.x*.9+3).toFixed(1),py=(c.y*.62+4).toFixed(1);return `<g class="pin" data-act="pin" data-id="${c.id}" data-tip="${esc(c.name)} · ${c.area} · ☆${String(c.rate).replace(".",",")} · từ ${vnd(c.price)}/giờ"><circle cx="${px}" cy="${py}" r="2.5" fill="${AREAC[c.area]}" stroke="#fff" stroke-width=".55"/><text x="${+px+3.2}" y="${+py+.8}" font-size="1.9" font-weight="700" fill="#1b1b1b">${esc(c.name.split(" ").slice(0,3).join(" "))}</text><text x="${+px+3.2}" y="${+py+2.9}" font-size="1.55" fill="#1f7a4d">${vnd(c.price)}/h</text></g>`}).join("")}</svg>`;
+}
+function bindLens(boxSel,lensSel){
+ const box=$(boxSel),lens=$(lensSel);if(!box||!lens)return;
+ const svg=$(".mapsvg",box);if(!svg)return;
+ lens.innerHTML=svg.outerHTML;
+ const lsvg=$("svg",lens);
+ box.addEventListener("mousemove",e=>{
+  const r=box.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,Z=3,R=84;
+  lens.style.display="block";lens.style.left=x-R+"px";lens.style.top=y-R+"px";
+  lsvg.style.width=r.width*Z+"px";lsvg.style.height=r.height*Z+"px";
+  lsvg.style.left=-(x*Z-R)+"px";lsvg.style.top=-(y*Z-R)+"px";
+ });
+ box.addEventListener("mouseleave",()=>{lens.style.display="none"});
+}
+
+function pgDev(){
+ const occ=i=>30+hsh("occ"+i)%65;
+ const ovStrip=Array.from({length:28},(_,i)=>`<div data-act="ov" data-i="${i}" style="background:rgba(31,122,77,${.15+occ(i)/120})" data-tip="${String(22+i>30?22+i-30:22+i).padStart(2,"0")}/${22+i>30?12:11} · lấp đầy ${occ(i)}%"></div>`).join("");
+ const areaSum=AREAS.map(a=>[a,COURTS.filter(c=>c.area===a)]);
+ const tmap=areaSum.map(([a,cs])=>`<div class="col" style="flex:${cs.reduce((x,c)=>x+c.rev,0)}">${cs.map(c=>`<div class="t" style="flex:${c.rev};background:${AREAC[a]}" data-tip="${esc(c.name)} (${a}) · ${c.rev} triệu/tuần">${c.name.split(" ").slice(0,2).join(" ")}<small>${c.rev}tr · ${a}</small></div>`).join("")}</div>`).join("");
+ const orders=Array.from({length:10},(_,i)=>({id:"SC-2611-"+String(50+i).padStart(4,"0"),h:16+hsh("o"+i)%6,san:1+hsh("s"+i)%4,p:100+(hsh("p"+i)%8)*10}));
+ const illuTypes=[
+  ["Ngoài trời","Mặt acrylic thoáng gió, có đèn tối",0,"Mỹ Khê, Ngũ Hành Sơn, Cẩm Lệ…"],
+  ["Trong nhà","Có máy lạnh, không lo mưa nắng",1,"Hải Châu Dink Arena, Hòa Khánh"],
+  ["Có mái che","Mái vòm che nắng mưa, gió tự nhiên",2,"Thanh Khê, Mân Thái, Liên Chiểu"]
+ ];
+ return page(`<div class="wrap dv"><div class="ptitle"><h1>Phát triển thêm & Giải bài tập 2 PDF</h1><p>Các mẫu thiết kế trong 2 file PDF mà bản Figma gốc chưa có (đánh dấu <span class="badge" style="margin:0">PHÁT TRIỂN THÊM</span>), kèm lời giải bài tập PDF 1, bài tập PDF 2 và bảng câu hỏi giảng viên thường hỏi.</p></div>
+
+ <h2 class="sh">1. Dữ liệu phân cấp & nhiều chiều: Cascading Lists · Tree Table · Treemap</h2><p class="lead">Tổ chức dữ liệu 10 cụm sân theo phân cấp Khu vực → Cụm sân → Sân → Khung giờ.</p>
+ <div class="demo"${P("cascading-lists",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Cascading Lists</h3><p class="how">Bấm lần lượt từng cột: Khu vực → Cụm sân → Sân → Khung giờ 22/11.</p><div class="casc" id="casc"></div></div>
+ <div class="demo"${P("tree-table",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Tree Table</h3><p class="how">Bấm mũi tên ▸ / ▾ để mở hoặc thu gọn từng quận; số sân, giá thấp nhất và đánh giá gióng thẳng cột.</p><table class="tbl tt"><thead><tr><th>Khu vực / Cụm sân</th><th>Số sân</th><th>Giá từ</th><th>Đánh giá TB</th></tr></thead><tbody id="tt"></tbody></table></div>
+ <div class="demo"${P("treemap datatips",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Treemap: doanh thu tuần theo khu vực → cụm sân</h3><p class="how">Diện tích hình chữ nhật = doanh thu tuần; màu sắc = khu vực. Rê chuột để xem chi tiết.</p><div class="treemap">${tmap}</div></div>
+
+ <h2 class="sh">2. Đồ họa thông tin: Overview + Detail · Multi-Y · Data Brushing · Local Zooming</h2>
+ <div class="demo"${P("overview-detail datatips",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Overview Plus Detail: mức lấp đầy 28 ngày tới</h3><p class="how">Khung viền đen phía trên là cửa sổ 7 ngày đang xem chi tiết bên dưới; bấm bất kỳ ngày nào ở dải 28 ngày để dịch chuyển.</p><div class="ov-strip" id="ovs">${ovStrip}</div><div class="det" id="det"></div></div>
+ <div class="demo"${P("multi-y datatips",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Multi-Y Graph: lượt đặt và doanh thu chia sẻ trục ngày (X)</h3><p class="how">Hai biểu đồ khác đơn vị xếp thẳng theo cùng trục ngày; rê chuột để hiện đường gióng dọc đối chiếu cả hai chỉ số.</p><svg id="my" viewBox="0 0 700 330" style="width:100%"></svg></div>
+ <div class="demo"${P("data-brushing datatips",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Data Brushing: biểu đồ giờ ↔ bảng đơn đặt</h3><p class="how">Bấm chọn một hoặc nhiều cột giờ (hoặc bấm trực tiếp vào một hàng trong bảng); khung nhìn còn lại lập tức tô sáng dữ liệu tương ứng.</p><div class="two"><div><div class="barchart" id="bc"></div><div style="height:26px"></div></div><table class="tbl"><thead><tr><th>Đơn</th><th>Giờ</th><th>Sân</th><th>Tiền</th></tr></thead><tbody id="bt">${orders.map(o=>`<tr data-act="brush" data-h="${o.h}" style="cursor:pointer"><td>${o.id}</td><td>${hh(o.h)}</td><td>Sân ${o.san}</td><td>${o.p}.000đ</td></tr>`).join("")}</tbody></table></div></div>
+ <div class="demo"${P("local-zooming datatips",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Local Zooming + Datatips: bản đồ 10 cụm sân Đà Nẵng</h3><p class="how">Rê chuột trên bản đồ để phóng to cục bộ 3× bằng kính lúp (đọc rõ tên sân & giá mà không rời toàn cảnh Đà Nẵng); bấm chấm để mở trang Chi tiết sân.</p><div class="mapbox" id="map">${mapSVG()}<div class="lens" id="lens"></div></div></div>
+
+ <h2 class="sh">3. Nhập liệu & Chọn trực quan: Forgiving · Structured · Illustrated Choices</h2>
+ <div class="two">
+  <div class="demo"${P("forgiving-format input-hints",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Forgiving Format: nhập ngày chơi tự do</h3><p class="how">Thử gõ: <code>mai</code>, <code>25/11</code>, <code>t6</code>, <code>chủ nhật</code>, <code>24-11-2026</code>.</p><input class="inp" id="fday" placeholder="Nhập ngày theo cách tự nhiên nhất…"><div class="hint" id="fdayo">Mốc hôm nay: Chủ nhật, 22/11/2026.</div></div>
+  <div class="demo"${P("structured-format",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Structured Format: ngày sinh cố định cấu trúc</h3><p class="how">3 ô riêng biệt, tự lọc ký tự số và tự nhảy sang ô tiếp theo khi gõ đủ.</p><div class="dob"><input class="inp" maxlength="2" placeholder="dd"> / <input class="inp" maxlength="2" placeholder="mm"> / <input class="inp" style="width:92px" maxlength="4" placeholder="yyyy"></div><div class="hint">Phù hợp dữ liệu khuôn mẫu cố định (ngày sinh, mã OTP, số thẻ).</div></div>
+ </div>
+ <div class="demo"${P("illustrated-choices",1)}><span class="badge">PHÁT TRIỂN THÊM</span><h3>Illustrated Choices: chọn loại sân bằng hình ảnh trực quan</h3><p class="how">Thay vì chỉ ghi chữ khô khan, mỗi loại sân đi kèm hình minh họa màu mặt sân/không gian. Bấm chọn để mở Tìm sân đã lọc đúng loại đó.</p>
+ <div class="illu-grid">${illuTypes.map((x,i)=>`<button type="button" class="illu-card ${i===0?"on":""}" data-act="illu" data-t="${x[0]}">${courtSVG(COURTS[0],x[2])}<b>${x[0]}</b><small>${x[1]} · ${x[3]}</small></button>`).join("")}</div></div>
+
+ <h2 class="sh">4. Bài tập PDF 1: Kiểm thử khả năng sử dụng (2 người dùng mới)</h2>
+ <div class="demo"><h3>Kịch bản kiểm thử & Đề xuất cải tiến giao diện</h3><p class="how">Nhóm 3 sinh viên · Quay video thao tác 2 người dùng mới · Ghi nhận thời gian, số lần bấm và lỗi gặp phải.</p>
+ <table class="qa"><tr><th>Nhiệm vụ kiểm thử</th><th>Chỉ số đo</th><th>Mẫu thiết kế kiểm chứng</th></tr>
+ <tr><td>1. Tìm cụm sân ở Hải Châu giá ≤ 150.000đ</td><td>Thời gian, số lần bấm</td><td>Dynamic Queries, Dropdown Chooser</td></tr>
+ <tr><td>2. Đặt Sân 2 ngày CN 22/11 khung 18:00–20:00</td><td>Tỉ lệ hoàn thành / nhầm ô</td><td>Good Defaults, Data Spotlight, Datatips</td></tr>
+ <tr><td>3. Nhập SĐT dạng <code>+84.905-000-123</code> rồi cố tình bỏ trống Email</td><td>Có hiểu lỗi & sửa ngay không?</td><td>Forgiving Format, Same-page Error Messages</td></tr>
+ <tr><td>4. Tìm đơn đã hủy trong Lịch sử đặt sân</td><td>Thời gian tìm thấy</td><td>Dynamic Queries, Sortable Table, Jump to Item</td></tr>
+ <tr><td>5. Xử lý khi mã VietQR hết hạn 10 phút</td><td>Có biết cách tạo lại mã?</td><td>Alert + Modal Panel</td></tr></table>
+ <p style="font-size:13px;margin:14px 0 6px"><b>Đề xuất chỉnh sửa sau kiểm thử:</b></p><ul style="font-size:13px;margin:0;padding-left:20px;line-height:1.8"><li><b>Bổ sung Autocompletion</b> cho ô tìm sân để người dùng không cần nhớ chính xác tên cụm sân.</li><li><b>Bổ sung Fill-in-the-Blanks</b> và <b>Forgiving Format</b> ở Bước 2 giúp sửa nhanh giờ/sân và gõ SĐT tự nhiên không bị báo lỗi vặt.</li><li><b>Thêm chế độ Bản đồ (Local Zooming)</b> ngay trong Tìm sân để người dùng mới ở Đà Nẵng biết sân nào gần nhà mình nhất.</li></ul></div>
+
+ <h2 class="sh">5. Bài tập PDF 2: Lời giải đầy đủ (3 ví dụ / vấn đề & 2 ví dụ / mẫu)</h2>
+ <div class="demo"><h3>Phần 1 · 5 vấn đề khi tạo sản phẩm đồ họa thông tin (mỗi vấn đề 3 ví dụ)</h3>
+ <table class="qa"><tr><th style="width:26%">Vấn đề</th><th>3 ví dụ minh họa</th></tr>${LESSON.ex2Five.map(x=>`<tr><td><b>${x[0]}</b></td><td>${x[1]}</td></tr>`).join("")}</table>
+ <h3 style="margin-top:22px">Phần 2 · 2 ví dụ cho mỗi mẫu thiết kế được yêu cầu</h3>
+ <table class="qa"><tr><th style="width:26%">Mẫu thiết kế</th><th>2 ví dụ thực tế (SMASH COUNT & ứng dụng quen thuộc)</th></tr>${LESSON.ex2Patterns.map(x=>`<tr><td><b>${x[0]}</b></td><td>${x[1]}</td></tr>`).join("")}</table></div>
+
+ <h2 class="sh">6. Câu hỏi giảng viên có thể hỏi khi chấm bài</h2>
+ <div class="demo"><table class="qa"><tr><th style="width:32%">Câu hỏi giảng viên</th><th>Gợi ý trả lời chuẩn theo PDF</th></tr>
+ <tr><td>“Trang <b>Trang chủ</b> có những kiểu thiết kế nào?”</td><td>Global & Utility Navigation, Clear Entry Points (“Bạn muốn làm gì hôm nay?”), Illustrated Choices (ảnh mặt sân), Local Zooming nhẹ khi rê chuột, Fat Menus khi mở Khám phá.</td></tr>
+ <tr><td>“Trang <b>Tìm sân</b> có gì?”</td><td>Breadcrumbs, Dynamic Queries (bộ lọc cập nhật tức thì), Good Defaults (ngày mặc định), Autocompletion + Input Prompt (ô tìm kiếm), Dropdown Chooser (sắp xếp), Illustrated Choices, Datatips (rê số giờ trống), Local Zooming (chế độ Bản đồ).</td></tr>
+ <tr><td>“Trang <b>Chi tiết sân</b> có gì?”</td><td>Breadcrumbs, Overview Plus Detail (thư viện ảnh 1 lớn + 2 nhỏ), Good Defaults (chọn sẵn CN 22/11 & Sân 2), Data Spotlight + Datatips (rê lưới lịch), Sequence Map (Sân trước / Sân tiếp theo).</td></tr>
+ <tr><td>“Trang <b>Đặt sân Bước 2</b> có gì?”</td><td>Wizard / Stepwise (1–2–3), Fill-in-the-Blanks, Good Defaults (điền sẵn thông tin & VietQR), Forgiving Format (SĐT), Input Hints, Input Prompt, Same-page Error Messages, Modal Panel xác nhận.</td></tr>
+ <tr><td>“Trang <b>Lịch sử đặt sân</b> có gì?”</td><td>Breadcrumbs, Dynamic Queries (tab trạng thái), Jump to Item (ô nhảy tới đơn), Sortable Table (bấm tiêu đề cột), Row Striping (tô màu hàng xen kẽ).</td></tr>
+ <tr><td>“Tại sao đôi khi <b>không dùng Row Striping</b>?”</td><td>(PDF 2 tr.28) Khi bảng có ít cột và dữ liệu ngắn, mắt tự bám dòng dễ dàng; thêm màu xen kẽ làm giao diện rối không cần thiết. Chỉ nên dùng cho bảng nhiều cột như Lịch sử 6 cột.</td></tr>
+ <tr><td>“Khác nhau giữa <b>Input Hints</b> và <b>Input Prompt</b>?”</td><td>Input Hints đặt <i>bên ngoài</i> ô nhập (luôn thấy để giải thích mục đích/ví dụ); Input Prompt đặt <i>bên trong</i> ô nhập (placeholder, tiết kiệm diện tích và biến mất khi gõ).</td></tr></table></div></div>`,{crumbs:[["Trang chủ","#/"],["Phát triển thêm"]]});
+}
+
+function initDev(){
+ /* 1. Cascading Lists */
+ const cs={a:"Sơn Trà",c:"my-khe",s:2};
+ const drawC=()=>{const el=$("#casc");if(!el)return;
+  const col=(t,items,key,cur)=>`<div class="c"><h6>${t}</h6>${items.map(x=>`<div class="i ${cur===x[0]?"on":""}" data-act="casc" data-k="${key}" data-v="${x[0]}">${x[1]}<span>${x[2]||""}</span></div>`).join("")}</div>`;
+  const cl=cs.a?COURTS.filter(c=>c.area===cs.a):[];
+  const sans=cs.c?Array.from({length:Math.min(cById(cs.c).n,4)},(_,i)=>i+1):[];
+  const hrs=cs.s?HOURS.map(h=>[h,hh(h),slotState(cs.c,22,cs.s,h)==="T"?"Trống":"Kín"]):[];
+  el.innerHTML=col("Khu vực",AREAS.map(a=>[a,a,"›"]),"a",cs.a)+col("Cụm sân",cl.map(c=>[c.id,c.name.split(" ").slice(0,3).join(" "),"›"]),"c",cs.c)+col("Sân",sans.map(s=>[s,"Sân "+s,"›"]),"s",cs.s)+col("Khung giờ 22/11",hrs,"h",null)};
+ window.__casc=(k,v)=>{if(k==="a"){cs.a=v;cs.c=cs.s=null}else if(k==="c"){cs.c=v;cs.s=null}else if(k==="s")cs.s=+v;drawC()};drawC();
+
+ /* 2. Tree Table */
+ const open=new Set(["Sơn Trà","Hải Châu"]);
+ const drawT=()=>{$("#tt").innerHTML=AREAS.map(a=>{const cl=COURTS.filter(c=>c.area===a),o=open.has(a);
+  return `<tr style="font-weight:800;background:#f7faf8"><td><span class="ex" data-act="tt" data-a="${a}">${o?"▾":"▸"}</span>${a}</td><td>${cl.reduce((x,c)=>x+c.n,0)} sân</td><td>${vnd(Math.min(...cl.map(c=>c.price)))}</td><td>☆ ${(cl.reduce((x,c)=>x+c.rate,0)/cl.length).toFixed(1).replace(".",",")}</td></tr>`+(o?cl.map(c=>`<tr><td style="padding-left:38px"><a href="#/san/${c.id}">${c.name}</a></td><td>${c.n} sân</td><td>${vnd(c.price)}</td><td>☆ ${String(c.rate).replace(".",",")}</td></tr>`).join(""):"")}).join("")};
+ window.__tt=a=>{open.has(a)?open.delete(a):open.add(a);drawT()};drawT();
+
+ /* 3. Overview + Detail */
+ let ws=0;const drawO=()=>{
+  $$("#ovs div").forEach((d,i)=>d.classList.toggle("ov-win",i>=ws&&i<ws+7));
+  $("#det").innerHTML=Array.from({length:7},(_,k)=>{const i=ws+k,v=30+hsh("occ"+i)%65,dd=22+i,lb=dd>30?String(dd-30).padStart(2,"0")+"/12":dd+"/11";
+   return `<div class="col" data-tip="Ngày ${lb}: ${v}% khung giờ đã được đặt"><b>${v}%</b><i style="height:${v*1.25}px;opacity:${.45+v/160}"></i><span style="margin-top:6px;color:var(--mut)">${lb}</span></div>`}).join("")};
+ window.__ov=i=>{ws=Math.max(0,Math.min(21,i-3));drawO()};drawO();
+
+ /* 4. Multi-Y Graph */
+ (()=>{const svg=$("#my");let o="";const n=14,W=700,x0=54,dx=(W-x0-10)/n;const bk=i=>20+hsh("b"+i)%40,rv=i=>Math.round(bk(i)*1.5*(.9+(hsh("r"+i)%20)/100));
+  o+=`<text x="4" y="16" font-size="11" font-weight="700" fill="#1f7a4d">Lượt đặt</text><text x="4" y="186" font-size="11" font-weight="700" fill="#4f8f69">Doanh thu (tr)</text>`;
+  o+=`<line x1="${x0}" y1="150" x2="${W}" y2="150" stroke="#bbb"/><line x1="${x0}" y1="300" x2="${W}" y2="300" stroke="#bbb"/>`;
+  let pts=[];for(let i=0;i<n;i++){const x=x0+dx*i+dx/2;pts.push(`${x},${150-bk(i)*2.1}`);
+   o+=`<rect x="${x-dx*.3}" y="${300-rv(i)*1.35}" width="${dx*.6}" height="${rv(i)*1.35}" rx="2" fill="#8ec1a3"/>`;
+   o+=`<text x="${x}" y="318" font-size="10" text-anchor="middle" fill="#666">${22+i>30?String(22+i-30).padStart(2,"0")+"/12":22+i}</text>`}
+  o+=`<polyline points="${pts.join(" ")}" fill="none" stroke="#1f7a4d" stroke-width="2.5"/>`;
+  for(let i=0;i<n;i++){const x=x0+dx*i+dx/2;o+=`<circle cx="${x}" cy="${150-bk(i)*2.1}" r="3.5" fill="#1f7a4d"/>`}
+  o+=`<line id="gl" x1="0" y1="10" x2="0" y2="300" stroke="#d95324" stroke-dasharray="4" visibility="hidden"/>`;
+  for(let i=0;i<n;i++){const x=x0+dx*i;o+=`<rect x="${x}" y="0" width="${dx}" height="305" fill="transparent" data-gx="${x+dx/2}" data-tip="Ngày ${22+i>30?String(22+i-30).padStart(2,"0")+"/12":22+i+"/11"} · ${bk(i)} lượt đặt · ${rv(i)} triệu đ"/>`}
+  svg.innerHTML=o;
+  svg.addEventListener("mouseleave",()=>{$("#gl")?.setAttribute("visibility","hidden")});
+ })();
+
+ /* 5. Data Brushing */
+ const sel=new Set(["18"]);const cnt={};[16,17,18,19,20,21].forEach(h=>cnt[h]=0);$$("#bt tr").forEach(r=>cnt[r.dataset.h]++);
+ const drawB=()=>{$("#bc").innerHTML=Object.keys(cnt).map(h=>`<div class="b ${sel.has(h)?"sel":""}" data-act="brush" data-h="${h}" style="height:${cnt[h]*38+14}px" data-tip="${hh(+h)}: ${cnt[h]} đơn (bấm để chọn/bỏ)"><span>${h}h</span></div>`).join("");$$("#bt tr").forEach(r=>r.classList.toggle("brush",sel.has(r.dataset.h)))};
+ window.__brush=h=>{sel.has(h)?sel.delete(h):sel.add(h);drawB()};drawB();
+
+ /* 6. Local Zooming Lens */
+ bindLens("#map","#lens");
+
+ /* 7. Forgiving & Structured */
+ $("#fday").addEventListener("input",e=>{const d=parseDay(e.target.value);$("#fdayo").textContent=e.target.value?(d?"Hệ thống hiểu là: "+fmtD(d):"Chưa nhận diện được — thử “mai”, “25/11”, “t6” hoặc “24-11-2026”."):"Mốc hôm nay: Chủ nhật, 22/11/2026."});
+ const dob=$$(".dob input");dob.forEach((i,k)=>i.addEventListener("input",()=>{i.value=i.value.replace(/\D/g,"");if(i.value.length===i.maxLength&&dob[k+1])dob[k+1].focus()}));
+}
+
+/* ====== ROUTER ====== */
+let lastPath="";
+function route(){return (location.hash.replace(/^#/,"")||"/").split("?")[0]}
+function render(keepScroll){
+ const r=route(),app=$("#app");clearInterval(timer);timer=null;
+ let m;
+ if(r==="/")app.innerHTML=pgHome();
+ else if(r==="/tim-san")app.innerHTML=pgFind();
+ else if((m=r.match(/^\/san\/(.+)$/)))app.innerHTML=pgDetail(m[1]);
+ else if(r==="/dat-san/1"){if(!cById(S.court))S.court="my-khe";app.innerHTML=pgBook1()}
+ else if(r==="/dat-san/2")app.innerHTML=pgBook2();
+ else if(r==="/thanh-toan"){app.innerHTML=pgPay();startTimer()}
+ else if(r==="/lich-su")app.innerHTML=pgHist();
+ else if(r==="/tai-khoan")app.innerHTML=pgAccount();
+ else if(r==="/yeu-thich")app.innerHTML=pgFav();
+ else if(r==="/kham-pha")app.innerHTML=pgExplore();
+ else if(r==="/uu-dai")app.innerHTML=listPage("Ưu đãi","Giảm giá theo giờ, theo gói và cho người chơi mới. Áp dụng khi đặt sân qua SMASH COUNT.",OFFERS.map(x=>({...x,l:"#/tim-san"})));
+ else if(r==="/clb")app.innerHTML=listPage("Câu lạc bộ","Tìm nhóm chơi cùng khu vực và trình độ. Mỗi câu lạc bộ sinh hoạt cố định tại một cụm sân.",CLUBS.map((x,i)=>({...x,b:"Xem sân sinh hoạt",l:"#/san/"+["my-khe","hai-chau","ngu-hanh-son","cam-le"][i]})));
+ else if(r==="/giai-dau")app.innerHTML=listPage("Giải đấu","Các giải phong trào tại Đà Nẵng. Xem thể thức, lệ phí và địa điểm thi đấu.",TOURS.map((x,i)=>({...x,b:"Xem địa điểm",l:"#/san/"+["hai-chau","my-khe","ngu-hanh-son"][i]})));
+ else if(r==="/chinh-sach")app.innerHTML=pgText("Chính sách và hỗ trợ",[["Hủy sân","Miễn phí nếu hủy trước giờ chơi 24 giờ. Sau mốc này, cụm sân giữ lại 50% phí."],["Hoàn tiền","Trong 3–5 ngày làm việc, về tài khoản ngân hàng đã dùng để thanh toán."],["Đổi giờ","Đổi một lần miễn phí nếu còn khung giờ trống và báo trước 12 giờ."],["Liên hệ hỗ trợ","Hotline 0236 000 0000 · 8:00–21:00 mỗi ngày."]]);
+ else if(r==="/rieng-tu")app.innerHTML=pgText("Quyền riêng tư",[["Dữ liệu chúng tôi lưu","Họ tên, số điện thoại, email và lịch sử đặt sân để xác nhận đơn và hỗ trợ bạn."],["Cách chúng tôi dùng","Chỉ dùng để xử lý đặt sân, thanh toán và nhắc lịch. Không bán cho bên thứ ba."],["Thanh toán","Chúng tôi không lưu số thẻ. Chuyển khoản VietQR do ngân hàng của bạn xử lý."],["Quyền của bạn","Xem, sửa hoặc yêu cầu xóa dữ liệu bất cứ lúc nào qua hotline 0236 000 0000."]]);
+ else if(r==="/ly-thuyet")app.innerHTML=pgSlides();
+ else if(r==="/mau-thiet-ke")app.innerHTML=pgLookup();
+ else if(r==="/phat-trien"){app.innerHTML=pgDev();initDev()}
+ else app.innerHTML=pgHome();
+
+ if(r==="/tim-san"){
+  $("#rcount").textContent=`${filtered().length} cụm sân · Danh sách tự cập nhật khi bạn chọn bộ lọc · Chủ nhật, 22/11/2026`;
+  if(S.F.view==="map")bindLens("#fmap","#flens");
+ }
+ decorate();
+ if(!keepScroll&&lastPath!==r)window.scrollTo(0,0);
+ lastPath=r;
+}
+function startTimer(){
+ if(S.pay.state!=="wait")return;
+ timer=setInterval(()=>{S.pay.left--;const e=$("#cd");if(e)e.textContent=fmtTime(S.pay.left);if(S.pay.left<=0){S.pay.state="expired";render(true)}},1000);
+}
+
+/* ====== NHÃN & THANH TỔNG HỢP MẪU THIẾT KẾ TRÊN TRANG ====== */
+function decorate(){
+ const seen=new Map();
+ $$("[data-p]").forEach(el=>{
+  const ids=el.dataset.p.split(" ").filter(i=>PAT[i]);
+  if(!ids.length)return;
+  const isExt=!!el.dataset.ext;
+  ids.forEach(id=>{if(!seen.has(id))seen.set(id,{el,ext:isExt||!!PAT[id].ext})});
+  /* gắn nút badge thật để bấm xem giải thích không bị kích hoạt link/nút bên dưới */
+  if(!el.querySelector(":scope > .pbadge")){
+   const b=document.createElement("button");
+   b.type="button";
+   b.className="pbadge"+(isExt?" ext":"");
+   b.dataset.act="inspect";
+   b.textContent=ids.map(i=>PAT[i].n).join(" + ")+(isExt?" · +":"");
+   b.title="Bấm để xem giải thích mẫu thiết kế";
+   el.appendChild(b);
+  }
+ });
+ const bar=$("#pbarIn");
+ if(bar){
+  if(!seen.size){bar.innerHTML=`<span class="lbl">Chế độ Mẫu thiết kế</span><span class="pbar-tip">Trang này là slide trình chiếu — chuyển sang bất kỳ trang web nào để xem danh sách mẫu thiết kế trên trang đó.</span>`;return}
+  bar.innerHTML=`<span class="lbl">Trang này có ${seen.size} mẫu thiết kế:</span>`+[...seen.entries()].map(([id,v])=>`<button type="button" class="pchip ${v.ext?"ext":""}" data-act="jumpPat" data-pid="${id}">${PAT[id].n}</button>`).join("")+`<span class="pbar-tip">Bấm nhãn để định vị & xem giải thích</span>`;
+ }
+}
+function setPM(v){
+ S.pm=v;document.body.classList.toggle("pm",v);
+ $("#pmBtn").classList.toggle("on",v);
+ $("#pmBtn").textContent=v?"Tắt chế độ Mẫu thiết kế":"Chế độ Mẫu thiết kế";
+ if(!v)$("#ppanel").classList.remove("open");
+}
+function showPatternIds(ids,isExt){
+ const valid=ids.filter(i=>PAT[i]);if(!valid.length)return;
+ $("#ppanel").innerHTML=`<button class="x" data-act="pclose" aria-label="Đóng">×</button>`+valid.map((id,i)=>{const p=PAT[id];const ext=isExt||p.ext;return `${i?"<hr>":""}<div class="grp ${ext?"ext":""}">${p.g}${ext?" · PHÁT TRIỂN THÊM":""}</div><h2>${p.n}</h2>
+ <h5>Mô tả</h5><p>${p.d}</p><h5>Sử dụng khi</h5><p>${p.u}</p><h5>Tại sao?</h5><p>${p.y}</p><h5>Áp dụng trong website này</h5><p>${p.place||""}</p><div class="src"><b>Nguồn:</b> ${p.src}</div>`}).join("");
+ $("#ppanel").classList.add("open");
+}
+
+/* ====== MODAL ====== */
+function modal(html,cls){$("#modal").className="modal "+(cls||"");$("#modal").innerHTML=html;$("#ov").classList.add("open")}
+function closeModal(){$("#ov").classList.remove("open")}
+function confirmModal(){
+ const s=sum();
+ modal(`<button class="x" data-act="mclose">✕</button><h2>Xác nhận đặt sân?</h2><p>Sau khi xác nhận, bạn có 10 phút để thanh toán bằng VietQR. Quá thời gian, khung giờ sẽ được mở lại.</p><div class="box"><div><span>Sân</span><b>${s.c.name.split(" ").slice(0,2).join(" ")} · Sân ${S.san}</b></div><div><span>Thời gian</span><b>${dayShort(S.day)} ${S.day}/11/2026 · ${hh(s.hs[0])}–${hh(s.hs[s.hs.length-1]+1)}</b></div><div class="t"><span>Tổng cộng</span><b>${vnd(s.tot)}</b></div></div><div class="acts"><button class="btn ghost" data-act="mclose">Kiểm tra lại</button><button class="btn" data-act="goPay">Xác nhận và thanh toán</button></div>`,"");
+}
+function successModal(){
+ const s=sum();
+ modal(`<div class="ic">✓</div><h2>Đặt sân thành công</h2><p>Mã đơn SC-2611-0042 · Hẹn gặp bạn tại sân!</p><div class="box"><div><span>Sân</span><b>${s.c.name.split(" ").slice(0,2).join(" ")} · Sân ${S.san}</b></div><div><span>Thời gian</span><b>${dayShort(S.day)} ${S.day}/11/2026 · ${hh(s.hs[0])}–${hh(s.hs[s.hs.length-1]+1)}</b></div><div class="t"><span>Đã thanh toán</span><b>${vnd(s.tot)}</b></div></div><div class="acts"><a class="btn ghost" href="#/" data-act="mclose">Về trang chủ</a><a class="btn" href="#/lich-su" data-act="mclose">Xem lịch sử đặt sân</a></div>`,"c");
+}
+function validate(){
+ const b=S.b,e={};
+ if(!b.name.trim())e.name="Vui lòng nhập họ và tên.";
+ if(!normPhone(b.phone))e.phone="Số điện thoại chưa đúng (cần 10 số, bắt đầu bằng 0). Ví dụ: 0905 000 123.";
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(b.email.trim()))e.email="Email chưa đúng định dạng. Ví dụ: ten@example.com.";
+ if(!b.agree)e.agree="Bạn cần đồng ý chính sách hủy sân để tiếp tục.";
+ if(!S.hours.length)e.hours="Chưa chọn khung giờ — hãy chọn khung giờ trống ở trên hoặc quay lại Bước 1.";
+ return e;
+}
+function normPhone(v){let d=v.replace(/[^\d+]/g,"");if(d.startsWith("+84"))d="0"+d.slice(3);else if(/^84\d{9}$/.test(d))d="0"+d.slice(2);if(/^0\d{9}$/.test(d))return d.replace(/(\d{4})(\d{3})(\d{3})/,"$1 $2 $3");return null}
+function pick(san,hr){
+ const c=cById(S.court);if(slotState(c.id,S.day,san,hr)!=="T")return;
+ const h=S.hours;
+ if(S.san!==san){S.san=san;S.hours=[hr];return}
+ if(h.includes(hr)){if(hr===Math.min(...h)||hr===Math.max(...h))S.hours=h.filter(x=>x!==hr);else S.hours=[hr];return}
+ if(h.length&&(hr===Math.min(...h)-1||hr===Math.max(...h)+1))S.hours=[...h,hr].sort((a,b)=>a-b);else S.hours=[hr];
+}
+function autoSanHours(san){
+ const c=cById(S.court);
+ for(const st of [18,16,17,19,20])if(st+1<=21&&slotState(c.id,S.day,san,st)==="T"&&slotState(c.id,S.day,san,st+1)==="T")return [st,st+1];
+ for(const st of HOURS)if(slotState(c.id,S.day,san,st)==="T")return [st];
+ return [];
+}
+
+/* ====== SỰ KIỆN ====== */
+const ACT={
+ inspect:(el,e)=>{e.preventDefault();e.stopPropagation();const p=el.closest("[data-p]");if(p)showPatternIds(p.dataset.p.split(" "),!!p.dataset.ext)},
+ jumpPat:el=>{
+  const id=el.dataset.pid;
+  const target=$$("[data-p]").find(x=>x.dataset.p.split(" ").includes(id));
+  if(target){target.scrollIntoView({behavior:"smooth",block:"center"});target.classList.remove("pfocus");void target.offsetWidth;target.classList.add("pfocus")}
+  showPatternIds([id],!!PAT[id]?.ext);
+ },
+ fat:()=>$("#fat").classList.toggle("open"),
+ fav:(el,e)=>{e.preventDefault();const id=el.dataset.id;S.fav.has(id)?S.fav.delete(id):S.fav.add(id);try{localStorage.setItem("sc_fav",JSON.stringify([...S.fav]))}catch{}if(route()==="/yeu-thich")render(true);else $$(`.heart[data-id="${id}"]`).forEach(h=>h.classList.toggle("on",S.fav.has(id)))},
+ price:el=>{S.F.price=el.dataset.v;render(true)},
+ time:el=>{S.F.time=el.dataset.v;render(true)},
+ type:el=>{const v=el.dataset.v;S.F.type.has(v)?S.F.type.delete(v):S.F.type.add(v);render(true)},
+ fview:el=>{S.F.view=el.dataset.v;render(true)},
+ clear:()=>{S.F={areas:new Set(),price:"all",time:"all",type:new Set(),q:"",sort:S.F.sort,view:S.F.view};render(true)},
+ slot:el=>{pick(+el.dataset.san,+el.dataset.hr);route()==="/dat-san/1"?render(true):refreshDetail()},
+ day:el=>{S.day=+el.dataset.d;Object.assign(S,defaultSel(S.court,S.day));render(true)},
+ day1:el=>{S.day=+el.dataset.d;Object.assign(S,defaultSel(S.court,S.day));render(true)},
+ san1:el=>{S.san=+el.dataset.s;S.hours=autoSanHours(S.san);render(true)},
+ gal:el=>{const g=$("#gal"),pal=g.dataset.pal.split(",").map(Number),i=+el.dataset.i;const p=[pal[i],...pal.filter((_,k)=>k!==i)];g.dataset.pal=p.join(",");g.innerHTML=galHTML(cById(g.dataset.id),p);decorate()},
+ demoPhone:()=>{S.b.phone="+84.905-000-123";S.errs=null;render(true);const inp=$('input[data-f="phone"]');inp?.focus();setTimeout(()=>{const n=normPhone(S.b.phone);if(n&&inp){S.b.phone=n;inp.value=n}},700)},
+ demoErr:()=>{S.b.name="";S.b.phone="12345";S.b.email="sai-dinh-dang";S.b.agree=false;S.errs=validate();render(true);window.scrollTo({top:0,behavior:"smooth"})},
+ demoReset:()=>{S.b={name:"Nguyễn Minh Anh",phone:"0905 000 123",email:"minhanh@example.com",note:"Thuê thêm 2 vợt Pickleball.",agree:true};S.errs=null;render(true)},
+ confirm:()=>{S.errs=validate();if(Object.keys(S.errs).length){render(true);window.scrollTo({top:0,behavior:"smooth"});return}S.errs=null;confirmModal()},
+ mclose:()=>closeModal(),
+ goPay:()=>{closeModal();S.pay={state:"wait",left:582};location.hash="#/thanh-toan"},
+ focusf:el=>{const f=$("#f_"+el.dataset.k);f?.scrollIntoView({behavior:"smooth",block:"center"});$("input,textarea",f)?.focus()},
+ paid:()=>{S.pay.state="paid";ORDERS[0].st="Đã thanh toán";ORDERS[0].a="Xem chi tiết";render(true);successModal()},
+ expire:()=>{S.pay.state="expired";render(true)},
+ renew:()=>{S.pay={state:"wait",left:600};render(true)},
+ sort:el=>{const k=el.dataset.k;S.H.col===k?S.H.dir*=-1:(S.H.col=k,S.H.dir=1);render(true)},
+ hf:el=>{S.H.f=el.dataset.f;render(true)},
+ odetail:el=>{const o=ORDERS.find(x=>x.id===el.dataset.id);modal(`<button class="x" data-act="mclose">✕</button><h2>Chi tiết đơn ${o.id}</h2><div class="box"><div><span>Cụm sân</span><b>${o.c}</b></div><div><span>Vị trí</span><b>${o.s}</b></div><div><span>Thời gian</span><b>${o.t}</b></div><div><span>Trạng thái</span><b>${o.st}</b></div><div class="t"><span>Tổng tiền</span><b>${vnd(o.p)}</b></div></div><div class="acts"><a class="btn ghost" href="#/san/${o.cid}" data-act="mclose">Xem sân</a><button class="btn" data-act="mclose">Đóng</button></div>`)},
+ accInfo:(el,e)=>{e.preventDefault();modal(`<button class="x" data-act="mclose">✕</button><h2>Thông tin cá nhân</h2><div class="box"><div><span>Họ và tên</span><b>${esc(S.b.name)}</b></div><div><span>Số điện thoại</span><b>${esc(S.b.phone)}</b></div><div><span>Email</span><b>${esc(S.b.email)}</b></div><div><span>Thành viên từ</span><b>09/2026</b></div></div><div class="acts"><button class="btn" data-act="mclose">Đóng</button></div>`)},
+ accNoti:(el,e)=>{e.preventDefault();modal(`<button class="x" data-act="mclose">✕</button><h2>Cài đặt thông báo</h2><p>Bạn đang bật nhắc lịch chơi trước 2 giờ và thông báo xác nhận chuyển khoản VietQR qua Email.</p><div class="acts"><button class="btn" data-act="mclose">Đã hiểu</button></div>`)},
+ accPay:(el,e)=>{e.preventDefault();modal(`<button class="x" data-act="mclose">✕</button><h2>Phương thức thanh toán</h2><p>Phương thức mặc định: <b>VietQR</b> (quét mã bằng ứng dụng ngân hàng, không lưu số thẻ).</p><div class="acts"><button class="btn" data-act="mclose">Đóng</button></div>`)},
+ slide:el=>{SL+=+el.dataset.d;render(true)},
+ lkg:el=>{LK.g=el.dataset.g;render(true)},
+ lks:el=>{const k=el.dataset.k;LK.col===k?LK.dir*=-1:(LK.col=k,LK.dir=1);render(true)},
+ pclose:()=>$("#ppanel").classList.remove("open"),
+ casc:el=>window.__casc(el.dataset.k,el.dataset.v),
+ tt:el=>window.__tt(el.dataset.a),
+ ov:el=>window.__ov(+el.dataset.i),
+ brush:el=>window.__brush(el.dataset.h),
+ illu:el=>{S.F.type=new Set([el.dataset.t]);S.F.view="list";location.hash="#/tim-san"},
+ pin:el=>location.hash="#/san/"+el.dataset.id
+};
+
+document.addEventListener("click",e=>{
+ const t=e.target;
+ const a=t.closest("[data-act]");
+ /* Checkbox & Select xử lý ở sự kiện change để tránh gọi trùng 2 lần */
+ if(a&&ACT[a.dataset.act]&&!(a.tagName==="INPUT"&&a.type==="checkbox")&&a.tagName!=="SELECT"){
+  ACT[a.dataset.act](a,e);
+ }
+ const g=t.closest("a[data-pm]");if(g)setPM(true);
+ if(!t.closest(".fat")&&!t.closest('[data-act="fat"]'))$("#fat")?.classList.remove("open");
+ if(t.id==="ov")closeModal();
+ const sg=t.closest(".sug div");if(sg){S.F.q=sg.dataset.v;render(true)}
+ if(!t.closest(".search"))$("#sug")?.classList.remove("open");
+});
+
+document.addEventListener("change",e=>{
+ const t=e.target;
+ if(t.dataset.act==="area"){t.checked?S.F.areas.add(t.value):S.F.areas.delete(t.value);render(true)}
+ if(t.id==="sortSel"){S.F.sort=t.value;updResults()}
+ if(t.id==="slSel"){SL=+t.value;render(true)}
+ if(t.dataset.f==="phone"){const n=normPhone(t.value);if(n){t.value=n;S.b.phone=n}}
+ if(t.dataset.f==="agree")S.b.agree=t.checked;
+ if(t.dataset.act==="fibSan"){S.san=+t.value;S.hours=autoSanHours(S.san);S.fibWarn=S.hours.length?"":"Sân này không còn khung giờ trống ngày đã chọn.";render(true)}
+ if(t.dataset.act==="fibDay"){S.day=+t.value;S.hours=autoSanHours(S.san);S.fibWarn=S.hours.length?"":"Ngày này không còn khung giờ trống cho Sân "+S.san+".";render(true)}
+ if(t.dataset.act==="fibHr"||t.dataset.act==="fibLen"){
+  const st=+($('[data-act="fibHr"]').value),len=+($('[data-act="fibLen"]').value);
+  const hs=Array.from({length:len},(_,i)=>st+i).filter(h=>h<=21);
+  if(hs.length===len&&hs.every(h=>slotState(S.court,S.day,S.san,h)==="T")){S.hours=hs;S.fibWarn=""}
+  else{S.fibWarn=`Khung ${hh(st)} (${len} giờ) ở Sân ${S.san} đang kín/bảo trì — vẫn giữ lựa chọn trước đó.`}
+  render(true);
+ }
+});
+
+document.addEventListener("input",e=>{
+ const t=e.target;
+ if(t.dataset.f&&t.dataset.f!=="agree")S.b[t.dataset.f]=t.value;
+ if(t.id==="q"){S.F.q=t.value;updResults();sugest(t.value)}
+ if(t.id==="jump")jump(t.value);
+ if(t.id==="lkq"){LK.q=t.value;$("#lkb").innerHTML=lkBody()}
+});
+
+let sugI=-1;
+function sugest(v){
+ const el=$("#sug");if(!el)return;
+ if(!v.trim()){el.classList.remove("open");return}
+ const q=norm(v),items=[];
+ COURTS.forEach(c=>{if(norm(c.name).includes(q))items.push([c.name,c.area])});
+ AREAS.forEach(a=>{if(norm(a).includes(q))items.push([a,"Khu vực"])});
+ sugI=-1;
+ el.innerHTML=items.slice(0,6).map(i=>{const idx=norm(i[0]).indexOf(q);const n=idx>=0?esc(i[0].slice(0,idx))+"<mark>"+esc(i[0].slice(idx,idx+q.length))+"</mark>"+esc(i[0].slice(idx+q.length)):esc(i[0]);return `<div data-v="${esc(i[0])}">${n}<span>${i[1]}</span></div>`}).join("");
+ el.classList.toggle("open",items.length>0);
+}
+
+document.addEventListener("keydown",e=>{
+ if(e.target.id==="q"){const it=$$("#sug div");
+  if((e.key==="ArrowDown"||e.key==="ArrowUp")&&it.length){e.preventDefault();sugI=(sugI+(e.key==="ArrowDown"?1:-1)+it.length)%it.length;it.forEach((d,i)=>d.classList.toggle("act",i===sugI))}
+  if(e.key==="Enter"&&sugI>=0&&it[sugI]){S.F.q=it[sugI].dataset.v;render(true)}
+  if(e.key==="Escape")$("#sug").classList.remove("open")}
+ if(route()==="/ly-thuyet"&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){if(e.key==="ArrowRight"){SL++;render(true)}if(e.key==="ArrowLeft"){SL--;render(true)}}
+ if((e.key==="p"||e.key==="P")&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))setPM(!S.pm);
+ if(e.key==="Escape"){closeModal();$("#ppanel").classList.remove("open")}
+});
+
+function jump(v){
+ const q=norm(v.trim());if(!q)return;
+ let row=$$("#htbl tbody tr").find(r=>norm(r.textContent).includes(q));
+ if(!row&&S.H.f!=="all"){S.H.f="all";const val=$("#jump").value;render(true);$("#jump").value=val;$("#jump").focus();row=$$("#htbl tbody tr").find(r=>norm(r.textContent).includes(q))}
+ if(row){row.scrollIntoView({behavior:"smooth",block:"center"});$$("#htbl tr.flash").forEach(r=>r.classList.remove("flash"));row.classList.add("flash");setTimeout(()=>row.classList.remove("flash"),1800)}
+}
+
+/* datatip + data spotlight + multi-y guide */
+const tip=$("#tip");
+document.addEventListener("mouseover",e=>{
+ const t=e.target.closest("[data-tip]");
+ if(t){tip.textContent=t.dataset.tip;tip.style.display="block"}else tip.style.display="none";
+ const g=e.target.closest("[data-gx]");
+ const gl=$("#gl");
+ if(gl){if(g){gl.setAttribute("x1",g.dataset.gx);gl.setAttribute("x2",g.dataset.gx);gl.setAttribute("visibility","visible")}else gl.setAttribute("visibility","hidden")}
+ const s=$("#sg");
+ if(s){
+  $$("#sg [data-row],#sg [data-col]").forEach(x=>x.classList.remove("dim"));
+  const c=e.target.closest(".slot");
+  if(c){$$("#sg [data-row],#sg [data-col]").forEach(x=>{if(x.dataset.row!==c.dataset.row&&x.dataset.col!==c.dataset.col)x.classList.add("dim")})}
+ }
+});
+document.addEventListener("mousemove",e=>{if(tip.style.display==="block"){tip.style.left=Math.min(e.clientX+14,innerWidth-290)+"px";tip.style.top=Math.min(e.clientY+16,innerHeight-60)+"px"}});
+$("#pmBtn").addEventListener("click",()=>setPM(!S.pm));
+$("#ppanel").addEventListener("click",e=>e.stopPropagation());
+window.addEventListener("hashchange",()=>{closeModal();render()});
+render();
+
+</script>
+</body>
+</html>
