@@ -64,8 +64,8 @@ function decorate(){
 }
 function setPM(v){
  S.pm=v;document.body.classList.toggle("pm",v);
- $("#pmBtn").classList.toggle("on",v);
- $("#pmBtn").textContent=v?"Tắt chế độ Mẫu thiết kế":"Chế độ Mẫu thiết kế";
+ const pb=$("#pmBtn");if(pb){pb.classList.toggle("on",v);
+ pb.textContent=v?"Tắt chế độ Mẫu thiết kế":"Chế độ Mẫu thiết kế";}
  if(!v)$("#ppanel").classList.remove("open");
 }
 function showPatternIds(ids,isExt){
@@ -143,7 +143,12 @@ const ACT={
  renew:()=>{S.pay={state:"wait",left:600};render(true)},
  sort:el=>{const k=el.dataset.k;S.H.col===k?S.H.dir*=-1:(S.H.col=k,S.H.dir=1);render(true)},
  hf:el=>{S.H.f=el.dataset.f;render(true)},
- odetail:el=>{const o=ORDERS.find(x=>x.id===el.dataset.id);modal(`<button class="x" data-act="mclose">✕</button><h2>Chi tiết đơn ${o.id}</h2><div class="box"><div><span>Cụm sân</span><b>${o.c}</b></div><div><span>Vị trí</span><b>${o.s}</b></div><div><span>Thời gian</span><b>${o.t}</b></div><div><span>Trạng thái</span><b>${o.st}</b></div><div class="t"><span>Tổng tiền</span><b>${vnd(o.p)}</b></div></div><div class="acts"><a class="btn ghost" href="#/san/${o.cid}" data-act="mclose">Xem sân</a><button class="btn" data-act="mclose">Đóng</button></div>`)},
+ odetail:el=>{const o=ORDERS.find(x=>x.id===el.dataset.id);modal(`<button class="x" data-act="mclose">✕</button><h2>Chi tiết đơn ${o.id}</h2><div class="box"><div><span>Cụm sân</span><b>${o.c}</b></div><div><span>Vị trí</span><b>${o.s}</b></div><div><span>Thời gian</span><b>${o.t}</b></div><div><span>Trạng thái</span><b>${o.st}</b></div><div class="t"><span>Tổng tiền</span><b>${vnd(o.p)}</b></div></div><div class="acts">${canCancel(o)?`<button class="btn ghost" style="color:var(--red)" data-act="cancelAsk" data-id="${o.id}">Hủy đơn</button>`:""}<a class="btn ghost" href="#/san/${o.cid}" data-act="mclose">Xem sân</a><button class="btn" data-act="mclose">Đóng</button></div>`)},
+ cancelAsk:el=>cancelModal(el.dataset.id),
+ cancelDo:el=>{const o=ORDERS.find(x=>x.id===el.dataset.id);if(!o)return;const r=cancelInfo(o),why=($("#cwhy")||{}).value||"";
+  o.st="Đã hủy";o.a="Đặt lại";o.why=why;o.refund=r.refund;if(o.id==="SC-2611-0042"&&S.pay.state==="wait")S.pay.state="expired";
+  closeModal();render(true);
+  modal(`<div class="ic">✓</div><h2>Đã hủy đơn ${o.id}</h2><p>${r.refund?`Số tiền hoàn ${vnd(r.refund)} sẽ về tài khoản ngân hàng trong 3–5 ngày làm việc.`:r.paid?"Đơn này không được hoàn tiền theo chính sách.":"Đơn chưa thanh toán nên bạn không bị trừ tiền."} Khung giờ đã được mở lại cho người khác.</p><div class="acts"><a class="btn ghost" href="#/san/${o.cid}" data-act="mclose">Đặt lại sân này</a><button class="btn" data-act="mclose">Đóng</button></div>`,"c")},
  accInfo:(el,e)=>{e.preventDefault();modal(`<button class="x" data-act="mclose">✕</button><h2>Thông tin cá nhân</h2><div class="box"><div><span>Họ và tên</span><b>${esc(S.b.name)}</b></div><div><span>Số điện thoại</span><b>${esc(S.b.phone)}</b></div><div><span>Email</span><b>${esc(S.b.email)}</b></div><div><span>Thành viên từ</span><b>09/2026</b></div></div><div class="acts"><button class="btn" data-act="mclose">Đóng</button></div>`)},
  accNoti:(el,e)=>{e.preventDefault();modal(`<button class="x" data-act="mclose">✕</button><h2>Cài đặt thông báo</h2><p>Bạn đang bật nhắc lịch chơi trước 2 giờ và thông báo xác nhận chuyển khoản VietQR qua Email.</p><div class="acts"><button class="btn" data-act="mclose">Đã hiểu</button></div>`)},
  accPay:(el,e)=>{e.preventDefault();modal(`<button class="x" data-act="mclose">✕</button><h2>Phương thức thanh toán</h2><p>Phương thức mặc định: <b>VietQR</b> (quét mã bằng ứng dụng ngân hàng, không lưu số thẻ).</p><div class="acts"><button class="btn" data-act="mclose">Đóng</button></div>`)},
@@ -244,7 +249,27 @@ document.addEventListener("mouseover",e=>{
  }
 });
 document.addEventListener("mousemove",e=>{if(tip.style.display==="block"){tip.style.left=Math.min(e.clientX+14,innerWidth-290)+"px";tip.style.top=Math.min(e.clientY+16,innerHeight-60)+"px"}});
-$("#pmBtn").addEventListener("click",()=>setPM(!S.pm));
+const pmBtn=$("#pmBtn");if(pmBtn)pmBtn.addEventListener("click",()=>setPM(!S.pm));
 $("#ppanel").addEventListener("click",e=>e.stopPropagation());
+
+/* ====== HỦY ĐƠN ====== */
+const NOW=new Date(2026,10,22,11,14); /* thời điểm demo: 22/11/2026 11:14 */
+function orderStart(o){const y=Math.floor(o.ts/10000),m=Math.floor(o.ts/100)%100-1,d=o.ts%100;const hm=(o.t.match(/(\d{2}):(\d{2})/)||[0,0,0]);return new Date(y,m,d,+hm[1],+hm[2])}
+function canCancel(o){return (o.st==="Chờ thanh toán"||o.st==="Đã thanh toán")&&orderStart(o)>NOW}
+function cancelInfo(o){
+ const hrs=(orderStart(o)-NOW)/36e5,paid=o.st==="Đã thanh toán";
+ if(!paid)return {hrs,paid,fee:0,refund:0,rule:"Đơn chưa thanh toán: hủy miễn phí, không phát sinh khoản thu."};
+ if(hrs>=24)return {hrs,paid,fee:0,refund:o.p,rule:"Hủy trước giờ chơi từ 24 giờ: miễn phí, hoàn 100%."};
+ const fee=Math.round(o.p*0.5);return {hrs,paid,fee,refund:o.p-fee,rule:"Hủy trong vòng 24 giờ trước giờ chơi: cụm sân giữ lại 50% phí."};
+}
+function cancelModal(id){
+ const o=ORDERS.find(x=>x.id===id);if(!o)return;const r=cancelInfo(o);
+ const hl=r.hrs>=48?Math.floor(r.hrs/24)+" ngày":Math.floor(r.hrs)+" giờ";
+ modal(`<button class="x" data-act="mclose">✕</button><h2>Hủy đơn ${o.id}?</h2><p>${r.rule}</p>
+ <div class="box"><div><span>Sân</span><b>${o.c} · ${o.s.split(" · ")[0]}</b></div><div><span>Thời gian</span><b>${o.t}</b></div><div><span>Còn lại đến giờ chơi</span><b>${hl}</b></div>${r.paid?`<div><span>Đã thanh toán</span><b>${vnd(o.p)}</b></div><div><span>Phí hủy</span><b style="color:${r.fee?"var(--red)":"inherit"}">${r.fee?"-"+vnd(r.fee):"0đ"}</b></div><div class="t"><span>Số tiền được hoàn</span><b>${vnd(r.refund)}</b></div>`:`<div class="t"><span>Phí hủy</span><b>0đ</b></div>`}</div>
+ <div class="fl" style="margin:10px 0"><label for="cwhy" style="font-size:12px">Lý do hủy (không bắt buộc)</label><select id="cwhy" class="inp"><option value="">Chọn lý do…</option><option>Thay đổi lịch cá nhân</option><option>Đặt nhầm giờ hoặc sân</option><option>Thời tiết xấu</option><option>Lý do khác</option></select></div>
+ <div class="acts"><button class="btn ghost" data-act="mclose">Giữ đơn</button><button class="btn" style="background:var(--red);border-color:var(--red)" data-act="cancelDo" data-id="${o.id}">Xác nhận hủy đơn</button></div>`);
+}
+
 window.addEventListener("hashchange",()=>{closeModal();render()});
 render();

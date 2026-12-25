@@ -172,7 +172,7 @@ function pgDetail(id){
  <div class="ir"><dt>Giờ mở cửa</dt><dd>05:30 – 22:00 hằng ngày</dd></div>
  <div class="ir"><dt>Loại sân</dt><dd>${c.n} sân ${c.type.toLowerCase()}, mặt acrylic, có đèn chiếu sáng</dd></div>
  <div class="ir"><dt>Tiện ích</dt><dd>Bãi giữ xe, nước uống, thuê vợt 30.000đ/giờ</dd></div>
- <div class="ir"><dt>Chính sách hủy</dt><dd>Miễn phí hủy trước giờ chơi 4 tiếng</dd></div></dl></div>
+ <div class="ir"><dt>Chính sách hủy</dt><dd>Miễn phí hủy trước giờ chơi 24 giờ</dd></div></dl></div>
  <div class="cal"><h3>Lịch trống ngày ${dayLabel(S.day)}</h3>
  <div class="days"${P("good-defaults")}>${DAYS.map(d=>`<button class="day ${S.day===d[1]?"on":""}" data-act="day" data-d="${d[1]}">${d[0]}<b>${d[1]}</b></button>`).join("")}</div>
  <div class="legend"><span><i class="lg-f"></i>Còn trống</span><span><i class="lg-s"></i>Đang chọn</span><span><i class="lg-b"></i>Đã đặt</span><span><i class="lg-m"></i>Không khả dụng</span></div>
@@ -227,7 +227,7 @@ function pgBook2(){
  ${F("note","Ghi chú cho sân (không bắt buộc)",`<textarea data-f="note" placeholder="Ví dụ: Thuê thêm 2 vợt, cần hóa đơn…">${esc(b.note)}</textarea>`,"",P("input-prompt"))}
  </div></div>
  <div class="blk"><h3>Phương thức thanh toán</h3><div class="pay on"${P("good-defaults")}><span class="rd"></span><div><b>VietQR</b><small>Quét mã bằng ứng dụng ngân hàng, xác nhận trong vài giây</small></div></div><div class="pay off"><span class="rd"></span><div><b>Thẻ ATM nội địa</b><small>Chưa hỗ trợ trong phiên bản này</small></div></div></div>
- <div class="fl ${e.agree?"bad":""}" id="f_agree"><label class="chk" style="font-weight:500;font-size:13px"><input type="checkbox" data-f="agree" ${b.agree?"checked":""}> Tôi đã đọc chính sách hủy sân: miễn phí hủy trước giờ chơi 4 tiếng.</label><div class="em">${e.agree||""}</div></div></div>
+ <div class="fl ${e.agree?"bad":""}" id="f_agree"><label class="chk" style="font-weight:500;font-size:13px"><input type="checkbox" data-f="agree" ${b.agree?"checked":""}> Tôi đã đọc chính sách hủy sân: miễn phí hủy trước giờ chơi 24 giờ.</label><div class="em">${e.agree||""}</div></div></div>
  <div>${summaryBox(2)}<button class="btn block" data-act="confirm"${P("modal")}>Xác nhận đặt sân</button><a class="btn ghost block" href="#/dat-san/1">Quay lại bước 1</a></aside></div></div></div>`,
  {nav:"find",crumbs:[["Trang chủ","#/"],["Tìm sân","#/tim-san"],[c.name,"#/san/"+c.id],["Đặt sân"]]});
 }
@@ -272,7 +272,7 @@ function histRows(){
 }
 function histBody(){
  const cl={"Chờ thanh toán":"w","Đã thanh toán":"o","Đã hủy":"c"};
- return histRows().map(o=>`<tr data-oid="${o.id}"><td>${o.id}</td><td><b>${o.c}</b><small>${o.s}</small></td><td>${o.t}</td><td>${vnd(o.p)}</td><td><span class="pill ${cl[o.st]}">${o.st}</span></td><td>${o.a==="Thanh toán ngay"?`<a class="btn sm" href="#/thanh-toan">${o.a}</a>`:o.a==="Đặt lại"?`<a href="#/san/${o.cid}"><b>${o.a}</b></a>`:`<a data-act="odetail" data-id="${o.id}" style="cursor:pointer"><b>${o.a}</b></a>`}</td></tr>`).join("");
+ return histRows().map(o=>`<tr data-oid="${o.id}"><td>${o.id}</td><td><b>${o.c}</b><small>${o.s}</small></td><td>${o.t}</td><td>${vnd(o.p)}</td><td><span class="pill ${cl[o.st]}">${o.st}</span></td><td>${o.a==="Thanh toán ngay"?`<a class="btn sm" href="#/thanh-toan">${o.a}</a>`:o.a==="Đặt lại"?`<a href="#/san/${o.cid}"><b>${o.a}</b></a>`:`<a data-act="odetail" data-id="${o.id}" style="cursor:pointer"><b>${o.a}</b></a>`}${canCancel(o)?` <a data-act="cancelAsk" data-id="${o.id}" style="cursor:pointer;color:var(--red);margin-left:10px"><b>Hủy đơn</b></a>`:""}</td></tr>`).join("");
 }
 function pgHist(){
  const n=f=>ORDERS.filter(o=>({all:1,pay:o.st==="Chờ thanh toán",done:o.st==="Đã thanh toán",cancel:o.st==="Đã hủy"})[f]).length;
