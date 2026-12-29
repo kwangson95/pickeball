@@ -131,9 +131,6 @@ const ACT={
  day1:el=>{S.day=+el.dataset.d;Object.assign(S,defaultSel(S.court,S.day));render(true)},
  san1:el=>{S.san=+el.dataset.s;S.hours=autoSanHours(S.san);render(true)},
  gal:el=>{const g=$("#gal"),pal=g.dataset.pal.split(",").map(Number),i=+el.dataset.i;const p=[pal[i],...pal.filter((_,k)=>k!==i)];g.dataset.pal=p.join(",");g.innerHTML=galHTML(cById(g.dataset.id),p);decorate()},
- demoPhone:()=>{S.b.phone="+84.905-000-123";S.errs=null;render(true);const inp=$('input[data-f="phone"]');inp?.focus();setTimeout(()=>{const n=normPhone(S.b.phone);if(n&&inp){S.b.phone=n;inp.value=n}},700)},
- demoErr:()=>{S.b.name="";S.b.phone="12345";S.b.email="sai-dinh-dang";S.b.agree=false;S.errs=validate();render(true);window.scrollTo({top:0,behavior:"smooth"})},
- demoReset:()=>{S.b={name:"Nguyễn Minh Anh",phone:"0905 000 123",email:"minhanh@example.com",note:"Thuê thêm 2 vợt Pickleball.",agree:true};S.errs=null;render(true)},
  confirm:()=>{S.errs=validate();if(Object.keys(S.errs).length){render(true);window.scrollTo({top:0,behavior:"smooth"});return}S.errs=null;confirmModal()},
  mclose:()=>closeModal(),
  goPay:()=>{closeModal();S.pay={state:"wait",left:582};location.hash="#/thanh-toan"},
@@ -161,6 +158,7 @@ const ACT={
  ov:el=>window.__ov(+el.dataset.i),
  brush:el=>window.__brush(el.dataset.h),
  illu:el=>{S.F.type=new Set([el.dataset.t]);S.F.view="list";location.hash="#/tim-san"},
+ quick:el=>{S.day=22;S.court=el.dataset.id;S.san=+el.dataset.san;S.hours=[+el.dataset.hr];location.hash="#/san/"+el.dataset.id},
  pin:el=>location.hash="#/san/"+el.dataset.id
 };
 

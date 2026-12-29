@@ -194,9 +194,6 @@ footer.foot nav{display:flex;gap:24px;font-size:12px;margin-top:13px}footer.foot
 .pay .rd{width:16px;height:16px;border-radius:50%;border:1.5px solid #aaa;margin-top:2px;background:#fff;flex:none;position:relative}.pay.on .rd{border-color:var(--g)}.pay.on .rd:after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--g)}
 .chk{display:flex;gap:10px;align-items:center;font-size:13px;padding-top:16px}.chk input{accent-color:var(--g);width:16px;height:16px}
 .fib{background:var(--bg);border-radius:6px;padding:14px 16px;font-size:14px;line-height:2.4;margin-bottom:4px}.fib select{height:32px;border:1px solid var(--bd);border-radius:4px;padding:0 8px;font:inherit;font-weight:700;color:var(--g);background:#fff;margin:0 3px}
-.demobar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px;font-size:12px}
-.demobar button{border:1px dashed var(--pur);background:#f7f4ff;color:#4f28ab;border-radius:4px;padding:4px 10px;font-size:11px;font-weight:700}
-.demobar button:hover{background:#ede6ff}
 .alert{border-radius:6px;padding:16px 18px;margin:20px 0;font-size:13px;display:flex;gap:12px;align-items:flex-start}.alert b{display:block;font-size:14px;margin-bottom:2px}
 .alert.warn{background:var(--amberbg);color:#6e4a00}.alert.warn b{color:var(--amber)}.alert.ok{background:var(--gl);color:#2f5a3f}.alert.ok b{color:var(--g)}.alert.bad{background:var(--redbg);color:#7a2a24}.alert.bad b{color:var(--red)}
 .qrbox{border:1px solid var(--bd);border-radius:6px;padding:20px;display:flex;gap:24px;background:#fff;align-items:center}.qrbox .qr{width:190px;height:190px;border:1px solid var(--bd);padding:12px;flex:none;border-radius:4px}.qr.exp{background:#e9e9e7;display:grid;place-items:center;text-align:center;color:#666;font-weight:700;font-size:13px}
@@ -439,7 +436,7 @@ const PAT={
  u:"Khi người dùng gửi form có dữ liệu thiếu hoặc sai định dạng mà hệ thống yêu cầu.",
  y:"Không chuyển sang trang lỗi riêng làm mất dữ liệu; bấm vào từng lỗi ở đầu form nhảy thẳng tới ô cần sửa.",
  w:"#/dat-san/2",
- place:"Ở Bước 2, bấm nút 'Thử báo lỗi' hoặc xóa trống Họ tên / nhập sai Email rồi bấm 'Xác nhận đặt sân'."},
+ place:"Ở Bước 2, xóa trống Họ tên / nhập sai Email rồi bấm 'Xác nhận đặt sân'."},
 
 /* --- PDF 2: ĐỒ HỌA THÔNG TIN --- */
 "overview-detail":{n:"Overview Plus Detail",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.16–17",
@@ -819,10 +816,9 @@ function pgBook2(){
  ${errList.length?`<div class="errbox"${P("same-page-errors")} style="margin-top:18px"><b>Vui lòng kiểm tra ${errList.length} mục dưới đây:</b><ul>${errList.map(k=>`<li><a data-act="focusf" data-k="${k}">${e[k]}</a></li>`).join("")}</ul></div>`:""}
  <div class="blk"><div class="fib"${P("fill-in-the-blanks dropdown-chooser",1)}>Tôi muốn đặt <select data-act="fibSan">${Array.from({length:n},(_,i)=>`<option value="${i+1}" ${S.san===i+1?"selected":""}>Sân ${i+1}</option>`).join("")}</select> ngày <select data-act="fibDay">${DAYS.map(d=>`<option value="${d[1]}" ${S.day===d[1]?"selected":""}>${dayShort(d[1])} ${d[1]}/11</option>`).join("")}</select> từ <select data-act="fibHr">${[16,17,18,19,20].map(x=>`<option value="${x}" ${S.hours[0]===x?"selected":""}>${hh(x)}</option>`).join("")}</select> trong <select data-act="fibLen">${[1,2,3].map(x=>`<option ${S.hours.length===x?"selected":""}>${x}</option>`).join("")}</select> giờ.${S.fibWarn?`<div style="font-size:12px;color:var(--red);line-height:1.4;margin-top:4px">${S.fibWarn}</div>`:""}</div></div>
  <div class="blk"><h3>Thông tin người đặt</h3>
- <div class="demobar"><span style="color:var(--mut)">Demo nhanh khi thuyết trình:</span><button type="button" data-act="demoPhone">Thử Forgiving SĐT (+84.905-000-123)</button><button type="button" data-act="demoErr">Thử báo lỗi (Same-page Error)</button><button type="button" data-act="demoReset">Điền lại mặc định</button></div>
  <div class="f2">
  ${F("name","Họ và tên",`<input class="inp" data-f="name" value="${esc(b.name)}" placeholder="Ví dụ: Nguyễn Văn A">`,"",P("good-defaults"))}
- ${F("phone","Số điện thoại",`<input class="inp" data-f="phone" value="${esc(b.phone)}" placeholder="0905 000 123">`,"Nhập kiểu nào cũng được: 0905000123, 0905.000.123 hoặc +84 905 000 123 (tự chuẩn hóa khi rời ô).",P("forgiving-format input-hints"))}
+ ${F("phone","Số điện thoại",`<input class="inp" data-f="phone" value="${esc(b.phone)}" placeholder="0905 000 123">`,"Nhập kiểu nào cũng được: 0905000123, 0905.000.123 hoặc +84 905 000 123.",P("forgiving-format input-hints"))}
  ${F("email","Email",`<input class="inp" data-f="email" value="${esc(b.email)}" placeholder="ten@example.com">`,"Chúng tôi gửi xác nhận đặt sân về địa chỉ này.",P("input-hints"))}
  ${F("note","Ghi chú cho sân (không bắt buộc)",`<textarea data-f="note" placeholder="Ví dụ: Thuê thêm 2 vợt, cần hóa đơn…">${esc(b.note)}</textarea>`,"",P("input-prompt"))}
  </div></div>
@@ -1251,9 +1247,6 @@ const ACT={
  day1:el=>{S.day=+el.dataset.d;Object.assign(S,defaultSel(S.court,S.day));render(true)},
  san1:el=>{S.san=+el.dataset.s;S.hours=autoSanHours(S.san);render(true)},
  gal:el=>{const g=$("#gal"),pal=g.dataset.pal.split(",").map(Number),i=+el.dataset.i;const p=[pal[i],...pal.filter((_,k)=>k!==i)];g.dataset.pal=p.join(",");g.innerHTML=galHTML(cById(g.dataset.id),p);decorate()},
- demoPhone:()=>{S.b.phone="+84.905-000-123";S.errs=null;render(true);const inp=$('input[data-f="phone"]');inp?.focus();setTimeout(()=>{const n=normPhone(S.b.phone);if(n&&inp){S.b.phone=n;inp.value=n}},700)},
- demoErr:()=>{S.b.name="";S.b.phone="12345";S.b.email="sai-dinh-dang";S.b.agree=false;S.errs=validate();render(true);window.scrollTo({top:0,behavior:"smooth"})},
- demoReset:()=>{S.b={name:"Nguyễn Minh Anh",phone:"0905 000 123",email:"minhanh@example.com",note:"Thuê thêm 2 vợt Pickleball.",agree:true};S.errs=null;render(true)},
  confirm:()=>{S.errs=validate();if(Object.keys(S.errs).length){render(true);window.scrollTo({top:0,behavior:"smooth"});return}S.errs=null;confirmModal()},
  mclose:()=>closeModal(),
  goPay:()=>{closeModal();S.pay={state:"wait",left:582};location.hash="#/thanh-toan"},

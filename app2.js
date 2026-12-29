@@ -27,7 +27,7 @@ function slides(){
   ["Orientation","transform:rotate(28deg)"],
   ["Color saturation","background:#0b5ed7"],
   ["Size","transform:scale(.58)"],
-  ["Texture","background:repeating-linear-gradient(45deg,#1f7a4d 0 3px,#fff 3px 6px)"],
+  ["Texture","background:repeating-linear-gradient(45deg,#14508f 0 3px,#fff 3px 6px)"],
   ["Shape","border-radius:50%"]
  ].map(v=>`<div><div class="g4"><i></i><i></i><i style="${v[1]}"></i><i></i></div>${v[0]}</div>`).join("")}</div><p style="font-size:15px">Trong SMASH COUNT: ô <b>Đã chọn</b> nổi bật nhờ Color hue & brightness; trạng thái <b>Bảo trì</b> dùng viền đứt (Texture); Treemap dùng <b>Size</b> + <b>Color hue</b>.</p>`});
  L.push({t:"PDF 2 · Tìm kiếm & Sắp xếp dữ liệu",h:`<div class="grp">Đồ họa thông tin · PDF 2 – Trang 10–14</div><h1>Tìm kiếm, Sắp xếp lại & Lọc dữ liệu</h1><div class="cols"><div class="box"><h4>Người dùng tìm kiếm như thế nào?</h4><p>• Xem tổng quan & xem chi tiết tại một điểm<br>• Kỹ thuật: <b>Scroll & pan</b>, <b>Zoom in/out</b>, <b>Mở và đóng</b> thành phần dữ liệu<br>• <b>Liên kết tìm kiếm bằng văn bản</b> với các khung nhìn dữ liệu</p></div><div class="box"><h4>8 cách sắp xếp lại dữ liệu</h4><p>Alphabetically · Numerically · By date or time · By physical location · By category or tag · Popularity (heavily vs lightly used) · User-designed arrangement · Completely random</p></div></div>`});
@@ -75,7 +75,7 @@ const AREAC={"Hải Châu":"#2f7d6a","Sơn Trà":"#3f6d9a","Ngũ Hành Sơn":"#8
 
 function mapSVG(list){
  const cs=list||COURTS;
- return `<svg viewBox="0 0 100 70" class="mapsvg"><rect width="100" height="70" fill="#cfe3f0"/><path d="M0 0H62C70 8 78 12 86 18 92 28 96 40 92 52 84 60 74 66 66 70H0Z" fill="#eef0e6" stroke="#c9cdb8" stroke-width=".3"/><path d="M48 70C52 60 60 56 62 50 64 44 60 40 66 34" fill="none" stroke="#7fb3d6" stroke-width="1.5"/><text x="82" y="46" font-size="2.8" fill="#6a97b5" transform="rotate(70 82 46)">Biển Đông</text><text x="48" y="61" font-size="2" fill="#5e93b5">Sông Hàn</text><text x="12" y="14" font-size="2.1" fill="#8b927d">LIÊN CHIỂU</text><text x="34" y="34" font-size="2.1" fill="#8b927d">THANH KHÊ</text><text x="49" y="45" font-size="2.1" fill="#8b927d">HẢI CHÂU</text><text x="72" y="24" font-size="2.1" fill="#8b927d">SƠN TRÀ</text><text x="36" y="60" font-size="2.1" fill="#8b927d">CẨM LỆ</text><text x="58" y="65" font-size="2.1" fill="#8b927d">NGŨ HÀNH SƠN</text>${cs.map(c=>{const px=(c.x*.9+3).toFixed(1),py=(c.y*.62+4).toFixed(1);return `<g class="pin" data-act="pin" data-id="${c.id}" data-tip="${esc(c.name)} · ${c.area} · ☆${String(c.rate).replace(".",",")} · từ ${vnd(c.price)}/giờ"><circle cx="${px}" cy="${py}" r="2.5" fill="${AREAC[c.area]}" stroke="#fff" stroke-width=".55"/><text x="${+px+3.2}" y="${+py+.8}" font-size="1.9" font-weight="700" fill="#1b1b1b">${esc(c.name.split(" ").slice(0,3).join(" "))}</text><text x="${+px+3.2}" y="${+py+2.9}" font-size="1.55" fill="#1f7a4d">${vnd(c.price)}/h</text></g>`}).join("")}</svg>`;
+ return `<svg viewBox="0 0 100 70" class="mapsvg"><rect width="100" height="70" fill="#cfe3f0"/><path d="M0 0H62C70 8 78 12 86 18 92 28 96 40 92 52 84 60 74 66 66 70H0Z" fill="#eef0e6" stroke="#c9cdb8" stroke-width=".3"/><path d="M48 70C52 60 60 56 62 50 64 44 60 40 66 34" fill="none" stroke="#7fb3d6" stroke-width="1.5"/><text x="82" y="46" font-size="2.8" fill="#6a97b5" transform="rotate(70 82 46)">Biển Đông</text><text x="48" y="61" font-size="2" fill="#5e93b5">Sông Hàn</text><text x="12" y="14" font-size="2.1" fill="#8b927d">LIÊN CHIỂU</text><text x="34" y="34" font-size="2.1" fill="#8b927d">THANH KHÊ</text><text x="49" y="45" font-size="2.1" fill="#8b927d">HẢI CHÂU</text><text x="72" y="24" font-size="2.1" fill="#8b927d">SƠN TRÀ</text><text x="36" y="60" font-size="2.1" fill="#8b927d">CẨM LỆ</text><text x="58" y="65" font-size="2.1" fill="#8b927d">NGŨ HÀNH SƠN</text>${cs.map(c=>{const px=(c.x*.9+3).toFixed(1),py=(c.y*.62+4).toFixed(1);return `<g class="pin" data-act="pin" data-id="${c.id}" data-tip="${esc(c.name)} · ${c.area} · ☆${String(c.rate).replace(".",",")} · từ ${vnd(c.price)}/giờ"><circle cx="${px}" cy="${py}" r="2.5" fill="${AREAC[c.area]}" stroke="#fff" stroke-width=".55"/><text x="${+px+3.2}" y="${+py+.8}" font-size="1.9" font-weight="700" fill="#1b1b1b">${esc(c.name.split(" ").slice(0,3).join(" "))}</text><text x="${+px+3.2}" y="${+py+2.9}" font-size="1.55" fill="#14508f">${vnd(c.price)}/h</text></g>`}).join("")}</svg>`;
 }
 function bindLens(boxSel,lensSel){
  const box=$(boxSel),lens=$(lensSel);if(!box||!lens)return;
@@ -93,7 +93,7 @@ function bindLens(boxSel,lensSel){
 
 function pgDev(){
  const occ=i=>30+hsh("occ"+i)%65;
- const ovStrip=Array.from({length:28},(_,i)=>`<div data-act="ov" data-i="${i}" style="background:rgba(31,122,77,${.15+occ(i)/120})" data-tip="${String(22+i>30?22+i-30:22+i).padStart(2,"0")}/${22+i>30?12:11} · lấp đầy ${occ(i)}%"></div>`).join("");
+ const ovStrip=Array.from({length:28},(_,i)=>`<div data-act="ov" data-i="${i}" style="background:rgba(20,80,143,${.15+occ(i)/120})" data-tip="${String(22+i>30?22+i-30:22+i).padStart(2,"0")}/${22+i>30?12:11} · lấp đầy ${occ(i)}%"></div>`).join("");
  const areaSum=AREAS.map(a=>[a,COURTS.filter(c=>c.area===a)]);
  const tmap=areaSum.map(([a,cs])=>`<div class="col" style="flex:${cs.reduce((x,c)=>x+c.rev,0)}">${cs.map(c=>`<div class="t" style="flex:${c.rev};background:${AREAC[a]}" data-tip="${esc(c.name)} (${a}) · ${c.rev} triệu/tuần">${c.name.split(" ").slice(0,2).join(" ")}<small>${c.rev}tr · ${a}</small></div>`).join("")}</div>`).join("");
  const orders=Array.from({length:10},(_,i)=>({id:"SC-2611-"+String(50+i).padStart(4,"0"),h:16+hsh("o"+i)%6,san:1+hsh("s"+i)%4,p:100+(hsh("p"+i)%8)*10}));
@@ -164,7 +164,7 @@ function initDev(){
  /* 2. Tree Table */
  const open=new Set(["Sơn Trà","Hải Châu"]);
  const drawT=()=>{$("#tt").innerHTML=AREAS.map(a=>{const cl=COURTS.filter(c=>c.area===a),o=open.has(a);
-  return `<tr style="font-weight:800;background:#f7faf8"><td><span class="ex" data-act="tt" data-a="${a}">${o?"▾":"▸"}</span>${a}</td><td>${cl.reduce((x,c)=>x+c.n,0)} sân</td><td>${vnd(Math.min(...cl.map(c=>c.price)))}</td><td>☆ ${(cl.reduce((x,c)=>x+c.rate,0)/cl.length).toFixed(1).replace(".",",")}</td></tr>`+(o?cl.map(c=>`<tr><td style="padding-left:38px"><a href="#/san/${c.id}">${c.name}</a></td><td>${c.n} sân</td><td>${vnd(c.price)}</td><td>☆ ${String(c.rate).replace(".",",")}</td></tr>`).join(""):"")}).join("")};
+  return `<tr style="font-weight:800;background:#f6f9fd"><td><span class="ex" data-act="tt" data-a="${a}">${o?"▾":"▸"}</span>${a}</td><td>${cl.reduce((x,c)=>x+c.n,0)} sân</td><td>${vnd(Math.min(...cl.map(c=>c.price)))}</td><td>☆ ${(cl.reduce((x,c)=>x+c.rate,0)/cl.length).toFixed(1).replace(".",",")}</td></tr>`+(o?cl.map(c=>`<tr><td style="padding-left:38px"><a href="#/san/${c.id}">${c.name}</a></td><td>${c.n} sân</td><td>${vnd(c.price)}</td><td>☆ ${String(c.rate).replace(".",",")}</td></tr>`).join(""):"")}).join("")};
  window.__tt=a=>{open.has(a)?open.delete(a):open.add(a);drawT()};drawT();
 
  /* 3. Overview + Detail */
@@ -176,13 +176,13 @@ function initDev(){
 
  /* 4. Multi-Y Graph */
  (()=>{const svg=$("#my");let o="";const n=14,W=700,x0=54,dx=(W-x0-10)/n;const bk=i=>20+hsh("b"+i)%40,rv=i=>Math.round(bk(i)*1.5*(.9+(hsh("r"+i)%20)/100));
-  o+=`<text x="4" y="16" font-size="11" font-weight="700" fill="#1f7a4d">Lượt đặt</text><text x="4" y="186" font-size="11" font-weight="700" fill="#4f8f69">Doanh thu (tr)</text>`;
+  o+=`<text x="4" y="16" font-size="11" font-weight="700" fill="#14508f">Lượt đặt</text><text x="4" y="186" font-size="11" font-weight="700" fill="#3d74b0">Doanh thu (tr)</text>`;
   o+=`<line x1="${x0}" y1="150" x2="${W}" y2="150" stroke="#bbb"/><line x1="${x0}" y1="300" x2="${W}" y2="300" stroke="#bbb"/>`;
   let pts=[];for(let i=0;i<n;i++){const x=x0+dx*i+dx/2;pts.push(`${x},${150-bk(i)*2.1}`);
-   o+=`<rect x="${x-dx*.3}" y="${300-rv(i)*1.35}" width="${dx*.6}" height="${rv(i)*1.35}" rx="2" fill="#8ec1a3"/>`;
+   o+=`<rect x="${x-dx*.3}" y="${300-rv(i)*1.35}" width="${dx*.6}" height="${rv(i)*1.35}" rx="2" fill="#8db2dc"/>`;
    o+=`<text x="${x}" y="318" font-size="10" text-anchor="middle" fill="#666">${22+i>30?String(22+i-30).padStart(2,"0")+"/12":22+i}</text>`}
-  o+=`<polyline points="${pts.join(" ")}" fill="none" stroke="#1f7a4d" stroke-width="2.5"/>`;
-  for(let i=0;i<n;i++){const x=x0+dx*i+dx/2;o+=`<circle cx="${x}" cy="${150-bk(i)*2.1}" r="3.5" fill="#1f7a4d"/>`}
+  o+=`<polyline points="${pts.join(" ")}" fill="none" stroke="#14508f" stroke-width="2.5"/>`;
+  for(let i=0;i<n;i++){const x=x0+dx*i+dx/2;o+=`<circle cx="${x}" cy="${150-bk(i)*2.1}" r="3.5" fill="#14508f"/>`}
   o+=`<line id="gl" x1="0" y1="10" x2="0" y2="300" stroke="#d95324" stroke-dasharray="4" visibility="hidden"/>`;
   for(let i=0;i<n;i++){const x=x0+dx*i;o+=`<rect x="${x}" y="0" width="${dx}" height="305" fill="transparent" data-gx="${x+dx/2}" data-tip="Ngày ${22+i>30?String(22+i-30).padStart(2,"0")+"/12":22+i+"/11"} · ${bk(i)} lượt đặt · ${rv(i)} triệu đ"/>`}
   svg.innerHTML=o;

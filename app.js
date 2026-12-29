@@ -80,10 +80,15 @@ function summaryBox(step){
 }
 
 /* ====== 1. TRANG CHỦ ====== */
+function boardHTML(list){
+ return `<div class="board"${P("datatips")}><h2>Giờ còn trống</h2><small>Chủ nhật, 22/11/2026. Bấm một giờ để chọn sân.</small>${list.map(c=>`<div class="b-row"><div class="b-name">${c.name}<span>từ ${vnd(c.price)}</span></div><div class="b-hrs">${HOURS.map(h=>{
+  let san=0;for(let s=1;s<=Math.min(c.n,4)&&!san;s++)if(slotState(c.id,22,s,h)==="T")san=s;
+  return san?`<button type="button" data-act="quick" data-id="${c.id}" data-san="${san}" data-hr="${h}" data-tip="Sân ${san}, ${hh(h)}–${hh(h+1)}: ${vnd(priceAt(c,h))}" aria-label="${esc(c.name)}, ${hh(h)}">${h}h</button>`:`<s data-tip="${hh(h)} đã kín">${h}h</s>`}).join("")}</div></div>`).join("")}</div>`;
+}
 function pgHome(){
  const top=["my-khe","hai-chau","ngu-hanh-son"].map(cById);
- return page(`<div class="wrap hero"><div><div class="eyebrow">Đà Nẵng · 10 cụm sân · Đặt theo giờ</div><h1>Đặt sân Pickleball ở Đà Nẵng, chọn giờ là có sân</h1><p>Chọn sân, chọn giờ, thanh toán bằng VietQR. Giá hiển thị rõ ràng, lịch trống cập nhật theo từng giờ.</p><a class="btn lg" href="#/tim-san">Tìm sân ngay</a></div>
- <div class="hero-art"${P("illustrated-choices")}>${courtSVG(COURTS[0],0)}</div></div>
+ return page(`<div class="hero-court"><div class="hero"><div><h1>Đặt sân Pickleball ở Đà Nẵng, chọn giờ là có sân</h1><p>Chọn sân, chọn giờ, thanh toán bằng VietQR. Giá hiển thị rõ ràng, lịch trống cập nhật theo từng giờ.</p><a class="btn lg ball" href="#/tim-san">Tìm sân ngay</a></div>
+ ${boardHTML(top)}</div></div>
  <section class="sec-gray"><div class="wrap"><h2>Bạn muốn làm gì hôm nay?</h2><div class="entry"${P("clear-entry")}>
   <div class="card"><small>Dành cho đơn đã đặt</small><h3>Xem đơn đặt của tôi</h3><p>Kiểm tra trạng thái thanh toán và lịch chơi sắp tới.</p><a href="#/lich-su">Mở lịch sử đặt sân →</a></div>
   <div class="card"><small>Sân bạn đã lưu</small><h3>Sân yêu thích</h3><p>Xem lại những sân bạn đã thả tim và đặt nhanh hơn.</p><a href="#/yeu-thich">Mở sân yêu thích →</a></div></div></div></section>
@@ -219,10 +224,9 @@ function pgBook2(){
  ${errList.length?`<div class="errbox"${P("same-page-errors")} style="margin-top:18px"><b>Vui lòng kiểm tra ${errList.length} mục dưới đây:</b><ul>${errList.map(k=>`<li><a data-act="focusf" data-k="${k}">${e[k]}</a></li>`).join("")}</ul></div>`:""}
  <div class="blk"><div class="fib"${P("fill-in-the-blanks dropdown-chooser",1)}>Tôi muốn đặt <select data-act="fibSan">${Array.from({length:n},(_,i)=>`<option value="${i+1}" ${S.san===i+1?"selected":""}>Sân ${i+1}</option>`).join("")}</select> ngày <select data-act="fibDay">${DAYS.map(d=>`<option value="${d[1]}" ${S.day===d[1]?"selected":""}>${dayShort(d[1])} ${d[1]}/11</option>`).join("")}</select> từ <select data-act="fibHr">${[16,17,18,19,20].map(x=>`<option value="${x}" ${S.hours[0]===x?"selected":""}>${hh(x)}</option>`).join("")}</select> trong <select data-act="fibLen">${[1,2,3].map(x=>`<option ${S.hours.length===x?"selected":""}>${x}</option>`).join("")}</select> giờ.${S.fibWarn?`<div style="font-size:12px;color:var(--red);line-height:1.4;margin-top:4px">${S.fibWarn}</div>`:""}</div></div>
  <div class="blk"><h3>Thông tin người đặt</h3>
- <div class="demobar"><span style="color:var(--mut)">Demo nhanh khi thuyết trình:</span><button type="button" data-act="demoPhone">Thử Forgiving SĐT (+84.905-000-123)</button><button type="button" data-act="demoErr">Thử báo lỗi (Same-page Error)</button><button type="button" data-act="demoReset">Điền lại mặc định</button></div>
  <div class="f2">
  ${F("name","Họ và tên",`<input class="inp" data-f="name" value="${esc(b.name)}" placeholder="Ví dụ: Nguyễn Văn A">`,"",P("good-defaults"))}
- ${F("phone","Số điện thoại",`<input class="inp" data-f="phone" value="${esc(b.phone)}" placeholder="0905 000 123">`,"Nhập kiểu nào cũng được: 0905000123, 0905.000.123 hoặc +84 905 000 123 (tự chuẩn hóa khi rời ô).",P("forgiving-format input-hints"))}
+ ${F("phone","Số điện thoại",`<input class="inp" data-f="phone" value="${esc(b.phone)}" placeholder="0905 000 123">`,"Nhập kiểu nào cũng được: 0905000123, 0905.000.123 hoặc +84 905 000 123.",P("forgiving-format input-hints"))}
  ${F("email","Email",`<input class="inp" data-f="email" value="${esc(b.email)}" placeholder="ten@example.com">`,"Chúng tôi gửi xác nhận đặt sân về địa chỉ này.",P("input-hints"))}
  ${F("note","Ghi chú cho sân (không bắt buộc)",`<textarea data-f="note" placeholder="Ví dụ: Thuê thêm 2 vợt, cần hóa đơn…">${esc(b.note)}</textarea>`,"",P("input-prompt"))}
  </div></div>

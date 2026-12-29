@@ -111,7 +111,7 @@ const PAT={
  u:"Khi người dùng gửi form có dữ liệu thiếu hoặc sai định dạng mà hệ thống yêu cầu.",
  y:"Không chuyển sang trang lỗi riêng làm mất dữ liệu; bấm vào từng lỗi ở đầu form nhảy thẳng tới ô cần sửa.",
  w:"#/dat-san/2",
- place:"Ở Bước 2, bấm nút 'Thử báo lỗi' hoặc xóa trống Họ tên / nhập sai Email rồi bấm 'Xác nhận đặt sân'."},
+ place:"Ở Bước 2, xóa trống Họ tên / nhập sai Email rồi bấm 'Xác nhận đặt sân'."},
 
 /* --- PDF 2: ĐỒ HỌA THÔNG TIN --- */
 "overview-detail":{n:"Overview Plus Detail",g:"Đồ họa · Bản đồ/Ảnh/Đồ thị",src:"PDF 2 – tr.16–17",
