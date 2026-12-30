@@ -80,15 +80,10 @@ function summaryBox(step){
 }
 
 /* ====== 1. TRANG CHỦ ====== */
-function boardHTML(list){
- return `<div class="board"${P("datatips")}><h2>Giờ còn trống</h2><small>Chủ nhật, 22/11/2026. Bấm một giờ để chọn sân.</small>${list.map(c=>`<div class="b-row"><div class="b-name">${c.name}<span>từ ${vnd(c.price)}</span></div><div class="b-hrs">${HOURS.map(h=>{
-  let san=0;for(let s=1;s<=Math.min(c.n,4)&&!san;s++)if(slotState(c.id,22,s,h)==="T")san=s;
-  return san?`<button type="button" data-act="quick" data-id="${c.id}" data-san="${san}" data-hr="${h}" data-tip="Sân ${san}, ${hh(h)}–${hh(h+1)}: ${vnd(priceAt(c,h))}" aria-label="${esc(c.name)}, ${hh(h)}">${h}h</button>`:`<s data-tip="${hh(h)} đã kín">${h}h</s>`}).join("")}</div></div>`).join("")}</div>`;
-}
 function pgHome(){
  const top=["my-khe","hai-chau","ngu-hanh-son"].map(cById);
  return page(`<div class="hero-court"><div class="hero"><div><h1>Đặt sân Pickleball ở Đà Nẵng, chọn giờ là có sân</h1><p>Chọn sân, chọn giờ, thanh toán bằng VietQR. Giá hiển thị rõ ràng, lịch trống cập nhật theo từng giờ.</p><a class="btn lg ball" href="#/tim-san">Tìm sân ngay</a></div>
- ${boardHTML(top)}</div></div>
+ <div class="hero-art">${courtSVG(top[0])}</div></div></div>
  <section class="sec-gray"><div class="wrap"><h2>Bạn muốn làm gì hôm nay?</h2><div class="entry"${P("clear-entry")}>
   <div class="card"><small>Dành cho đơn đã đặt</small><h3>Xem đơn đặt của tôi</h3><p>Kiểm tra trạng thái thanh toán và lịch chơi sắp tới.</p><a href="#/lich-su">Mở lịch sử đặt sân →</a></div>
   <div class="card"><small>Sân bạn đã lưu</small><h3>Sân yêu thích</h3><p>Xem lại những sân bạn đã thả tim và đặt nhanh hơn.</p><a href="#/yeu-thich">Mở sân yêu thích →</a></div></div></div></section>

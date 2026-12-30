@@ -158,7 +158,6 @@ const ACT={
  ov:el=>window.__ov(+el.dataset.i),
  brush:el=>window.__brush(el.dataset.h),
  illu:el=>{S.F.type=new Set([el.dataset.t]);S.F.view="list";location.hash="#/tim-san"},
- quick:el=>{S.day=22;S.court=el.dataset.id;S.san=+el.dataset.san;S.hours=[+el.dataset.hr];location.hash="#/san/"+el.dataset.id},
  pin:el=>location.hash="#/san/"+el.dataset.id
 };
 

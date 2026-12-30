@@ -325,20 +325,8 @@ footer.foot{border-top:6px solid var(--ball)}
 @media(min-width:1201px){.hero-court .hero{margin:0 auto}}
 .hero h1{font-size:64px;line-height:1.08;letter-spacing:0;margin:0 0 18px;font-weight:700}
 .hero p{color:#dbe8f7}
-.board{background:#fff;color:var(--tx);border-radius:12px;padding:20px 22px}
-.board h2{font-size:26px;margin-bottom:2px}
-.board>small{color:var(--mut);font-size:12px}
-.board .b-row{padding:12px 0;border-top:1px solid var(--bd)}
-.board .b-row:first-of-type{margin-top:12px}
-.board .b-name{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;margin-bottom:8px}
-.board .b-name span{color:var(--mut);font-weight:500;white-space:nowrap}
-.board .b-hrs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
-.board .b-hrs button,.board .b-hrs s{height:38px;border-radius:6px;display:grid;place-items:center;font:700 18px var(--disp);text-decoration:none}
-.board .b-hrs button{background:var(--ball);border:0;color:var(--tx)}
-.board .b-hrs button:hover{background:var(--tx);color:#fff}
-.board .b-hrs s{background:var(--bg);color:#8695a5;text-decoration:line-through}
 
 /* điện thoại */
 @media(max-width:960px){.hero-court .hero{grid-template-columns:minmax(0,1fr);padding:28px 18px;margin:0 12px}.hero h1{font-size:46px}.find>*,.dgrid>*,.bgrid>*{min-width:0}.tbl{display:block;overflow-x:auto}}
-@media(max-width:560px){.wrap{padding:0 16px}header.top .wrap{gap:12px}header.top .logo{font-size:0;gap:0}header.top .user{font-size:0;gap:0}.user .av{font-size:11px}nav.menu{gap:12px;font-size:12px;white-space:nowrap}.hero-court{padding:16px 0}.hero-court .hero{margin:0 8px;padding:22px 12px;border-width:3px}.board{padding:16px 14px}.sg{grid-template-columns:44px repeat(6,minmax(0,1fr));gap:4px}.slot{font-size:10px;padding:0}.big-slots{grid-template-columns:1fr 1fr 1fr}.gal{height:220px}}
+@media(max-width:560px){.wrap{padding:0 16px}header.top .wrap{gap:12px}header.top .logo{font-size:0;gap:0}header.top .user{font-size:0;gap:0}.user .av{font-size:11px}nav.menu{gap:12px;font-size:12px;white-space:nowrap}.hero-court{padding:16px 0}.hero-court .hero{margin:0 8px;padding:22px 12px;border-width:3px}.sg{grid-template-columns:44px repeat(6,minmax(0,1fr));gap:4px}.slot{font-size:10px;padding:0}.big-slots{grid-template-columns:1fr 1fr 1fr}.gal{height:220px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
